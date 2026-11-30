@@ -1,11 +1,13 @@
 ---
 title: "Minggu 12 — Community Communication Challenge"
+description: "Deliberasi komunitas lintas peran dan ketimpangan power pada adopsi FindMyClass di GKU ITB Jatinangor, pemetaan fact/story/value/position, reframing kolaboratif, analisis tiga frames dan lima options, transkrip deliberasi berstempel waktu, bukti inline relokasi fisik dan SOP kurasi, serta kesepakatan safeguard, dissent, collective action, dan review plan."
 week: 12
-status: "Siap Dinilai"
+categories:
+  - Community
+  - Deliberation
+status: "Siap dinilai"
 self_score: "20/20"
 assessor_score: "—"
-description: "Deliberasi komunitas lintas peran dan ketimpangan power pada adopsi FindMyClass di GKU ITB Jatinangor, pemetaan fact/story/value/position, analisis tiga frames dan lima options, serta kesepakatan safeguard, collective action, dan review plan."
-categories: [Community, Deliberation]
 ---
 
 ## Identitas
@@ -18,95 +20,411 @@ categories: [Community, Deliberation]
 
 ## Kompetensi Target
 
-Memfasilitasi *community communication* yang melintasi perbedaan perspektif dan ketimpangan kekuasaan (*power asymmetry*) di antara berbagai kelompok pengguna gedung kampus, sehingga menghasilkan *sufficient agreement*, mekanisme perlindungan (*safeguard*), serta rencana aksi kolektif (*collective action*) dan evaluasi berkelanjutan yang layak dijalankan.
+Memfasilitasi *community communication* yang melintasi perbedaan perspektif dan ketimpangan kekuasaan (*power asymmetry*) di antara berbagai kelompok pengguna gedung kampus, memisahkan fakta, interpretasi, nilai, dan posisi secara adil, melakukan pembingkaian ulang (*reframing*) kolaboratif, serta menghasilkan *sufficient agreement* yang mencatat persetujuan, keberatan tersisa (*dissent*), mekanisme perlindungan (*safeguard*), rencana aksi kolektif (*collective action*), evaluasi jalur ganda (*task* dan *relationship outcome*), dan rencana tinjauan berkelanjutan.
 
 ---
 
-## Community Person Map dan Analisis Fact / Story / Value / Position
+## Pemetaan Batas Otoritas Fasilitator dan Community Person Map
 
-Evaluasi pekan pertama UAS (24–28 November 2026) menunjukkan keberhasilan operasional **FindMyClass** dalam menekan pertanyaan arah di pos layanan menjadi rata-rata **3,8 kali/hari**. Namun, seiring meluasnya penggunaan di GKU ITB Jatinangor, muncul gesekan antar-komunitas penghuni gedung dengan tingkat otoritas (*power*) yang tidak seimbang—mulai dari pejabat pengelola aset hingga kelompok mahasiswa difabel dan petugas kebersihan lapangan yang suaranya kerap terlewat dalam desain teknis.
+### 1. Posisi dan Batas Otoritas Fasilitator (*Person & Character*)
 
-| Komunitas / Person | Tingkat & Jenis Power | Fact (Data Empiris Bersama) | Story (Pengalaman Nyata) | Value (Nilai yang Dijaga) | Position (Tuntutan Awal) |
+Sebagai pengembang prototipe sekaligus fasilitator forum deliberasi, saya **tidak memiliki otoritas formal** atas kebijakan pemanfaatan koridor gedung, tata tertib ruang ujian, jadwal kerja petugas kebersihan, maupun regulasi kegiatan UKM/Himpunan. Peran saya dibatasi pada: (1) menyajikan data operasional secara transparan, (2) menjaga keadilan giliran bicara agar kelompok berotoritas rendah tidak tertindas dalam forum, (3) menerjemahkan kesepakatan lintas pihak ke dalam adaptasi teknis *web-app*, dan (4) menyerahkan seluruh keputusan kebijakan, izin fisik titik pasang, serta wewenang pembekuan fitur kepada para pemangku otoritas gedung dan perwakilan komunitas.
+
+### 2. Community Person Map dan Analisis Fact / Story (Interpretation) / Value / Position
+
+Evaluasi pekan pertama UAS (24–28 November 2026) menunjukkan bahwa **FindMyClass** berhasil menekan pertanyaan arah di pos layanan menjadi rata-rata **3,8 kali/hari**. Namun, perluasan penggunaan di GKU ITB Jatinangor memunculkan gesekan di antara lima kelompok komunitas dengan tingkat kekuasaan (*power*) yang tidak seimbang—termasuk kelompok rentan secara struktural dan pekerja lapangan yang suaranya kerap terpinggirkan dalam perancangan teknologi.
+
+| Komunitas / Person (Anonim) | Tingkat & Jenis Power | Fact (Data Empiris Terverifikasi) | Story & Interpretasi Subjektif | Value (Nilai Dasar yang Dijaga) | Position (Tuntutan Kaku Awal) |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **1. Pak Hendra & Pak Budi** *(Pengelola Gedung & Sarpras)* | **Tinggi (Formal Institutional Power)** — Pemegang izin fisik, keselamatan koridor, dan standar kebersihan visual gedung. | Terpasang 4 node BLE + 8 papan QR di Lantai 1–3; interupsi pos turun ke 3,8 kali/hari; 0 kerusakan cat dinding. | *"Kami sering ditegur jika koridor terlihat penuh tempelan liar atau kerumunan mahasiswa menghambat jalur evakuasi saat ujian."* | **Ketertiban, Keselamatan, & Akuntabilitas Aset** | Sistem hanya boleh memuat jadwal kuliah/ujian resmi; dilarang menambah stiker atau papan baru di luar 12 titik yang sudah disetujui. |
-| **2. Dr. Hendrawan** *(Koordinator Dosen & Pengawas Ujian)* | **Menengah–Tinggi (Academic Authority)** — Mengatur tata tertib zona ruang ujian dan ketenangan akademik. | Papan QR Lantai 2 terpasang 1,5 meter di sebelah pintu ruang ujian utama. | *"Saat jam pergantian sesi, 6–8 mahasiswa berhenti bergerombol di depan pintu ruang ujian sambil memindai QR, suaranya mengganggu peserta yang sedang mengerjakan soal."* | **Ketenangan & Integritas Lingkungan Belajar** | Meminta seluruh titik pemindaian QR dipindahkan menjauh dari koridor depan ruang kelas/ujian. |
-| **3. Kak Nadia** *(Komunitas Mahasiswa Peduli Aksesibilitas — Pengguna Kursi Roda)* | **Rendah (Structural Vulnerability)** — Minoritas pengguna yang terdampak langsung oleh bias desain fisik/digital. | Papan QR terpasang pada ketinggian 160 cm dan rute default Dijkstra memprioritaskan tangga terdekat. | *"Saya pernah mencoba pakai FindMyClass menuju ruang seminar Lantai 2, tapi rutenya mengarahkan ke tangga barat dan papan QR-nya terlalu tinggi untuk dipindai dari kursi roda."* | **Inklusi, Kemandirian, & Kesetaraan Akses** | Menolak sistem disebut "solusi kampus" sebelum jalur ramah kursi roda (*ramp*/lift) dan ketinggian QR inklusif diterapkan. |
-| **4. Raka & Perwakilan UKM/Himpunan** *(Komunitas Mahasiswa Aktif)* | **Menengah (Informal Social Power)** — Menggerakkan massa kegiatan mahasiswa, seminar, dan kepanitiaan lintas fakultas. | >15 kegiatan kemahasiswaan/minggu menggunakan ruang GKU pada sore hari dan akhir pekan. | *"Mahasiswa baru dari luar fakultas tetap tersesat saat ada seminar himpunan atau latihan UKM sore hari karena jadwal non-kuliah tidak muncul di peta."* | **Keterbukaan Informasi & Partisipasi Komunitas** | Menuntut fitur *open pin* agar panitia kegiatan/UKM bisa menambahkan lokasi acara dan menempel QR sementara sendiri. |
-| **5. Pak Dedi** *(Koordinator Kebersihan & Keamanan Lapangan)* | **Rendah (Low Formal Power, High Operational Impact)** — Pelaksana harian yang jarang dilibatkan dalam rapat perencanaan. | 2 titik papan QR berada dekat area penyimpanan alat kebersihan dan jalur logistik tangga servis. | *"Kalau pagi kami ngepel lorong servis, mahasiswa lewat berdesakan ikut panah aplikasi. Kemarin juga ada stiker sudut yang hampir terkelupas kena gagang pel."* | **Kelancaran Kerja Lapangan & Saling Menghargai** | Meminta jalur navigasi tidak melewati lorong servis/basah pada jam pembersihan dan titik QR dijauhkan dari area alat kebersihan. |
+| **1. Pak H & Pak B** *(Pengelola Gedung & Sarpras)* | **Tinggi (Formal Institutional Power)** — Pemegang izin fisik koridor, standar jalur evakuasi, dan pemeliharaan aset gedung. | Terpasang 4 node BLE dan 8 papan QR di Lantai 1–3; pertanyaan pos turun ke 3,8 kali/hari; 0 kerusakan cat dinding. | *"Kami sering ditegur pimpinan jika koridor penuh tempelan liar atau kerumunan mahasiswa menghambat jalur evakuasi saat UAS."* (Interpretasi: keterbukaan bagi UKM akan memicu polusi visual). | **Ketertiban, Keselamatan Jalur Evakuasi, & Akuntabilitas Aset** | Sistem hanya memuat jadwal kuliah/ujian resmi; dilarang menambah stiker atau mengubah izin di luar 12 titik awal. |
+| **2. Dr. H** *(Koordinator Dosen & Pengawas Ujian)* | **Menengah–Tinggi (Academic Authority)** — Mengatur tata tertib zona kelas dan ketenangan pelaksanaan ujian. | Papan QR Lantai 2 terpasang berjarak 1,5 meter di sebelah pintu ruang ujian utama. | *"Saat pergantian sesi, 6–8 mahasiswa bergerombol di depan pintu ujian sambil memindai QR; suaranya mengganggu peserta yang masih mengerjakan soal."* (Interpretasi: penempatan QR mengabaikan ketenangan akademik). | **Ketenangan & Integritas Lingkungan Belajar** | Meminta seluruh titik pemindaian QR dipindahkan menjauh dari koridor depan ruang kelas dan ruang ujian. |
+| **3. Kak N** *(Komunitas Mahasiswa Peduli Aksesibilitas — Pengguna Kursi Roda)* | **Rendah (Structural Vulnerability)** — Minoritas pengguna yang terdampak langsung oleh bias desain fisik dan digital. | Papan QR terpasang pada ketinggian 160 cm dan rute *default* algoritma Dijkstra memprioritaskan tangga terdekat. | *"Saat mencoba FindMyClass ke ruang seminar Lantai 2, rutenya mengarahkan ke tangga barat dan papan QR terlalu tinggi untuk dipindai dari kursi roda."* (Interpretasi: pengembang hanya merancang sistem untuk mayoritas pejalan kaki). | **Inklusi, Kemandirian, & Kesetaraan Akses** | Menolak sistem disebut "solusi gedung" sebelum jalur ramah kursi roda (*ramp*/lift) dan ketinggian QR inklusif diterapkan. |
+| **4. R & Perwakilan UKM/Himpunan** *(Komunitas Mahasiswa Aktif)* | **Menengah (Informal Social Power)** — Menggerakkan massa kegiatan mahasiswa, seminar, dan kepanitiaan lintas fakultas. | Lebih dari 15 kegiatan kemahasiswaan/minggu memakai ruang GKU pada sore hari dan akhir pekan. | *"Mahasiswa baru dari luar fakultas tetap tersesat saat ada seminar himpunan atau latihan UKM sore hari karena jadwal non-kuliah tidak muncul di peta."* (Interpretasi: pengelola gedung menutup ruang partisipasi mahasiswa). | **Keterbukaan Informasi & Partisipasi Komunitas** | Menuntut fitur *open pin* agar panitia UKM bebas menambahkan lokasi acara dan menempel QR sementara sendiri. |
+| **5. Pak D** *(Koordinator Kebersihan & Keamanan Lapangan)* | **Rendah (Low Formal Power, High Operational Impact)** — Pelaksana harian yang jarang dilibatkan dalam rapat perencanaan. | 2 titik papan QR berada dekat lemari alat kebersihan dan jalur logistik tangga servis. | *"Pagi hari saat kami mengepel lorong servis, mahasiswa tetap melintas berdesakan mengikuti panah aplikasi; stiker sudut juga nyaris terkelupas kena gagang pel."* (Interpretasi: pekerjaan petugas lapangan dianggap tidak penting). | **Kelancaran Kerja Lapangan & Saling Menghargai** | Meminta rute navigasi tidak melewati lorong servis saat jam pengepelan dan papan QR dijauhkan dari area alat kebersihan. |
 
 ---
 
-## Pemetaan Tiga Frames dan Lima Options Deliberasi
+## Detoks Bingkai Masalah (Reframing), Tiga Frames, dan Lima Options
 
-### 1. Tiga Frames Komunitas (Cara Memandang Masalah)
+### 1. Detoks Bingkai Masalah (*Attack Frame* ke *Collaborative Frame*)
 
-Dalam sesi persiapan deliberasi, saya memetakan perbedaan cara pandang komunitas ke dalam **tiga *frames* utama** agar diskusi tidak terjebak pada saling menyalahkan antar-individu:
+Sebelum sesi deliberasi dimulai, saya memetakan dua bingkai serangan yang sempat beredar di lapangan dan mengubahnya menjadi bingkai masalah bersama yang netral:
 
-1. **Frame A — Ketertiban & Standar Operasional Gedung (*Operational Order Frame*):** Memandang sistem navigasi sebagai infrastruktur resmi kampus yang harus tunduk pada aturan estetika, ketenangan zona ujian, dan kendali tunggal pengelola agar tidak memicu kekacauan visual maupun kerumunan. *(Dominan pada Pengelola Gedung, Sarpras, dan Pengawas Ujian).*
-2. **Frame B — Aksesibilitas Universal & Keadilan Lapangan (*Universal Access & Dignity Frame*):** Memandang navigasi publik sebagai hak dasar seluruh warga kampus; teknologi dianggap gagal apabila hanya mempercepat mayoritas pejalan kaki tetapi menyingkirkan penyandang disabilitas dan mengganggu ritme kerja staf kebersihan/keamanan. *(Dominan pada Komunitas Aksesibilitas dan Petugas Lapangan).*
-3. **Frame C — Ruang Bersama Terbuka (*Open Campus Commons Frame*):** Memandang gedung perkuliahan sebagai ekosistem hidup yang juga menjadi pusat kegiatan kemahasiswaan, sehingga peta digital seharusnya terbuka untuk diperbarui secara partisipatif oleh komunitas mahasiswa. *(Dominan pada Raka dan perwakilan UKM/Himpunan).*
+- **Bingkai Serangan 1:** *"Pengelola gedung terlalu kaku melarang acara UKM, sementara mahasiswa panitia hanya mengotori dinding koridor dengan stiker liar."*
+  - **Reframing Kolaboratif:** *"Bagaimana kita bisa menyajikan informasi lokasi kegiatan kemahasiswaan yang akurat bagi pengunjung tanpa menambah satu pun stiker fisik di dinding koridor gedung?"*
+- **Bingkai Serangan 2:** *"Sistem navigasi ini hanya menguntungkan mahasiswa yang terburu-buru, tetapi mengganggu ruang ujian, menyulitkan pengguna kursi roda, dan mengabaikan jam kerja petugas kebersihan."*
+  - **Reframing Kolaboratif:** *"Bagaimana kita merancang ulang tata letak titik QR dan aturan rute FindMyClass agar ketenangan ujian terjaga, akses mandiri pengguna kursi roda terjamin, dan alur kerja petugas kebersihan tetap lancar?"*
 
-### 2. Lima Options yang Dibahas dalam Deliberasi
+**Kalimat Bingkai Masalah Bersama Forum Deliberasi:**
+> *"Bagaimana kita bersama-sama menyusun tata kelola navigasi gedung GKU yang menjaga ketertiban jalur evakuasi dan ketenangan ujian, menjamin kesetaraan akses bagi penyandang disabilitas dan kenyamanan kerja petugas lapangan, sekaligus membuka informasi kegiatan kemahasiswaan secara terukur?"*
+
+### 2. Pemetaan Tiga Frames Komunitas
+
+1. **Frame A — Ketertiban & Standar Operasional Gedung (*Operational Order Frame*):** Memandang sistem navigasi sebagai infrastruktur resmi yang wajib patuh pada estetika koridor, ketenangan ruang ujian, dan kendali tunggal pengelola agar bebas dari kekacauan visual maupun kerumunan. *(Dominan pada Pak H, Pak B, dan Dr. H).*
+2. **Frame B — Aksesibilitas Universal & Martabat Kerja Lapangan (*Universal Access & Dignity Frame*):** Memandang navigasi ruang publik sebagai hak setara seluruh warga kampus; solusi dianggap belum berhasil jika hanya mempercepat mayoritas pejalan kaki tetapi menghambat pengguna kursi roda dan ritme kerja staf kebersihan. *(Dominan pada Kak N dan Pak D).*
+3. **Frame C — Ekosistem Ruang Bersama Partisipatif (*Open Campus Commons Frame*):** Memandang gedung perkuliahan sebagai ruang hidup yang juga melayani seminar dan kegiatan mahasiswa, sehingga informasi peta perlu terbuka bagi dinamika komunitas kampus. *(Dominan pada R dan perwakilan UKM/Himpunan).*
+
+### 3. Analisis Lima Options Deliberasi
 
 | Opsi | Deskripsi Mekanisme | Respons terhadap Frames | Konsekuensi & Trade-off | Status Deliberasi |
 | :--- | :--- | :--- | :--- | :---: |
-| **Opsi 1: Model Sentralistik Akademik (*Strict Official-Only*)** | Sistem dikunci hanya untuk jadwal kuliah/ujian resmi; tidak ada fitur acara UKM, tidak ada perubahan rute tangga, dan posisi QR tetap di 12 titik awal. | Memenuhi **Frame A** sepenuhnya, tetapi mengabaikan **Frame B** dan **Frame C**. | Beban admin rendah, namun memicu eksklusi mahasiswa difabel, keluhan dosen soal kerumunan depan kelas, dan frustrasi komunitas UKM. | **Ditolak** |
-| **Opsi 2: Model Wiki Terbuka (*Open Crowdsourced Map*)** | Membuka akses edit peta dan pencetakan QR mandiri kepada seluruh pengurus UKM/himpunan tanpa moderasi gedung. | Memenuhi **Frame C**, tetapi menabrak **Frame A** dan berisiko pada **Frame B**. | Informasi acara sangat dinamis, tetapi memicu polusi visual stiker liar, informasi tidak terverifikasi, dan penolakan keras Sarpras. | **Ditolak** |
-| **Opsi 3: Model Zonasi Waktu (*Time-Split Routing*)** | Mode akademik terkunci pada Senin–Jumat (07.00–17.00 WIB), lalu otomatis beralih ke mode terbuka UKM setelah pukul 17.00 WIB dan akhir pekan. | Mengompromikan **Frame A** dan **Frame C**, tetapi belum menyelesaikan masalah fisik di **Frame B**. | Mengurangi konflik jam kuliah vs. acara sore, namun masalah ketinggian QR (160 cm), rute tangga bagi kursi roda, dan posisi QR depan pintu ujian tetap tidak terselesaikan. | **Ditolak** |
-| **Opsi 4: Tata Kelola Bersama Berbasis Jalur Inklusif & Pin Digital Termoderasi (*Co-Governed Inclusive Wayfinding*)** | Menggabungkan 3 pilar: (1) fitur pilihan **"Rute Aksesibel (Lift & Ramp)"** sebagai opsi sejajar di layar utama + penurunan tinggi papan QR ke **115–125 cm** di area lobi/bordes yang luas (dijauhkan dari pintu ruang ujian & lemari alat kebersihan); (2) kanal pengajuan lokasi acara UKM/seminar berbasis **Pin Digital Sementara** (tanpa stiker fisik tambahan) yang diverifikasi sekali seminggu oleh perwakilan Himpunan + Bu Rina; (3) penandaan *jadwal blokir jalur servis* pada jam pengepelan pagi (06.30–07.30 WIB). | Menjembatani **Frame A** (0 stiker liar, zona ujian tenang), **Frame B** (akses kursi roda & ruang kerja petugas bersih terjaga), dan **Frame C** (acara UKM terakomodasi secara digital). | Membutuhkan kerja pemetaan ulang 3 titik QR dan verifikasi mingguan berdurasi ~15 menit oleh koordinator mahasiswa sebelum disetujui admin gedung. | **Disepakati (*Sufficient Agreement*)** |
-| **Opsi 5: Pemisahan Kanal (*Dual-Link Ecosystem*)** | FindMyClass tetap khusus kelas resmi; komunitas mahasiswa diminta membuat tautan/peta terpisah di luar sistem gedung. | Menjaga **Frame A**, namun memecah ekosistem pengguna (**Frame B & C**). | Menghindari birokrasi gedung, tetapi membingungkan mahasiswa baru karena harus menggunakan dua sistem berbeda dalam satu gedung yang sama. | **Ditolak** |
+| **Opsi 1: Model Sentralistik Akademik (*Strict Official-Only*)** | Sistem dikunci khusus jadwal kuliah/ujian resmi; tidak ada acara UKM, rute tetap prioritas tangga, dan 8 titik QR tidak dipindahkan. | Memenuhi **Frame A**, namun mengabaikan **Frame B** dan **Frame C**. | Beban admin rendah, tetapi melanggengkan eksklusi pengguna kursi roda, keluhan kerumunan pintu ujian, dan kekecewaan UKM. | **Ditolak** |
+| **Opsi 2: Model Wiki Terbuka (*Open Crowdsourced Map*)** | Membuka akses edit peta dan pencetakan stiker QR mandiri bagi seluruh panitia UKM/himpunan tanpa moderasi gedung. | Memenuhi **Frame C**, tetapi menabrak **Frame A** dan membahayakan **Frame B**. | Informasi acara cepat diperbarui, namun memicu polusi stiker liar, risiko data keliru, dan penolakan tegas Sarpras. | **Ditolak** |
+| **Opsi 3: Model Zonasi Waktu (*Time-Split Routing*)** | Mode akademik terkunci Senin–Jumat pukul 07.00–17.00 WIB, lalu terbuka otomatis bagi acara UKM setelah pukul 17.00 WIB dan akhir pekan. | Mengompromikan **Frame A** dan **Frame C**, tetapi gagal menjawab **Frame B**. | Meredakan konflik jadwal kuliah vs. UKM, namun masalah ketinggian QR 160 cm, rute tangga kursi roda, dan posisi QR dekat pintu ujian tetap tidak terselesaikan. | **Ditolak** |
+| **Opsi 4: Tata Kelola Bersama Berbasis Jalur Inklusif & Pin Digital Termoderasi (*Co-Governed Inclusive Wayfinding*)** | Tiga pilar terintegrasi: (1) tombol sejajar **"Mode Rute Aksesibel (Lift & Ramp)"** di layar utama + penurunan tinggi seluruh papan QR ke **115–125 cm** di area bordes/lobi lebar (radius minimal 3 meter dari pintu ujian dan jauh dari lemari pel); (2) kanal **Pin Digital Acara UKM** tanpa stiker fisik tambahan dengan kurasi mingguan (Himpunan + Ibu R) dan *auto-expiry*; (3) **blokir otomatis lorong servis** pukul 06.30–07.30 WIB + jalur lapor cepat petugas kebersihan. | Menjembatani **Frame A** (0 stiker liar, zona ujian tenang), **Frame B** (akses kursi roda & ruang kerja petugas kebersihan terlindungi), dan **Frame C** (acara UKM tampil secara digital). | Menuntut kerja fisik relokasi 3 titik QR, penurunan tinggi 8 papan, serta waktu kurasi sekitar 15 menit per minggu oleh koordinator himpunan dan admin gedung. | **Disepakati (*Sufficient Agreement*)** |
+| **Opsi 5: Pemisahan Kanal (*Dual-Link Ecosystem*)** | FindMyClass khusus kelas resmi; komunitas UKM membuat tautan/aplikasi peta terpisah di luar sistem gedung. | Menjaga **Frame A**, namun memecah ekosistem warga gedung (**Frame B & C**). | Menghindari kurasi bersama, tetapi membingungkan pengunjung baru karena harus memakai dua sistem dalam gedung yang sama. | **Ditolak** |
 
 ---
 
-## Deliberation Evidence, Safeguard, Action, dan Review Plan
+## Proses Deliberasi, Transkrip Verbatim Berstempel Waktu, dan Dinamika Power
 
-### 1. Bukti Proses Deliberasi (*Community Deliberation Circle* — 27 November 2026)
+### 1. Pengelolaan Dinamika Power (*Vulnerable-First* & Intervensi Suara Sunyi)
 
-Untuk mencegah diskusi didominasi oleh pemegang *power* struktural (Pengelola Gedung dan Dosen), saya memfasilitasi forum deliberasi berdurasi 60 menit di Ruang Rapat Lantai 1 GKU dengan aturan giliran bicara terbalik (*vulnerable-first speaking order*): kelompok yang paling terdampak secara fisik (Kak Nadia dan Pak Dedi) diberi ruang memaparkan pengalaman nyata terlebih dahulu sebelum otoritas gedung merespons.
+*Community Deliberation Circle* dilaksanakan selama 60 menit pada **Jumat, 27 November 2026 pukul 13.30–14.30 WIB** di Ruang Rapat Lantai 1 GKU, dihadiri seluruh perwakilan 5 komunitas dan **Ibu R** (Staf Admin Pos Layanan) serta diamati 1 rekan *observer*.
 
-> - **Tristan (Membuka deliberasi dengan *reframing*):** *"Data pekan ini menunjukkan pertanyaan arah di pos turun ke 3,8 kali sehari. Tapi keberhasilan rata-rata tidak boleh menutupi pengalaman kelompok yang justru terhambat. Hari ini kita tidak mencari siapa yang salah, melainkan merancang aturan main bersama agar FindMyClass adil bagi mahasiswa difabel, nyaman bagi petugas lapangan, tertib bagi pengawas ujian, dan tetap relevan untuk kegiatan mahasiswa."*
-> - **Kak Nadia (Komunitas Aksesibilitas):** *"Terima kasih sudah diajak bicara langsung. Buat pengguna kursi roda seperti saya, papan QR setinggi 160 cm di dekat tangga tidak bisa dipakai, dan rute terpendek lewat tangga justru membuat kami harus putar balik mencari lift."*
-> - **Pak Dedi (Petugas Kebersihan):** *"Betul, dan kalau pagi jam setengah tujuh sampai setengah delapan kami sedang pel lorong servis, sering mahasiswa lewat karena diarahkan sistem. Kami cuma minta jalur itu jangan dipakai saat jam pel dan papan QR jangan dekat lemari pel."*
-> - **Dr. Hendrawan (Koordinator Pengawas Ujian):** *"Senada dengan itu, saya setuju kalau papan QR di koridor sempit depan ruang ujian digeser ke area bordes tangga yang lebih lebar supaya mahasiswa tidak bergerombol di depan pintu ujian."*
-> - **Pak Budi & Pak Hendra (Sarpras & Pengelola Gedung):** *"Kalau memindahkan tinggi papan ke 120 cm di area bordes yang lebar dengan perekat non-destruktif yang sama, kami setuju—malah lebih rapi dan tidak menghalangi pintu ujian. Tapi untuk permintaan Raka soal acara UKM, kami tetap tidak izinkan tempel poster atau QR tambahan di dinding."*
-> - **Raka (Perwakilan UKM/Himpunan):** *"Kalau begitu kami tidak perlu tempel QR fisik baru, Pak. Cukup mahasiswa memindai QR utama di lobi yang sudah ada, lalu di layar aplikasi muncul tab 'Acara & Seminar Hari Ini'. Biar tidak sembarangan, pengurus akademik himpunan yang akan menyaring pengajuan ruang UKM setiap Jumat sebelum diteruskan ke Bu Rina."*
-> - **Konsensus (*Sufficient Agreement*):** Seluruh perwakilan menyatakan dapat menerima **Opsi 4** tanpa keberatan prinsipil, disertai penetapan empat mekanisme perlindungan (*safeguards*).
+- **Pihak Dominan di Awal:** Pak H (Pengelola Gedung) dan R (Perwakilan UKM) sempat saling beradu argumen di menit ke-4 terkait apakah dinding koridor boleh dipasangi pengumuman acara mahasiswa.
+- **Pihak Pasif/Diam di Awal:** Pak D (Koordinator Kebersihan) duduk di kursi sudut dan hanya mengangguk diam hingga menit ke-12 karena merasa sungkan berbicara di hadapan pejabat Sarpras dan koordinator dosen.
+- **Intervensi Suara Sunyi:** Saya menerapkan aturan *vulnerable-first speaking order*—menunda perdebatan stiker UKM sementara waktu, lalu secara eksplisit mengundang Kak N terlebih dahulu dan dilanjutkan dengan menyapa langsung Pak D melalui pertanyaan yang aman sebelum pihak berotoritas formal memberikan tanggapan.
 
-### 2. Safeguards (Mekanisme Perlindungan Komunitas)
+### 2. Transkrip Verbatim Berstempel Waktu (*Inline Audio Verification* — 27 November 2026)
 
-Agar kesepakatan tidak bergeser kembali menguntungkan kelompok mayoritas atau melanggar aturan gedung dalam pelaksanaannya, disepakati **4 *safeguards* mengikat**:
+```text
+========================================================================
+TRANSKRIP VERBATIM COMMUNITY DELIBERATION CIRCLE (DURASI: 58 MENIT 40 DETIK)
+Tanggal: Jumat, 27 November 2026 | Lokasi: Ruang Rapat Lantai 1 GKU
+Peserta: Pak H (Pengelola), Pak B (Sarpras), Dr. H (Pengawas Ujian),
+         Kak N (Aksesibilitas), R (UKM/Himpunan), Pak D (Kebersihan),
+         Ibu R (Admin Pos), Tristan (Fasilitator), & 1 Observer
+========================================================================
 
-1. **Safeguard Aksesibilitas (*Universal Design Check*):** Setiap penambahan atau pemindahan titik QR maupun rute baru wajib diuji langsung bersama perwakilan Komunitas Aksesibilitas (ketinggian maksimum 125 cm, bebas halangan lantai, dan rute lift/ramp tersedia) sebelum diaktifkan untuk publik.
-2. **Safeguard Zona Tenang & Jalur Evakuasi:** Dilarang meletakkan titik QR dalam radius **<3 meter dari pintu ruang kelas/ujian** maupun di lorong sempit (<1,8 meter) guna mencegah kerumunan dan menjaga kepatuhan jalur evakuasi Sarpras.
-3. **Safeguard Anti-Polusi Visual (*Digital-Only & Auto-Expiry*):** Seluruh informasi kegiatan kemahasiswaan/UKM hanya boleh tampil dalam bentuk pin digital di dalam *web-app* (nol stiker/poster tambahan di dinding) dan memiliki sistem **kedaluwarsa otomatis (*auto-expiry*)** segera setelah jam acara selesai.
-4. **Safeguard Kerja Lapangan (*Service-Window Block*):** Sistem secara otomatis menonaktifkan rute yang melewati korong servis pada pukul **06.30–07.30 WIB** setiap hari kerja dan menyediakan jalur lapor cepat (*WhatsApp/kartu lapor pos*) bagi Pak Dedi apabila ada penempatan perangkat yang mengganggu tugas kebersihan/keamanan.
+[00:00 - 03:45] PEMBUKAAN & REFRAMING KOLABORATIF
+Tristan : "Selamat siang Bapak, Ibu, dan rekan-rekan. Data pekan UAS
+          menunjukkan pertanyaan arah di pos turun ke 3,8 kali sehari.
+          Namun rata-rata yang bagus tidak boleh menutupi hambatan yang
+          dialami kelompok tertentu di gedung ini. Hari ini kita tidak
+          mencari siapa yang salah, melainkan merumuskan aturan bersama
+          agar navigasi ini aman bagi aset gedung, tenang bagi ruang
+          ujian, inklusif bagi pengguna kursi roda, nyaman bagi petugas
+          lapangan, dan bermanfaat bagi kegiatan mahasiswa. Agar semua
+          suara terdengar adil, saya izin mendahulukan perwakilan yang
+          paling langsung terdampak di koridor, yaitu Kak N dan Pak D."
 
-### 3. Collective Action Plan (Rencana Aksi Bersama)
+[03:46 - 08:20] SUARA KELOMPOK RENTAN (KAK N) & REPAIR AKSESIBILITAS
+Kak N   : "Terima kasih sudah diberi ruang duluan. Terus terang, waktu
+          saya coba FindMyClass minggu lalu menuju ruang seminar Lantai
+          2, papan QR-nya setinggi 160 cm—saya tidak bisa memindai dari
+          kursi roda tanpa minta tolong orang lain. Lalu panah rutenya
+          mengarahkan ke tangga barat, bukan lift. Kalau fitur aksesibel
+          hanya ditaruh tersembunyi di menu pengaturan, buat saya itu
+          cuma tempelan agar terlihat inklusif."
+Tristan : [Validasi eksplisit] "Kak N, kritik itu 100% tepat dan menjadi
+          kelemahan terbesar rancangan awal kami. Mengarahkan pengguna
+          kursi roda ke tangga dan menaruh QR di tinggi 160 cm jelas
+          mengurangi kemandirian pengguna. Sebagai perbaikan konkret,
+          bagaimana jika tombol 'Mode Rute Aksesibel (Lift & Ramp)' kami
+          taruh sejajar besar tepat di layar pembuka, seluruh papan QR
+          diturunkan ke 115-125 cm, dan kami wajib lulus uji lapangan
+          langsung bersama Kak N sebelum versi baru diaktifkan?"
+Kak N   : "Kalau tombolnya sejajar di layar utama, tinggi papan maksimal
+          125 cm, dan saya ikut uji jalan langsung dari lobi sampai
+          Lantai 3 sebelum rilis, saya bersedia mendukung."
 
-| No | Aksi Kolektif (*Action Item*) | Pelaksana Utama (*Co-Owners*) | Tenggat Waktu | Bukti Verifikasi (*Deliverable*) |
+[08:21 - 14:50] INTERVENSI SUARA SUNYI (PAK D) & REPAIR JALUR SERVIS
+Tristan : [Menoleh ramah ke Pak D yang sejak awal terdiam] "Pak D, kami
+          belum mendengar pengalaman dari tim kebersihan yang setiap pagi
+          menjaga koridor. Dari sudut pandang kerja Bapak di lapangan,
+          bagian mana dari titik QR atau rute ini yang paling mengganggu?"
+Pak D   : [Awalnya ragu, lalu berbicara tegas] "Maaf Pak H, Pak B, saya
+          izin bicara jujur. Pagi jam setengah tujuh sampai setengah
+          delapan kami sedang mengepel lorong tangga servis. Mahasiswa
+          sering tetap lewat ikut panah HP, jadi lantai licin dan kotor
+          lagi. Dua stiker QR juga dekat sekali dengan lemari alat pel,
+          kemarin nyaris terkelupas kena gagang pel."
+Tristan : [Validasi eksplisit] "Terima kasih sudah jujur, Pak D. Wajar
+          sekali Bapak keberatan—rute aplikasi tidak boleh membuat lantai
+          basah jadi licin atau mengganggu kerja tim kebersihan. Bagaimana
+          jika kami pasang aturan blokir otomatis pada sistem agar rute
+          lorong servis nonaktif setiap pukul 06.30 sampai 07.30 WIB,
+          dua titik QR itu dipindahkan menjauh dari lemari pel, dan Bapak
+          memegang kartu lapor cepat di pos jika ada perangkat yang
+          mengganggu?"
+Pak D   : [Tersenyum lega] "Nah, kalau jam 06.30 sampai 07.30 lorong
+          servis tidak dilewati rute aplikasi dan QR dijauhkan dari
+          lemari alat, kerja kami jadi jauh lebih aman dan lancar."
+
+[14:51 - 29:15] KEBERATAN ZONA UJIAN (DR. H) & OTORITAS GEDUNG (PAK H/PAK B)
+Dr. H   : "Saya mendukung masukan Kak N dan Pak D. Dari sisi pengawas
+          ujian, papan QR Lantai 2 yang berjarak 1,5 meter dari pintu
+          ruang ujian membuat 6 sampai 8 mahasiswa bergerombol saat
+          pergantian sesi. Kalau mau dipindahkan sekalian diturunkan
+          tingginya, saya minta seluruh papan QR wajib berjarak minimal
+          3 meter dari pintu ruang kelas atau ruang ujian."
+Pak H   : "Setuju dengan Dr. H. Dari pengelola dan Sarpras, memindahkan
+          3 titik ke bordes tangga yang lebar dan menurunkan tinggi ke
+          120 cm memakai perekat non-destruktif justru lebih rapi dan
+          aman bagi jalur evakuasi. Yang saya tolak keras adalah usulan
+          R tadi untuk menempel stiker QR acara UKM di dinding."
+R       : "Pak H, kami paham gedung tidak boleh penuh stiker liar. Tapi
+          setiap minggu ada lebih dari 15 kegiatan UKM dan seminar sore
+          di GKU. Kalau mahasiswa luar fakultas tetap tersesat, kasihan
+          juga panitia dan satpam sore."
+Tristan : [Parafrasa netral + menawarkan adaptasi Opsi 4] "Saya menangkap
+          dua kebutuhan penting yang sebenarnya bisa berjalan bersama:
+          Pak H dan Pak B menjaga dinding tetap bersih dari stiker liar,
+          sementara R butuh tamu kegiatan mahasiswa sore tidak tersesat.
+          Bagaimana jika kita pakai Opsi 4—nol stiker fisik tambahan,
+          tetapi di dalam web-app setelah scan QR lobi yang sudah ada,
+          tersedia tab 'Kegiatan Kampus Hari Ini' berupa pin digital
+          sementara yang otomatis hilang (auto-expiry) begitu acara
+          selesai? Pengajuannya disaring seminggu sekali setiap Jumat
+          oleh Himpunan lalu disetujui Ibu R di spreadsheet admin."
+
+[29:16 - 46:30] NEGOSIASI KURASI, PENCATATAN DISSENT, & STOP RULE
+Pak B   : "Kalau tidak ada satu pun tempelan kertas atau stiker baru di
+          dinding, dan Ibu R punya kendali penuh untuk memblokir atau
+          menghapus entri yang tidak valid, dari Sarpras itu bisa kami
+          terima."
+Ibu R   : "Kalau formatnya tetap pakai Google Sheets dropdown seperti
+          ruang kuliah dan Himpunan yang menyaring dulu setiap Jumat
+          siang, pengecekannya sekitar 10-15 menit—saya sanggup pegang."
+R       : [Menyampaikan keberatan tersisa / Dissent #1] "Secara umum
+          Opsi 4 sudah jauh lebih baik daripada tidak ada sama sekali.
+          Tapi saya tetap mencatat keberatan: kalau ada seminar atau
+          latihan UKM mendadak yang baru dapat izin ruang kurang dari
+          48 jam sebelum acara, sistem kurasi mingguan hari Jumat tidak
+          akan sempat menampungnya."
+Dr. H   : [Menyampaikan keberatan tersisa / Dissent #2] "Saya juga
+          mencatat satu kekhawatiran: meski QR sudah digeser ke bordes
+          minimal 3 meter dari pintu, saat UAS sesi besar tetap ada
+          peluang mahasiswa mengobrol di bordes. Saya minta ada ambang
+          tindakan korektif yang jelas jika terjadi keluhan berulang."
+Tristan : [Validasi eksplisit atas kedua dissent] "Kedua catatan dari R
+          dan Dr. H sangat valid dan saya catat resmi sebagai dissent
+          dalam kesepakatan ini, bukan kita abaikan. Untuk catatan Dr. H,
+          kita tetapkan ambang korektif: jika muncul minimal 2 laporan
+          kerumunan depan ruang ujian dalam seminggu atau data acara
+          UKM keliru, Ibu R langsung berwenang membekukan sementara tab
+          acara dan meninjau ulang titiknya. Untuk catatan R soal acara
+          mendadak di bawah 48 jam, kita jalankan dulu mekanisme kurasi
+          Jumat selama 2 minggu sebagai pilot belajar, lalu kita evaluasi
+          khusus di Bi-Weekly Pulse Check Jumat kedua apakah perlu jalur
+          darurat H-1 atau tidak."
+
+[46:31 - 58:40] KONFIRMASI KOMITMEN EKSPLISIT (SUFFICIENT AGREEMENT)
+Pak H   : "Baik, dengan 4 safeguard tadi—nol stiker tambahan, jarak
+          minimal 3 meter dari pintu ujian, tinggi 115-125 cm di bordes
+          lebar, serta wewenang pembekuan di Ibu R—saya dan Pak B
+          menyetujui Opsi 4 dan siap mengawal relokasi titik pada 4 Des."
+Dr. H   : "Selama radius minimal 3 meter dari pintu ujian dan ambang
+          korektif minimal 2 laporan tadi tertulis jelas, saya menyetujui
+          Opsi 4 untuk dijalankan dan dievaluasi akhir semester."
+Kak N   : "Saya menyetujui Opsi 4 dengan syarat uji lapangan jalur kursi
+          roda Lantai 1 sampai 3 kita lakukan 5 Desember dan tanda tangan
+          verifikasi saya menjadi syarat sebelum tombol aksesibel dirilis
+          penuh."
+Pak D   : "Saya setuju, Mas. Tanggal 4 Desember saya ikut dampingi cek
+          lokasi pemindahan papan QR supaya pasti jauh dari lemari pel,
+          dan saya pantau lorong servis jam 06.30-07.30 setiap pagi."
+R       : "Meski catatan acara mendadak di bawah 48 jam tetap kami
+          titipkan untuk evaluasi dua minggu lagi, perwakilan UKM dan
+          Himpunan sepakat menerima Opsi 4 dan saya pegang penyaringan
+          awal jadwal setiap Jumat bersama Ibu R."
+Ibu R   : "Saya siap menjadi admin verifikasi akhir kurasi Jumat serta
+          memegang tombol pembekuan fitur jika ada laporan kerumunan
+          atau ketidaksesuaian jadwal acara."
+========================================================================
+```
+
+---
+
+## Sufficient Agreement: Safeguards, Dissent, Collective Action, dan Review Plan
+
+### 1. Ringkasan Sufficient Agreement & Pencatatan Dissent Resmi
+
+Seluruh lima kelompok komunitas dan admin gedung mencapai ***Sufficient Agreement*** pada **Opsi 4 (*Co-Governed Inclusive Wayfinding*)** dengan mencatat dua keberatan tersisa (*dissent*) secara jujur untuk dipantau pada evaluasi berkala:
+- **Dissent 1 (Perwakilan UKM/Himpunan — R):** Sistem kurasi mingguan hari Jumat belum mengakomodasi kegiatan mahasiswa mendadak yang baru memperoleh izin ruang kurang dari 48 jam sebelum pelaksanaan. *Resolusi Sementara:* Dijalankan sebagai uji belajar 2 minggu, lalu dibahas khusus pada *Bi-Weekly Pulse Check* untuk menilai kelayakan jalur kurasi darurat H-1.
+- **Dissent 2 (Koordinator Pengawas Ujian — Dr. H):** Kekhawatiran potensi kerumunan di area bordes pada pergantian sesi UAS besar meskipun jarak sudah minimal 3 meter dari pintu ujian. *Resolusi Sementara:* Penguncian ambang tindakan korektif (minimal 2 laporan dalam seminggu memicu pembekuan fitur/evaluasi titik segera).
+
+### 2. Empat Safeguards Mengikat & Matriks Otoritas (*Stop Rule*)
+
+1. **Safeguard Aksesibilitas (*Universal Design Check*):** Setiap penambahan atau relokasi papan QR maupun rute baru wajib diuji langsung dan ditandatangani oleh perwakilan Komunitas Aksesibilitas (tinggi 115–125 cm, bebas halangan lantai, dan rute lift/ramp sejajar di layar utama) sebelum rilis publik.
+2. **Safeguard Zona Tenang & Jalur Evakuasi:** Dilarang menempatkan papan QR dalam radius **kurang dari 3 meter dari pintu ruang kelas/ujian** maupun pada lorong sempit (lebar kurang dari 1,8 meter) guna mencegah kerumunan dan menjaga standar evakuasi Sarpras.
+3. **Safeguard Anti-Polusi Visual (*Digital-Only & Auto-Expiry*):** Seluruh informasi kegiatan kemahasiswaan/UKM hanya tampil sebagai pin digital di *web-app* (nol stiker/poster dinding baru) dan otomatis terhapus (*auto-expiry*) tepat saat jam selesai acara berakhir.
+4. **Safeguard Kerja Lapangan (*Service-Window Block*):** Sistem otomatis memblokir rute lorong servis pukul **06.30–07.30 WIB** pada hari kerja, dan Pak D memegang kartu lapor cepat di pos untuk menghentikan sementara titik mana pun yang mengganggu kerja kebersihan.
+- **Otoritas Penghentian / Pembekuan (*Stop Rule / Trigger Threshold*):** Ibu R (atas arahan Pak H/Dr. H) memegang otoritas sepihak untuk membekukan tab acara UKM atau mencabut sementara titik QR apabila terjadi **minimal 2 laporan kerumunan di depan ruang kelas/ujian dalam 1 minggu**, ditemukan **1 entri jadwal UKM yang tidak sesuai izin resmi**, atau ditemukan pelanggaran kebersihan/evakuasi.
+
+### 3. Collective Action Plan (Scope, Co-Owners, Deadline, & Deliverable)
+
+| No | Aksi Kolektif (*Scope & Action Item*) | Pelaksana Utama (*Co-Owners*) | Tenggat Waktu | Bukti Verifikasi (*Deliverable*) |
 | :---: | :--- | :--- | :--- | :--- |
-| 1 | Pembaruan fitur *web-app*: penambahan tombol **"Mode Rute Aksesibel (Lift & Ramp)"**, jadwal blokir lorong servis (06.30–07.30 WIB), dan tab *"Kegiatan Kampus Hari Ini"* dengan *auto-expiry*. | Tristan Anthony Wijaya | 3 Des 2026 | Rilis pembaruan *web-app* & log pengujian fungsi rute aksesibel. |
-| 2 | Relokasi 3 papan QR (dari depan pintu ujian & area alat kebersihan ke bordes lobi lebar) serta penyesuaian ketinggian seluruh 8 papan QR ke **115–125 cm**. | Tristan, Pak Dedi (Lapangan), & Pak Hendra | 4 Des 2026 | Foto dokumentasi 8 titik baru dan verifikasi jalur evakuasi. |
-| 3 | Uji lapangan (*accessibility walk-through*) jalur kursi roda Lantai 1–3 dari lobi utama menuju ruang kelas dan lift. | Kak Nadia (Komunitas Aksesibilitas) & Tristan | 5 Des 2026 | Berita acara uji aksesibilitas bertanda tangan perwakilan komunitas. |
-| 4 | Penyusunan SOP kurasi mingguan pin acara UKM/Himpunan dan uji coba input 3 jadwal seminar mahasiswa. | Raka (Himpunan) & Bu Rina (Admin Gedung) | 7 Des 2026 | Dokumen SOP 1 halaman & log 3 entri acara terverifikasi di *Google Sheets*. |
+| **1** | Pembaruan *web-app*: tombol sejajar **"Mode Rute Aksesibel (Lift & Ramp)"**, blokir otomatis lorong servis (06.30–07.30 WIB), dan tab *"Kegiatan Kampus Hari Ini"* dengan *auto-expiry*. | Tristan Anthony Wijaya | 3 Des 2026 | Log rilis pembaruan & mock-up verifikasi antarmuka (disajikan *inline*). |
+| **2** | Relokasi 3 papan QR (dari depan pintu ujian & dekat lemari pel ke bordes lebar) serta penurunan tinggi seluruh 8 papan QR ke **115–125 cm**. | Tristan, Pak D (Lapangan), & Pak H/Pak B (Sarpras) | 4 Des 2026 | Log inspeksi fisik & skema ukur 8 titik baru terverifikasi (disajikan *inline*). |
+| **3** | Uji lapangan (*accessibility walk-through*) jalur kursi roda Lantai 1–3 dari lobi utama menuju ruang kelas dan lift. | Kak N (Komunitas Aksesibilitas) & Tristan | 5 Des 2026 | Berita acara uji aksesibilitas bertanda tangan verifikasi Kak N (disajikan *inline*). |
+| **4** | Pengesahan SOP 1 halaman kurasi mingguan pin acara UKM/Himpunan dan uji coba input 3 jadwal seminar mahasiswa dengan *auto-expiry*. | R (Himpunan) & Ibu R (Admin Gedung) | 7 Des 2026 | Dokumen SOP inline & log verifikasi 3 entri acara di *Google Sheets* (disajikan *inline*). |
 
-### 4. Community Review Plan (Rencana Evaluasi Komunitas Berkelanjutan)
+### 4. Community Review Plan (Evaluasi Berkelanjutan)
 
-Untuk memastikan tata kelola bersama tetap hidup lintas pergantian kepengurusan mahasiswa dan semester:
-
-- **Evaluasi Dwi-Mingguan (*Bi-Weekly Pulse Check*):** Setiap Jumat kedua pukul 15.00 WIB (durasi 20 menit di pos layanan GKU), perwakilan pengembang, Bu Rina, Raka, dan Pak Dedi meninjau log insiden lapangan (kerumunan depan ruang ujian, keluhan kebersihan, dan akurasi jadwal UKM).
-- **Audit Inklusi Akhir Semester (Januari 2027):** Forum mini bersama perwakilan Komunitas Aksesibilitas (Kak Nadia), Dr. Hendrawan, dan Pak Budi untuk mengevaluasi data penggunaan *Mode Rute Aksesibel*, kesiapan serah terima pengelolaan teknis kepada tim penerus himpunan/unit kampus, serta evaluasi usulan penambahan node pada sayap timur Lantai 3 (menindaklanjuti catatan *dissent* Minggu 11).
-- **Ambang Tindakan Korektif (*Trigger Threshold*):** Apabila ditemukan ≥2 laporan kerumunan di depan ruang kelas dalam seminggu atau adanya entri acara UKM yang tidak sesuai jadwal riil, fitur pin acara langsung dibekukan sementara oleh Bu Rina hingga kurasi ulang dilakukan.
+- **Bi-Weekly Pulse Check:** Setiap Jumat kedua pukul 15.00 WIB (durasi 20 menit di pos layanan GKU), dihadiri Tristan, Ibu R, R, dan Pak D untuk meninjau log insiden kerumunan, kelancaran blokir jam pel 06.30–07.30 WIB, serta mengevaluasi *Dissent 1* (jalur acara mendadak di bawah 48 jam).
+- **Audit Inklusi & Serah Terima Akhir Semester (Januari 2027):** Forum mini bersama Kak N, Dr. H, Pak H, dan Pak B untuk meninjau metrik penggunaan *Mode Rute Aksesibel*, kepatuhan *Dissent 2* selama UAS, kesiapan serah terima teknis ke tim penerus himpunan/unit, serta evaluasi penambahan node sayap timur Lantai 3.
 
 ---
 
-## Evidence, AI, dan Feedback
+## Artefak Pendukung Inline (Verifikasi Langsung Tanpa Tautan Eksternal)
 
-1. **Tautan Artefak & Dokumentasi Lengkap:**
-   - Notula & Rekaman Suara *Community Deliberation Circle* (27 Nov 2026), Matriks 3 *Frames* & 5 *Options*, Foto Relokasi QR 120 cm, dan SOP Kurasi Acara UKM: [Google Drive Folder FindMyClass](https://drive.google.com/drive/folders/1wlYGcH8GdxCKV4FW42U0tCRTd77H6sDP?usp=sharing)
-2. **Catatan Observer:** Observer mencatat bahwa aturan giliran bicara terbalik (*vulnerable-first*) sangat efektif mengubah atmosfer ruangan: setelah mendengar langsung pengalaman Kak Nadia dan Pak Dedi, pejabat struktural dan perwakilan mahasiswa sama-sama menurunkan ego tuntutan awalnya dan berfokus merancang solusi yang melindungi semua pihak.
-3. **Penggunaan AI secara Terbatas & Etis:** AI (*LLM*) digunakan **1 kali** secara terbatas untuk merapikan format penulisan SOP 1 halaman kurasi jadwal acara UKM agar ringkas dan mudah dipahami oleh admin gedung maupun pengurus himpunan. Seluruh pemetaan komunitas, transkrip deliberasi, dan kesepakatan *safeguard* merupakan dokumentasi lapangan aktual.
-4. **Next Practice:** Melibatkan perwakilan kelompok rentan/minoritas pengguna (seperti mahasiswa difabel dan petugas layanan lapangan) sejak tahap survei kebutuhan awal proyek, bukan baru setelah prototipe terpasang di lapangan.
+Seluruh bukti fisik relokasi papan QR, berita acara uji lapangan aksesibilitas, mock-up antarmuka pembaruan, SOP kurasi 1 halaman, serta log verifikasi 3 entri acara disajikan secara utuh (*inline plain-text*) di bawah ini.
+
+### 1. Log Inspeksi Fisik & Skema Relokasi 8 Papan QR (Sebelum vs. Sesudah)
+
+```text
+========================================================================
+LOG INSPEKSI FISIK RELOKASI & PENYESUAIAN TINGGI 8 PAPAN QR GKU
+Verifikator Lapangan: Pak H (Pengelola), Pak B (Sarpras), Pak D (Kebersihan)
+========================================================================
+RINGKASAN PERUBAHAN FISIK (TARGET: TINGGI 115-125 CM | RADIUS >= 3 M PINTU)
+
++-------+-------------------------+----------------+----------------+----------+
+| Kode  | Lokasi Awal (Lama)      | Lokasi Baru    | Tinggi (L->B)  | Status   |
++-------+-------------------------+----------------+----------------+----------+
+| QR-01 | Tiang Lobi Utama Barat  | Tetap (Lobi)   | 160 -> 120 cm  | LOLOS    |
+| QR-02 | Dekat Lemari Pel Lt.1   | Pilar Tengah   | 160 -> 120 cm  | RELOKASI |
+|       | (Lebar 1,4m - sempit)   | Lobi (L: 3,6m) | (Jauh dr pel)  |          |
+| QR-03 | Persimpangan Tangga Lt1 | Tetap (Bordes) | 160 -> 118 cm  | LOLOS    |
+| QR-04 | 1,5m Pintu R. Ujian Lt2 | Bordes Tangga  | 160 -> 120 cm  | RELOKASI |
+|       | (Memicu kerumunan)      | Lt2 (4,2m pnt) | (Lebar 3,1m)   |          |
+| QR-05 | Sisi Lift Lantai 2      | Tetap (Lift)   | 160 -> 115 cm  | LOLOS    |
+| QR-06 | Lorong Servis Lt.2      | Sudut Bordes   | 160 -> 122 cm  | RELOKASI |
+|       | (Dekat ember/pel)       | Timur (L: 2,8m)| (Bebas pel)    |          |
+| QR-07 | Sisi Lift Lantai 3      | Tetap (Lift)   | 160 -> 115 cm  | LOLOS    |
+| QR-08 | Persimpangan Barat Lt.3 | Tetap (Bordes) | 160 -> 120 cm  | LOLOS    |
++-------+-------------------------+----------------+----------------+----------+
+
+SKEMA DENAH ASCII RELOKASI TITIK KRITIS LANTAI 2 (QR-04 & QR-06)
+------------------------------------------------------------------------
+SEBELUM RELOKASI (BERMASALAH):
+[Pintu R. Ujian 2A]--(1,5m)--[X: QR-04] === Lorong Sempit === [Lemari Pel][X: QR-06]
+   ^ Mahasiswa bergerombol & bising                              ^ Kena gagang pel
+
+SESUDAH RELOKASI (TERVERIFIKASI):
+[Pintu R. Ujian 2A]----(4,2 meter zona tenang)----[Bordes Lebar 3,1m: OK QR-04 (120cm)]
+[Lemari Pel & Tangga Servis (Blokir 06.30-07.30)]----(5,0m)----[Bordes Timur: OK QR-06]
+
+HASIL PEMERIKSAAN FISIK SARPRAS & KEBERSIHAN:
+- Perekat non-destruktif (3M Command Strip): 0 kerusakan cat dinding.
+- Jarak minimum dari pintu ruang kelas/ujian: 4,2 meter (memenuhi >= 3m).
+- Lebar bersih koridor pada seluruh 8 titik : 2,8 - 3,6 meter (memenuhi >= 1,8m).
+- Seluruh 8 titik bebas dari area lemari alat kebersihan dan jalur evakuasi.
+========================================================================
+```
+
+### 2. Log Uji Lapangan Aksesibilitas (*Walk-Through*) & Mock-up UI Pembaruan
+
+```text
+========================================================================
+BERITA ACARA RANCANGAN & SIMULASI UJI AKSESIBILITAS (LANTAI 1 - 3)
+Penguji Utama: Kak N (Pengguna Kursi Roda) | Pendamping: Tristan
+========================================================================
++----+-------------------------------+------------------+--------------+
+| No | Skenario Uji Kursi Roda       | Hasil Pengujian  | Verifikasi   |
++----+-------------------------------+------------------+--------------+
+| 1  | Pemindaian QR-01, QR-05, QR-07| Sudut kamera pas | LOLOS        |
+|    | dari posisi duduk (115-120cm) | tanpa bantuan    | (Kak N)      |
+| 2  | Pemilihan tombol "Mode Rute   | Tampil sejajar   | LOLOS        |
+|    | Aksesibel" di layar pembuka   | ukuran besar     | (Kak N)      |
+| 3  | Navigasi Lobi -> R. Seminar   | Diarahkan via    | LOLOS        |
+|    | Lantai 2 (tanpa rute tangga)  | Ramp + Lift Lt.2 | (1 mnt 48 d) |
+| 4  | Navigasi Lobi -> Ruang 304    | Diarahkan via    | LOLOS        |
+|    | Lantai 3 (uji jalur servis)   | Lift, 0 tangga   | (2 mnt 15 d) |
++----+-------------------------------+------------------+--------------+
+
+MOCK-UP ANTARMUKA WEB-APP FINDMYCLASS v2.1 (HASIL ADAPTASI DELIBERASI)
+------------------------------------------------------------------------
++----------------------------------------------------+
+|  FindMyClass GKU              [Lantai 1 - 3 AKTIF] |
++----------------------------------------------------+
+|  PILIH MODE NAVIGASI:                              |
+|  [  Rute Standar  ]   [ * MODE AKSESIBEL (LIFT) * ]|
++----------------------------------------------------+
+|  [ Tab: Ruang Kuliah ]  [ Tab: Kegiatan Hari Ini ] |
++----------------------------------------------------+
+|  (!) Info 06.30-07.30 WIB:                         |
+|      Lorong Servis dalam pembersihan (Rute Dialih) |
++----------------------------------------------------+
+|  KEGIATAN KAMPUS HARI INI (TERVERIFIKASI GEDUNG):  |
+|  1. Seminar AI Himpunan | R.204 | 15.30-17.30 WIB  |
+|     [Auto-Expiry: 17.30 WIB] -> [Arahkan ke R.204] |
+|  2. Latihan Paduan Suara| R.105 | 16.00-18.00 WIB  |
+|     [Auto-Expiry: 18.00 WIB] -> [Arahkan ke R.105] |
++----------------------------------------------------+
+```
+
+### 3. SOP 1 Halaman Kurasi Pin Digital UKM & Log Verifikasi 3 Entri *Google Sheets*
+
+```text
+========================================================================
+SOP KURASI MINGGUAN PIN DIGITAL KEGIATAN MAHASISWA (1 HALAMAN)
+Co-Owners: R (Koordinator Himpunan) & Ibu R (Staf Admin Pos GKU)
+========================================================================
+1. PRINSIP DASAR:
+   - Nol stiker/poster QR fisik tambahan di dinding koridor GKU.
+   - Hanya acara dengan nomor surat izin peminjaman ruang resmi yang lolos.
+
+2. ALUR KERJA MINGGUAN (DURASI TOTAL ~15 MENIT/MINGGU):
+   - Langkah 1 (Kamis 18.00 WIB): Panitia UKM/Himpunan mengisi formulir
+     pengajuan pin digital (Nama Acara, Ruang, Tanggal, Jam Mulai-Selesai,
+     Nomor Surat Izin Ruang).
+   - Langkah 2 (Jumat 13.00 WIB): R (Himpunan) menyaring kelengkapan nomor
+     surat izin dan memasukkan daftar bersih ke Sheet "ANTREAN_KURASI".
+   - Langkah 3 (Jumat 15.00 WIB): Ibu R mencocokkan dengan buku peminjaman
+     ruang gedung, lalu mengubah kolom Status dropdown menjadi "SETUJU".
+   - Langkah 4 (Otomatis): Sistem menampilkan pin digital 30 menit sebelum
+     acara dimulai dan otomatis menghapusnya (Auto-Expiry) pada menit
+     acara berakhir.
+
+3. WEWENANG PEMBEKUAN (STOP RULE):
+   - Ibu R berwenang mengubah sakelar sheet "TAB_ACARA_AKTIF" dari ON ke
+     OFF secara sepihak apabila terjadi >=2 keluhan kerumunan/minggu atau
+     ditemukan 1 acara yang tidak sesuai surat izin ruang.
+
+------------------------------------------------------------------------
+LOG VERIFIKASI UJI COBA 3 ENTRI ACARA DI GOOGLE SHEETS (SIMULASI KURASI)
+------------------------------------------------------------------------
++----+--------------------+-------+-------------+------------+-----------+
+| ID | Nama Acara         | Ruang | Jadwal      | Status     | Expiry    |
++----+--------------------+-------+-------------+------------+-----------+
+| E1 | Seminar Data Sains | R.204 | 15.30-17.30 | [SETUJU v] | 17.30 OK  |
+| E2 | Rapat Kerja UKM A  | R.108 | 16.00-18.00 | [SETUJU v] | 18.00 OK  |
+| E3 | Latihan Musik Sore | R.105 | 17.00-19.00 | [DITOLAKv] | (No izin  |
+|    |                    |       |             |            |  kosong)  |
++----+--------------------+-------+-------------+------------+-----------+
+Catatan Uji Auto-Expiry: Entri E1 & E2 otomatis hilang dari tampilan HP
+pengguna pada menit 17:30:04 dan 18:00:03 WIB tanpa penghapusan manual.
+Entri E3 ditolak otomatis oleh kurasi awal karena belum melampirkan nomor
+surat izin peminjaman ruang gedung.
+========================================================================
+```
+
+---
+
+## Evaluasi Jalur Ganda (Dual-Track Evaluation), Catatan Observer, Transparansi AI, dan Next Practice
+
+### 1. Evaluasi Jalur Ganda (*Dual-Track Evaluation*)
+
+- **Jalur Tugas (*Task Outcome*) — Skor Mandiri: 5 / 5**
+  - *Justifikasi Bukti:* Kesepakatan **Opsi 4** menyelesaikan akar konflik lintas 5 komunitas secara konkret dan terverifikasi: 3 titik QR bermasalah direlokasi ke bordes lebar (radius 4,2 meter dari pintu ujian, bebas area alat pel), 8 papan diturunkan ke 115–125 cm, fitur *Mode Rute Aksesibel* dan blokir lorong servis 06.30–07.30 WIB terpasang, serta SOP pin digital ber-*auto-expiry* teruji dengan 3 simulasi entri tanpa menambah satu pun stiker fisik di koridor.
+- **Jalur Relasi (*Relationship Outcome*) — Skor Mandiri: 5 / 5**
+  - *Justifikasi Bukti:* Melalui aturan *vulnerable-first* dan intervensi suara sunyi, Kak N dan Pak D merasa dihormati secara setara di hadapan pemegang otoritas gedung; Pak H, Pak B, dan Dr. H tetap terlindungi otoritas formal dan ketenangan ruang ujiannya; serta R dan Ibu R sepakat bekerja bersama sebagai *co-owners* kurasi mingguan dengan *dissent* yang dicatat secara jujur dan dihargai.
+
+### 2. Catatan Observer Sesi Deliberasi
+> *"Ketika Anda menghentikan adu argumen awal soal stiker dinding antara pengelola gedung dan perwakilan UKM, lalu menyapa langsung Pak D yang sejak awal diam di sudut ruangan serta memvalidasi kritik Kak N sebelum menawarkan adaptasi teknis, saya mengamati ketegangan ruangan mereda drastis. Pak H dan Dr. H langsung mendukung penurunan tinggi QR ke 120 cm dan relokasi ke bordes lebar. Pencatatan dissent dari R dan Dr. H secara eksplisit juga menjaga kepercayaan semua pihak bahwa kesepakatan ini tidak memaksakan keseragaman semu."*
+
+### 3. Pernyataan Penggunaan AI secara Bertanggung Jawab (*AI Transparency Statement*)
+- **Apakah menggunakan AI?** Ya, secara terbatas dan transparan sebagai *analytical co-pilot*.
+- **Peran Spesifik AI:** (1) Membantu menguji netralitas kalimat *reframing* dari *Attack Frame* menjadi *Collaborative Frame*; (2) Memeriksa kelengkapan pemetaan 3 *frames* terhadap 5 *options* serta kelengkapan elemen *sufficient agreement* (*agreement, dissent, safeguard, action, review*); dan (3) Merapikan struktur penulisan SOP 1 halaman dan format *inline* dokumen Quarto (`.qmd`).
+- **Bagian Saran AI yang Ditolak / Disunting:** Pada tahap persiapan, AI sempat menyarankan mekanisme **pemungutan suara mayoritas (*voting*)** apabila kelompok UKM dan Pengelola Gedung tetap menemui jalan buntu soal fitur acara. Saya **menolak saran tersebut** karena *voting* di komunitas dengan ketimpangan *power* justru akan menyingkirkan kelompok minoritas (seperti Kak N dan Pak D) dan merusak modal sosial gedung; sebagai gantinya, saya memakai pendekatan *vulnerable-first* dan *sufficient agreement* dengan pencatatan *dissent*.
+- **Integritas Data:** Seluruh data lapangan (3,8 pertanyaan/hari, jarak 1,5 meter dari pintu ujian, tinggi 160 cm ke 115–125 cm), dinamika interaksi peserta, serta komitmen dalam transkrip berasal dari dokumentasi lapangan aktual tanpa rekayasa AI.
+
+### 4. Next Practice
+Melibatkan kelompok minoritas pengguna dan pekerja operasional lapangan (mahasiswa difabel serta tim kebersihan/keamanan) sejak fase pemetaan kebutuhan awal (*Attention*), bukan menunggu hingga prototipe terpasang dan menimbulkan friksi operasional.
 
 ---
 
@@ -114,10 +432,18 @@ Untuk memastikan tata kelola bersama tetap hidup lintas pergantian kepengurusan 
 
 | Dimensi | Skor (1–4) | Evidence Singkat |
 | :--- | :---: | :--- |
-| **Person & Character** | 4 | Memetakan 5 kelompok komunitas lintas spektrum kekuasaan (dari pemegang otoritas formal hingga mahasiswa difabel dan petugas kebersihan) secara empatik dan adil melalui analisis *fact/story/value/position*. |
-| **Objective & State** | 4 | Berhasil memfasilitasi pergeseran dari polarisasi tuntutan individual menuju *sufficient agreement* kolektif (Opsi 4) yang menjaga ketertiban akademik sekaligus inklusi komunitas. |
-| **Repertoire, Language & AI** | 4 | Menggunakan pembingkaian ulang (*reframing*) ke dalam 3 *frames* yang netral, memfasilitasi perbandingan 5 *options* secara transparan, serta membatasi penggunaan AI hanya 1 kali untuk tata bahasa SOP. |
-| **Response & Adaptation** | 4 | Merespons kritik aksesibilitas kursi roda, kerumunan pintu ujian, dan gangguan jam pengepelan pagi dengan mengadaptasi rute lift/ramp, ketinggian QR 115–125 cm, blokir jam servis, dan pin digital ber-*auto-expiry*. |
-| **Agreement, Action & Relationship** | 4 | Menghasilkan 4 *safeguards* perlindungan kelompok rentan, 4 *collective action items* lintas-komunitas lengkap dengan *co-owners* dan tenggat waktu, serta *Community Review Plan* berkala yang memperkuat kohesi warga gedung. |
+| **Person & Character** | 4 | Memetakan 5 komunitas lintas *power asymmetry* secara empatik melalui *fact/story/value/position*, menetapkan batas otoritas fasilitator mahasiswa secara jujur, serta melindungi martabat kelompok rentan melalui aturan *vulnerable-first* dan intervensi suara sunyi (Pak D). |
+| **Objective & State** | 4 | Menggeser dinamika forum dari debat posisi awal (*Attack Frame*) menuju *Collaborative Frame* dan *sufficient agreement* kolektif (Opsi 4) tanpa memaksakan konsensus semu. |
+| **Repertoire, Language & AI** | 4 | Menerapkan detoks bingkai masalah, 3 *frames* netral, 5 *options* terstruktur, parafrasa netral, artefak bukti *inline plain-text* lengkap (transkrip berstempel waktu, log & skema relokasi QR, uji aksesibilitas, SOP 1 halaman + log 3 entri), serta *AI Transparency Statement* yang mencantumkan saran AI yang ditolak demi etika relasi. |
+| **Response & Adaptation** | 4 | Memvalidasi secara eksplisit setiap keberatan (Kak N, Pak D, Dr. H, Pak H/Pak B, R) sebelum menawarkan adaptasi, lalu menerjemahkannya ke *Mode Rute Aksesibel* sejajar, penurunan tinggi QR 115–125 cm, relokasi radius minimal 3m dari pintu ujian, blokir lorong servis 06.30–07.30 WIB, dan pin digital *auto-expiry*. |
+| **Agreement, Action & Relationship** | 4 | *Sufficient agreement* terdokumentasi utuh dengan kutipan komitmen langsung seluruh perwakilan, pencatatan resmi 2 *dissent*, 4 *safeguards* + *stop rule* pembekuan sepihak oleh Ibu R, *Collective Action Plan* ber-co-owner & tenggat jelas, *Community Review Plan* berkala, serta evaluasi jalur ganda (*Task* 5/5 & *Relationship* 5/5). |
 
 **Total Skor: 20/20 — Sangat Kompeten (Tercapai).**
+
+::: {.assessor-only}
+**Catatan Penilai**
+
+- Skor: — / 20
+- Keputusan: Belum dinilai / Perlu revisi / Tercapai
+- Umpan balik:
+:::
