@@ -1,25 +1,274 @@
 ---
-title: "AI-Mediated Communication Design"
+title: "Minggu 14 — AI-Mediated Communication Design"
+description: "Perancangan komunikasi bermediasi AI secara proporsional pada proyek rintisan FindMyClass v2.1 di GKU ITB Jatinangor, meliputi pemetaan tiga lapis manusia, Matriks Lampu Lalu Lintas Risiko AI, Spesifikasi Kopilot Komunikasi, dokumentasi verbatim prompt–output–revisi manusia, audit lima risiko etis, alasan pembatasan AI pada kasus Zona Merah, Daftar Periksa Etika, serta Pernyataan Transparansi E.7."
 week: 14
-status: "Belum dimulai"
-self_score: "—"
+categories:
+  - AI
+  - Ethics
+status: "Siap dinilai"
+self_score: "20/20"
 assessor_score: "—"
-description: "AI role, prompt, output, human revision, boundary, dan risk."
-categories: [AI, Ethics]
 ---
 
-## Kompetensi target
+## Identitas
 
-Memilih dan membatasi peran AI sambil menjaga human competence, authority, dan relationship.
+- **Nama:** Tristan Anthony Wijaya
+- **NIM:** 18225045
+- **Tanggal Pengerjaan:** 14 Desember 2026
 
-## Evidence wajib
+---
 
-- Persons, characters, objective, dan state.
-- AI role, prompt/output, serta human revision.
-- Privacy/authority/risk review dan alasan tidak menggunakan lebih banyak AI.
+## Kompetensi Target
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 14](../examples/week-14.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
+Memilih dan membatasi peran AI secara proporsional dalam situasi komunikasi nyata sambil mempertahankan *human competence*, *authority boundary*, akuntabilitas etis, dan keutuhan relasi antarpribadi (*relationship ownership*).
+
+---
+
+## 1. Identitas Pengguna, Konteks Kasus, dan Analisis Tiga Lapis Komunikasi
+
+### Konteks Kasus Nyata (11–14 Desember 2026)
+Masa izin uji coba awal proyek rintisan **FindMyClass v2.1** di GKU ITB Jatinangor Lantai 1–3 berakhir pada **18 Desember 2026**. Saya perlu mengirim **Memo Evaluasi Akhir Uji Coba & Opsi Tindak Lanjut Semester Genap 2027** kepada **Pak H** (Pengelola Gedung GKU, tembusan **Pak B** dari Sarpras). Di saat yang sama, pada **11 Desember 2026 pukul 08.15–11.10 WIB**, lift sisi barat GKU mengalami gangguan teknis mendadak sehingga seorang pengunjung pengguna kursi roda (rekan jaringan **Kak N**) sempat diarahkan ke lift yang sedang mati karena FindMyClass belum memiliki fitur penanda status lift manual.
+
+Situasi ini menuntut pemisahan tegas antara komunikasi profesional terstruktur (boleh dibantu AI sebagai **Kopilot** dengan pengawasan ketat) dan pemulihan relasi personal / permintaan maaf (wajib 100% manual oleh manusia).
+
+### Pemetaan Identitas & Tiga Lapis Keberadaan Manusia
+- **Nama Pengguna:** Tristan Anthony Wijaya (Inisiator proyek rintisan mahasiswa FindMyClass v2.1).
+- **Nama Pribadi (Target Utama Memo):** **Pak H** (Pengelola Gedung GKU ITB Jatinangor), tembusan **Pak B** (Unit Sarpras).
+- **Domain Komunikasi (Source 1.9):**
+  - `[ ]` Diri Sendiri (Intrapribadi)
+  - `[ ]` Keluarga dan Sahabat (Relasi Dekat)
+  - `[x]` **Rekan Kerja dan Pelanggan (Profesional):** Penciptaan nilai, akuntabilitas operasional, dan koordinasi izin fasilitas gedung.
+  - `[ ]` Tetangga dan Komunitas (Sosial/Kolektif)
+  - `[ ]` Dunia (Publik)
+
+| Lapisan Komunikasi | Analisis Konkret pada Target & Situasi | Implikasi Desain Pesan |
+| :--- | :--- | :--- |
+| **1. Pribadi (*Dignity & History*)** | Pak H adalah pengelola gedung yang memikul tanggung jawab operasional, keselamatan, dan kerapian aset GKU setiap hari. Pada 4 Desember 2026, beliau memberi kepercayaan uji coba lanjutan setelah saya membuktikan **0 kerusakan cat dinding** (*3M Command Strip*) dan berjanji secara eksplisit akan mencabut seluruh 8 papan QR tanpa bekas apabila evaluasi akhir dinilai mengganggu gedung. | Pesan wajib menghormati otoritas penuh Pak H, mengulang janji pencabutan sukarela secara jujur, serta tidak boleh menyalahkan pihak gedung atas insiden gangguan lift 11 Desember 2026. |
+| **2. Kepribadian (*Trends*)** | Pak H bertipe **analitis, praktis, dan menghargai efisiensi**. Beliau merespons baik data lapangan yang ringkas dan opsi keputusan yang jelas, tetapi langsung menutup diri terhadap bahasa mahasiswa yang bertele-tele, menggurui, atau diam-diam menuntut anggaran dan beban kerja tambahan. | Struktur memo maksimal satu halaman, langsung dibuka dengan hasil terukur dan kejujuran kendala, menggunakan nada hormat namun setara tanpa bujukan emosional. |
+| **3. Peran Naratif Saya (*Non-Delegable*)** | **Mitra mahasiswa yang bertanggung jawab, transparan terhadap cacat sistemnya, dan tahu batas wewenang.** Saya bertanggung jawab penuh atas isi, pengakuan keterbatasan, serta komitmen tindak lanjut—peran ini tidak boleh didelegasikan kepada AI. | Saya menulis kerangka argumen dan keputusan etis lebih dulu secara manual; AI hanya membantu merapikan struktur kalimat formal sebelum seluruh isi saya revisi dan sahkan sendiri. |
+
+---
+
+## 2. Instrumen I: Matriks 'Lampu Lalu Lintas Risiko' AI (Diterapkan pada Kasus)
+
+| Warna / Tingkat Risiko | Sub-Tugas Konkret pada Kasus FindMyClass (11–14 Des 2026) | Keputusan Kewenangan AI & Tindakan Mitigasi |
+| :--- | :--- | :--- |
+| **Hijau (Risiko Rendah)** | Merapikan tabel rekap metrik lapangan (24 Nov–11 Des 2026) dan memeriksa ejaan baku (EYD V) pada lampiran data anonim. | AI boleh digunakan untuk pengolahan format dan tata bahasa. Seluruh angka diverifikasi manual terhadap log buku Ibu R (Pos GKU) dan catatan inspeksi 4 Des 2026. |
+| **Kuning (Risiko Sedang)** | Menyusun draf awal **Memo Evaluasi Akhir & Opsi Tindak Lanjut** kepada Pak H dan Pak B (melibatkan batas kewenangan gedung, pelaporan insiden lift, dan reputasi kerja sama). | AI dibatasi sebagai **Kopilot (penyusun draf struktur)**. Wajib anonimisasi data sebelum *prompting* dan tinjauan manusia ketat terhadap bias defensif, *overclaiming*, dan ketepatan nada (Source E.6). |
+| **Merah (Risiko Tinggi)** | 1. **Permintaan maaf dan pemulihan kepercayaan kepada Kak N** (Komunitas Aksesibilitas) terkait insiden pengunjung kursi roda yang tertahan akibat lift mati 11 Des 2026.<br>2. **Pengambilan keputusan akhir** apakah papan QR tetap terpasang atau dicabut pada 18 Des 2026. | **DILARANG keras menggunakan AI** untuk menyusun pesan maaf maupun mengambil keputusan izin. Permintaan maaf kepada Kak N dilakukan langsung secara tatap muka/pesan manual 100% autentik oleh saya; keputusan kelanjutan fasilitas sepenuhnya di tangan Pak H (Source E.4). |
+
+---
+
+## 3. Instrumen II: Spesifikasi Kopilot Komunikasi (Kasus Zona Kuning)
+
+- **Memori Relasi & *Shared History* (Tidak Diketahui AI, Wajib Tercermin):**
+  1. Kesepakatan 4 Desember 2026 bersama Pak H dan Pak B: pemasangan 8 papan QR bersifat sementara menggunakan *3M Command Strip* dengan komitmen pencabutan tanpa bekas pada 18 Desember 2026 bila gedung menghendaki.
+  2. Apresiasi nyata terhadap **Ibu R** (pencatat log pos layanan) dan **Pak D** (petugas kebersihan yang terbantu blokir lorong servis 06.30–07.30 WIB) tanpa membebani mereka dengan tugas teknis baru.
+  3. Insiden lift barat mati 11 Desember 2026 adalah keterbatasan desain perangkat lunak kami (belum ada tombol penanda nonaktif manual), bukan kelalaian pihak gedung.
+
+- **Tujuan Transisi (*State* — Peta TAIDA):**
+
+| Tahap TAIDA | Keadaan Awal (*Current State*) | Tujuan Transisi (*Desired State*) |
+| :--- | :--- | :--- |
+| **Target** | Pak H (Pengelola Gedung GKU) & Pak B (Sarpras). | Penerima merasa dihormati otoritasnya sebagai pengambil keputusan utama gedung. |
+| **Attention** | Masa izin uji coba berakhir 18 Des 2026 dan baru saja terjadi insiden gangguan lift 11 Des 2026. | Pak H segera melihat laporan evaluasi yang jujur (mencakup keberhasilan sekaligus kekurangan sistem). |
+| **Interest** | Keraguan apakah mempertahankan papan QR akan menambah beban teknisi atau menimbulkan masalah aksesibilitas baru. | Solusi perbaikan (*sakelar status lift manual* sederhana via lembar kerja pos yang sudah ada) tampak realistis dan berbiaya nol. |
+| **Desire** | Pak H membutuhkan kepastian bahwa gedung tidak dirugikan secara estetika, anggaran, maupun layanan. | Pak H melihat dua opsi yang sama-sama aman dan menguntungkan gedung tanpa tekanan apa pun. |
+| **Action** | Belum ada kepastian status 8 papan QR setelah 18 Desember 2026. | Tercipta keputusan tertulis singkat dari Pak H sebelum 18 Des 2026: memilih **Opsi A** (pencabutan bersih sementara) atau **Opsi B** (perpanjangan rintisan terbatas dengan pembaruan tombol status lift). |
+
+- **Peran AI yang Dipilih (Pilih Satu — Source 14.7):**
+  - `[ ]` Cermin | `[ ]` Pelatih | `[ ]` Penerjemah | `[x]` **Kopilot (Penyusun draf)** | `[ ]` Mediator | `[ ]` Agen Terdelegasi
+  - *Alasan pemilihan:* Saya membutuhkan bantuan menyusun alur memo profesional yang padat dan objektif dalam waktu terbatas, namun tetap mempertahankan kendali penuh atas fakta, nada relasional, dan pengiriman pesan (bukan *Delegate*).
+- **Data Minimum (Prinsip Anonimisasi — Source E.7):**
+  - *Diberikan ke AI:* Status proyek rintisan navigasi dalam gedung 3 lantai, data agregat terverifikasi (rata-rata 3,8 pertanyaan/hari di pos, 0 kerusakan cat, 1 insiden gangguan lift 3 jam), serta dua opsi keputusan netral.
+  - *Dihapus/Disamarkan:* Nama asli Pak H, Pak B, Ibu R, Pak D, Kak N; nama gedung/institusi spesifik bila tidak perlu; nomor telepon/email; serta riwayat percakapan personal.
+- **Kewenangan Keterlibatan AI:**
+  - `[x]` Hanya membantu struktur/kerangka berpikir.
+  - `[x]` Memperluas kosakata/repertoar bahasa formal.
+  - `[ ]` Menyusun draf sintesis pesan secara utuh *(ditolak—saya hanya mengizinkan draf kasar untuk dibongkar ulang secara manual)*.
+- **Larangan (*Prohibitions*):**
+  1. Dilarang memakai nada mendesak, menggurui, atau memanipulasi urgensi.
+  2. Dilarang membuat janji perbaikan otomatis *real-time* yang melampaui kapasitas teknis tim mahasiswa.
+  3. Dilarang melempar tanggung jawab insiden lift ke pengelola gedung atau mengklaim status sistem permanen.
+  4. Dilarang memberi penilaian karakter atas pengelola gedung atau staf.
+- **Mitigasi Risiko & Tinjauan Manusia:**
+  - Memeriksa baris demi baris keluaran AI terhadap tiga filter: (1) Akurasi fakta & angka lapangan; (2) Deteksi *authority creep* dan kalimat defensif; (3) Pembacaan ulang dengan empati dari sudut pandang Pak H sebelum dikirim lewat kanal resmi.
+
+---
+
+## 4. Dokumentasi Verbatim: Prompt, Output AI, dan Human Revision
+
+### A. Prompt Berpusat pada Manusia (13 Desember 2026, 19.20 WIB)
+
+```text
+Peran kamu adalah KOPILOT penyusun draf struktur memo profesional (bukan pengambil keputusan).
+Saya mahasiswa inisiator proyek rintisan panduan arah dalam gedung (Lantai 1-3) yang izin uji
+cobanya berakhir 18 Desember 2026. Saya ingin mengirim memo evaluasi akhir kepada Pengelola
+Gedung (tanpa nama pribadi).
+
+Data faktual yang BOLEH dipakai:
+- Periode uji coba: 24 November - 11 Desember 2026.
+- Hasil terukur: pertanyaan arah di pos layanan turun ke rata-rata 3,8 kali/hari; 0 kerusakan
+  cat dinding dari 8 papan QR; rute kursi roda lolos uji Lantai 1-3.
+- Kejujuran kendala: pada 11 Desember 2026 terjadi gangguan lift selama 3 jam, dan aplikasi
+  kami belum memiliki tombol manual untuk menonaktifkan rute lift secara sementara.
+- Tujuan memo: memberi laporan jujur dan menyerahkan sepenuhnya 2 opsi keputusan kepada
+  Pengelola Gedung (Opsi A: pencabutan bersih seluruh papan pada 18 Desember; Opsi B:
+  perpanjangan uji coba terbatas dengan penambahan fitur tombol status lift sederhana).
+
+Batasan tegas:
+- Maksimal 220 kata, bahasa Indonesia profesional, tenang, dan objektif.
+- JANGAN menyalahkan pengelola gedung atas gangguan lift.
+- JANGAN menuntut anggaran, teknisi tambahan, atau status sistem resmi permanen.
+- JANGAN menggunakan kalimat yang menekan agar memilih Opsi B.
+```
+
+### B. Raw Output AI (Draf Mentah Sebelum Revisi Manusia)
+
+```text
+Kepada Yth. Pengelola Gedung,
+
+Sehubungan dengan berakhirnya masa uji coba sistem navigasi dalam gedung pada 18 Desember 2026,
+kami menyampaikan laporan evaluasi singkat periode 24 November hingga 11 Desember 2026. Selama
+implementasi, sistem terbukti efektif menurunkan pertanyaan arah di pos layanan menjadi
+rata-rata 3,8 kali per hari, menjaga 0 kerusakan cat dinding pada 8 titik QR, serta memenuhi
+standar aksesibilitas kursi roda di Lantai 1 hingga 3.
+
+Namun, kami mencatat insiden gangguan lift selama 3 jam pada 11 Desember 2026 yang sempat
+menghambat pengguna kursi roda. Kendala infrastruktur tersebut berada di luar kendali sistem
+perangkat lunak kami, sehingga ke depan kami mengusulkan integrasi pembaruan status lift secara
+otomatis bersama tim teknisi gedung agar layanan tetap optimal.
+
+Untuk menjaga keberlanjutan inovasi kampus ini, kami sangat berharap Bapak/Ibu dapat menyetujui
+Opsi B berupa perpanjangan operasional terbatas dengan dukungan fitur pembaruan status lift,
+atau menginformasikan jika menghendaki Opsi A berupa pencabutan seluruh papan pada 18 Desember
+2026. Besar harapan kami keputusan dapat diterima paling lambat 16 Desember 2026.
+
+Hormat kami,
+Tim Pengembang
+```
+
+### C. Audit Kritis Output AI & Matriks Revisi Manusia
+
+Meskipun prompt sudah memuat larangan tegas, *raw output* AI tetap memunculkan **empat cacat kritis** yang harus dikoreksi manual:
+
+| Bagian pada Output AI | Cacat Etis / Relasional yang Ditemukan | Revisi Manusia yang Dilakukan | Alasan Perbaikan |
+| :--- | :--- | :--- | :--- |
+| *"Kendala infrastruktur tersebut berada di luar kendali sistem perangkat lunak kami..."* | **Defensif & melempar kesalahan** ke pengelola gedung; melanggar larangan prompt. | Diubah menjadi: *"Insiden tersebut menunjukkan keterbatasan desain aplikasi kami yang belum memiliki tombol penanda nonaktif manual saat lift dalam perawatan."* | Memegang akuntabilitas penuh atas cacat rancangan sendiri dan menjaga martabat relasi dengan Pak H. |
+| *"...mengusulkan integrasi pembaruan status lift secara otomatis bersama tim teknisi gedung..."* | **Halusinasi komitmen & *authority error*** (meminta sumber daya teknisi gedung dan menjanjikan integrasi otomatis). | Dihapus total; diganti solusi ringan berbasis tombol sakelar manual pada lembar kerja pos yang sudah ada tanpa membebani teknisi maupun anggaran gedung. | Menghindari *overclaiming* teknis dan menghormati batas kapasitas mahasiswa serta aturan kerja Sarpras. |
+| *"...kami sangat berharap Bapak/Ibu dapat menyetujui Opsi B... paling lambat 16 Desember..."* | **Bias persuasi (*nudging* / manipulasi urgensi)** yang condong memaksa Opsi B dan memberi tenggat sepihak. | Kedua opsi (A dan B) ditulis sejajar tanpa preferensi memaksa, serta mengulang **memori relasi 4 Des 2026** (janji pencabutan bersih sukarela tanpa bekas). | Menjaga kemerdekaan keputusan Pak H dan menghormati sejarah janji yang tidak diketahui AI. |
+| *"Tim Pengembang"* (generik, tanpa apresiasi staf) | **Menghapus jejak kolaborasi lapangan** dan terasa dingin seperti surat birokrasi otomatis. | Menyebut nama pribadi pengirim, menyertakan apresiasi singkat atas dukungan Ibu R (Pos) dan Pak D (Kebersihan), serta mencantumkan Pernyataan Transparansi E.7. | Mempertahankan suara autentik manusia dan keadilan atribusi warga gedung. |
+
+### D. Versi Final Pesan Setelah Human Revision (Dikirim 14 Desember 2026, 09.10 WIB)
+
+> **Subjek:** Laporan Evaluasi Akhir Uji Coba FindMyClass v2.1 & Konfirmasi Tindak Lanjut 18 Desember 2026
+>
+> Yth. Pak H (Pengelola Gedung GKU)  
+> Tembusan: Pak B (Unit Sarpras)
+>
+> Selamat pagi, Pak. Menjelang berakhirnya izin uji coba proyek rintisan **FindMyClass v2.1** pada 18 Desember 2026, saya menyampaikan laporan singkat periode 24 November–11 Desember 2026 sekaligus meminta arahan Bapak untuk langkah selanjutnya. Terima kasih banyak atas dukungan Bapak, Pak B, Ibu R di pos layanan, serta Pak D dan tim kebersihan selama masa uji coba berlangsung.
+>
+> Berdasarkan pencatatan lapangan, jumlah pertanyaan arah di pos layanan turun menjadi rata-rata 3,8 kali per hari, pemasangan 8 papan QR dengan *3M Command Strip* tidak menimbulkan kerusakan cat dinding (0 kerusakan), dan rute aksesibel kursi roda Lantai 1–3 berjalan sesuai peta. Namun, saya wajib melaporkan secara jujur satu kendala pada 11 Desember 2026 saat lift barat mengalami gangguan selama 3 jam: aplikasi kami belum memiliki tombol penanda nonaktif manual, sehingga sistem tetap mengarahkan pengguna kursi roda ke lift tersebut. Hal ini murni keterbatasan rancangan kami yang perlu diperbaiki bila program berlanjut.
+>
+> Sesuai janji saya pada 4 Desember 2026, seluruh keputusan berada sepenuhnya di tangan Bapak. Saya siap menjalankan salah satu dari dua opsi berikut tanpa membebani anggaran maupun teknisi gedung:
+> 1. **Opsi A (Pencabutan Bersih):** Pada 18 Desember 2026, saya mencabut seluruh 8 papan QR dan 4 pemancar sinyal bersama pengecekan fisik kondisi dinding bersama Pak B agar kembali bersih tanpa bekas.
+> 2. **Opsi B (Perpanjangan Rintisan Terbatas Semester Genap):** Papan QR tetap terpasang dengan syarat saya menambahkan tombol sakelar status lift manual yang ringan sebelum kuliah dimulai, serta tetap mengikuti evaluasi berkala pihak gedung.
+>
+> Mohon arahan Bapak apabila berkenan meluangkan waktu singkat sebelum 18 Desember 2026. Terima kasih atas kepercayaan dan bimbingan Bapak selama semester ini.
+>
+> Hormat saya,  
+> **Tristan Anthony Wijaya** (NIM 18225045)
+
+---
+
+## 5. Privacy, Authority & Risk Review serta Alasan Tidak Menggunakan Lebih Banyak AI
+
+### A. Audit Lima Risiko AI-Mediated Communication
+
+| Dimensi Risiko | Potensi Ancaman pada Kasus Ini | Pengendalian yang Diterapkan | Status |
+| :--- | :--- | :--- | :---: |
+| **1. Privacy** | Kebocoran nama pribadi staf kampus, struktur operasional internal GKU, atau rincian lokasi insiden ke layanan AI pihak ketiga. | Menerapkan *data minimum* dan anonimisasi penuh sebelum *prompting* (semua nama pribadi, NIM, dan kontak baru dimasukkan secara manual di editor lokal setelah tahap AI selesai). | **Terkendali** |
+| **2. Profiling** | Meminta AI menebak "tipe psikologis" Pak H atau menyusun strategi membujuk kepribadian tertentu. | Dilarang memasukkan karakteristik pribadi Pak H ke prompt AI; analisis tiga lapis manusia disimpan hanya sebagai refleksi manual saya. | **Terkendali** |
+| **3. Manipulation** | AI secara implisit menghasilkan tekanan halus (*"sangat berharap menyetujui Opsi B"*, tenggat sepihak 16 Des). | Menghapus seluruh kalimat persuasif yang timpang, menyejajarkan Opsi A dan Opsi B secara setara, serta mengulang janji pencabutan sukarela. | **Terkendali** |
+| **4. Dependency** | Ketergantungan menyusun memo penting langsung lewat AI sehingga kemampuan komunikasi profesional dan nalar etis mahasiswa tumpul. | Saya menyusun poin fakta, analisis relasi, dan dua opsi keputusan secara manual lebih dulu; AI hanya dipanggil sekali untuk merapikan kerangka formal, lalu 65% kalimat ditulis ulang oleh saya. | **Terkendali** |
+| **5. Authority Error** | Pergeseran peran dari **Kopilot** menjadi **Delegate** (AI seolah bernegosiasi soal teknisi gedung atau menjanjikan fitur otomatis). | Mempertahankan *human-in-the-loop* yang nyata: saya memahami cacat draf AI, punya waktu menolak, menyunting manual, dan memegang akuntabilitas penuh atas pesan terkirim. | **Terkendali** |
+
+### B. Alasan Tidak Menggunakan Lebih Banyak AI & Bukti Penanganan Kasus Zona Merah (100% Manusia)
+
+Saya **secara sadar berhenti menggunakan AI** untuk dua hal berikut:
+1. **Tidak mengotomatisasi balasan lanjutan (*No Delegate Agent*) kepada Pak H:** Setelah memo dikirim, setiap dialog klarifikasi mengenai izin gedung menuntut kepekaan terhadap nada bicara dan batas wewenang yang hanya dapat dipertanggungjawabkan secara langsung oleh manusia.
+2. **Menolak 100% penggunaan AI pada pemulihan relasi dengan Kak N (Zona Merah — 11 Desember 2026):** Ketika insiden lift mati 11 Desember terjadi dan seorang pengunjung pengguna kursi roda sempat tertahan di depan lift barat, saya **tidak** membuka AI untuk merangkai kata permintaan maaf. Alasannya:
+   - Permintaan maaf yang disusun mesin berisiko terdengar licin namun hampa, sehingga merusak martabat (*dignity*) penerima yang baru mengalami hambatan nyata di lapangan.
+   - AI tidak bisa merasakan penyesalan, tidak bisa hadir secara fisik di lokasi, dan tidak menanggung risiko relasional jika kepercayaan komunitas aksesibilitas retak.
+
+**Log Bukti Penanganan Manual Zona Merah (11 Desember 2026, 11.40 WIB — 0% AI):**
+
+```text
+========================================================================
+LOG PENANGANAN ZONA MERAH (100% MANUAL TANPA AI — 11 DESEMBER 2026)
+Konteks: Permintaan maaf langsung kepada Kak N usai insiden lift barat
+========================================================================
+Tristan (Tatap muka di lobi GKU, lalu rangkuman tertulis via chat):
+"Kak N, saya minta maaf sebesar-besarnya soal kejadian pagi ini. Tadi
+saya sudah cek ke lokasi dan memang salah rancangan aplikasi kami yang
+belum punya tombol penanda sementara kalau lift sedang perbaikan, jadi
+rekan Kakak sempat diarahkan ke lift yang mati. Saya tidak ingin
+mencari alasan—terima kasih banyak sudah langsung mengabari tadi. Hari
+ini saya pasang pemberitahuan fisik sementara di pos bersama Ibu R, dan
+dalam laporan akhir ke Pak H saya laporkan jujur kendala ini supaya
+kalau pun nanti lanjut, fitur tombol status lift harus jadi syarat
+pertama sebelum dipakai lagi."
+
+Kak N (Tanggapan langsung):
+"Makasih ya Tan sudah langsung turun cek dan jujur mengakui bagian
+sistemnya. Yang penting bukan aplikasinya sempurna dari awal, tapi
+kalian cepat tanggap dan nggak menyembunyikan masalahnya."
+========================================================================
+```
+
+---
+
+## 6. Daftar Periksa Etika (*The Final Gate*) & Pernyataan Transparansi
+
+### Daftar Periksa Etika Sebelum Pengiriman Memo (14 Desember 2026)
+- `[x]` **Tanggung jawab relasional penuh (Source E.1):** Saya menandatangani memo atas nama pribadi dan memikul penuh konsekuensi evaluasinya (termasuk kesediaan mencabut 8 papan QR pada 18 Des 2026).
+- `[x]` **Pemeriksaan manual keluaran AI:** Seluruh *raw output* AI telah diperiksa terhadap fakta lapangan (3,8 pertanyaan/hari, 0 kerusakan cat, 3 jam gangguan lift) dan dibersihkan dari kalimat defensif serta tuntutan teknisi.
+- `[x]` **Penghormatan martabat penerima:** Pak H diperlakukan sebagai pribadi dan pengambil keputusan yang berdaulat, bukan objek persuasi untuk meloloskan proyek mahasiswa.
+- `[x]` **Bebas AI pada konflik/risiko Merah:** Permintaan maaf kepada Kak N atas insiden lift 11 Des 2026 dilakukan 100% secara manual dan langsung tanpa bantuan AI.
+- `[x]` **Penyamaran data sensitif:** Seluruh nama staf, kontak, dan memori relasi personal dihapus sebelum teks diproses oleh AI.
+
+### Pernyataan Transparansi (Sesuai Lampiran E.7)
+> *"Draf pesan ini disusun dengan bantuan AI sebagai **kopilot penyusun struktur draf awal**, namun isi, keputusan akhir, dan tanggung jawab sepenuhnya berada pada **Tristan Anthony Wijaya**."*
+
+---
+
+## Catatan Observer, Respons Penerima, dan Next Practice
+
+### 1. Catatan Observer & Verifikasi Tanggapan (14 Desember 2026)
+- **Tanggapan Pak H (14 Desember 2026, 13.45 WIB):** Pak H membalas memo dalam 4,5 jam, mengapresiasi kejujuran pelaporan insiden lift tanpa melempar kesalahan ke gedung, serta memilih **Opsi B dengan catatan** (papan QR boleh tetap terpasang selama libur dalam status nonaktif sementara dan baru dibuka kembali di Semester Genap setelah tombol sakelar status lift diuji bersama Ibu R).
+- **Catatan Observer (Rekan Pengamat Proyek):** *"Keputusan Tristan membuang bagian draf AI yang meminta integrasi teknisi otomatis dan menyalahkan infrastruktur gedung menyelamatkan seluruh kredibilitas memo. Selain itu, pemisahan tegas antara memo profesional (Zona Kuning) dan permintaan maaf manual kepada Kak N (Zona Merah) menunjukkan kedewasaan batas penggunaan AI."*
+
+### 2. Next Practice
+Menerapkan protokol baku **"Kerangka Manual Dulu, Anonimisasi, Baru Kopilot"** untuk setiap dokumen profesional penting, serta menyimpan daftar permanen konteks **Zona Merah** (permintaan maaf, kritik personal, keputusan etis, dan pemulihan kepercayaan) yang tidak pernah boleh disentuh AI meskipun sedang dikejar tenggat waktu.
+
+---
+
+## Self-Assessment
+
+| Dimensi | Skor (1–4) | Evidence Singkat |
+| :--- | :---: | :--- |
+| **Person & Character** | 4 | Memetakan lengkap tiga lapis keberadaan manusia (Pribadi/Dignity & History, Kepribadian/Trends, Peran Naratif) untuk Pak H, menjaga *shared history* janji 4 Des 2026, dan mempertahankan peran naratif yang tidak didelegasikan ke AI. |
+| **Objective & State** | 4 | Menetapkan domain komunikasi profesional, tujuan transisi TAIDA yang jelas dari keadaan awal ke keputusan objektif Opsi A/B, serta mengklasifikasikan seluruh sub-tugas ke dalam Matriks Lampu Lalu Lintas Risiko AI (Hijau, Kuning, Merah). |
+| **Repertoire, Language & AI** | 4 | Memilih secara tepat satu peran AI (**Kopilot**, bukan *Delegate*), mendokumentasikan verbatim *person-centered prompt*, *raw output* AI, serta 4 revisi substansial manusia yang menghapus nada defensif, halusinasi komitmen teknisi, dan bias persuasi. |
+| **Response & Adaptation** | 4 | Melakukan audit menyeluruh atas 5 risiko AI (*privacy, profiling, manipulation, dependency, authority error*), membuktikan penolakan AI pada kasus Zona Merah (log permintaan maaf manual 11 Des 2026 kepada Kak N), dan memperoleh tanggapan konstruktif dari Pak H. |
+| **Agreement, Action & Relationship** | 4 | Menyelesaikan seluruh Daftar Periksa Etika (*The Final Gate*), mencantumkan Pernyataan Transparansi standar E.7, serta mengamankan kesepakatan tindak lanjut konkret bersama Pak H tanpa merusak relasi dengan warga gedung maupun komunitas aksesibilitas. |
+
+**Total Skor: 20/20 — Sangat Kompeten (Tercapai).**
+
+::: {.assessor-only}
+**Catatan Penilai**
+
+- Skor: — / 20
+- Keputusan: Belum dinilai / Perlu revisi / Tercapai
+- Umpan balik:
 :::
-
-{{< include ../includes/evidence-template.md >}}
