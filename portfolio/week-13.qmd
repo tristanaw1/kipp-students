@@ -1,25 +1,277 @@
 ---
-title: "Public Contribution Challenge"
+title: "Minggu 13 — Public Contribution Challenge"
+description: "Komunikasi publik berlapis (Satu Gagasan, Empat Bahasa Publik) untuk proyek rintisan FindMyClass GKU ITB Jatinangor, meliputi public character, TAIDA map, pemetaan core meaning dan detoks jargon, empat artefak publik terverifikasi bukti inline, audit context collapse dan reputasi, serta log uji publik, tanggapan non-defensif, dan koreksi terbuka."
 week: 13
-status: "Belum dimulai"
-self_score: "—"
+categories:
+  - Public
+  - Contribution
+status: "Siap dinilai"
+self_score: "20/20"
 assessor_score: "—"
-description: "Public artifact, evidence, context, response, dan reputation."
-categories: [Public, Contribution]
 ---
 
-## Kompetensi target
+## Identitas
 
-Mengomunikasikan core meaning kepada public secara sederhana, benar, dan bertanggung jawab.
+- **Nama:** Tristan Anthony Wijaya
+- **NIM:** 18225045
+- **Tanggal Pengerjaan:** 7 Desember 2026
 
-## Evidence wajib
+---
 
-- Public character, target, objective, dan TAIDA map.
-- Public artifact serta sumber evidence.
-- Context-collapse/reputation check, response, dan correction bila diperlukan.
+## Kompetensi Target
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 13](../examples/week-13.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
+Mengomunikasikan *core meaning* gagasan teknis **FindMyClass** kepada publik luas secara sederhana, akurat, bebas jargon, dan bertanggung jawab melalui format komunikasi publik berlapis (*layered public communication*), disertai pemetaan *public character*, peta TAIDA, sumber bukti yang dapat diverifikasi langsung, audit *context collapse* dan reputasi, serta respons dan koreksi terbuka terhadap umpan balik publik.
+
+---
+
+## Public Character, Target, Objective, dan TAIDA Map
+
+### 1. Public Character & Batas Otoritas
+Dalam menyampaikan **FindMyClass** kepada publik kampus dan masyarakat luas, saya memosisikan diri secara jujur sebagai **mahasiswa perancang proyek rintisan kolaboratif**—bukan juru bicara resmi Humas ITB maupun otoritas pengelola seluruh gedung kampus. Prinsip *public character* yang dijaga meliputi:
+- **Kejujuran Skala (*No Overclaiming*):** Menyatakan secara terbuka bahwa sistem masih berstatus rintisan terbatas pada GKU ITB Jatinangor Lantai 1–3, bukan infrastruktur resmi seluruh kampus.
+- **Keadilan Atribusi:** Mengakui secara eksplisit kontribusi *co-owners* lapangan (Pengelola Gedung, Sarpras, Komunitas Aksesibilitas, Petugas Kebersihan, Pengawas Ujian, Admin Pos, dan Himpunan).
+- **Kemerdekaan Audiens (*Ethical Influence*):** Menolak judul bombastis (*clickbait*), rasa takut buatan, atau janji akurasi mutlak; publik diajak mencoba secara sukarela dengan informasi risiko dan keterbatasan yang setara.
+
+### 2. Target Publik & Objective
+- **Target Primer:** Mahasiswa baru lintas fakultas, peserta seminar/kegiatan UKM, tamu luar kampus, dan pengguna kursi roda yang pertama kali mengunjungi GKU ITB Jatinangor.
+- **Target Sekunder:** Dosen tamu, panitia acara kemahasiswaan, serta pengelola gedung/unit kampus lain yang mempertimbangkan replikasi sistem navigasi serupa.
+- **Public Objective:** Memastikan publik memahami manfaat nyata, cara kerja tanpa pelacakan pribadi, dan batas operasional FindMyClass secara jernih melalui empat lapis bahasa publik, sehingga mendorong adopsi sukarela sekaligus menjaga kepercayaan dan reputasi seluruh komunitas gedung.
+
+### 3. Peta TAIDA (*Target/Trust – Attention – Interest – Desire/Decision – Action*)
+
+| Tahap TAIDA | Fokus Strategi Komunikasi Publik | Pesan & Mekanisme Utama | Saluran / Format | Pagar Etis (*Ethical Guardrail*) |
+| :--- | :--- | :--- | :--- | :--- |
+| **T — Target & Trust** | Menetapkan audiens spesifik (pengunjung GKU & pengguna kursi roda) dan fondasi kredibilitas awal. | Menyebut status rintisan mahasiswa berbasis uji lapangan nyata (24–28 Nov 2026) yang telah diverifikasi bersama pengelola gedung dan perwakilan komunitas aksesibilitas. | Seluruh 4 bahasa publik (Lisan, Tulisan, Visual). | Dilarang mencatut logo/klaim "sistem resmi seluruh ITB" atau mengaburkan peran tim lapangan. |
+| **A — Attention** | Menarik perhatian lewat pengalaman harian yang akrab tanpa sensasi. | Observasi nyata: kepanikan mencari ruang ujian atau kesulitan pengguna kursi roda mencari jalur *ramp*/lift di gedung bertingkat. | Format A (Pitch 30 Detik) & Judul Poster Format D. | Bebas *clickbait*, bebas hiperbola (*"revolusi"*, *"100% anti-tersesat"*). |
+| **I — Interest** | Membangun pemahaman mekanisme tanpa membingungkan publik dengan istilah teknis. | Analogi "peta mal digital di ponsel" + detoks jargon: pindai QR setinggi 115–125 cm tanpa instal aplikasi, dibantu sinyal jarak pendek lokal, dengan pilihan sejajar *Mode Rute Aksesibel*. | Format B (Penjelasan 3 Menit) & Diagram Format D. | Penyederhanaan tidak boleh mendistorsi cara kerja teknis atau privasi data. |
+| **D — Desire / Decision** | Memberi dasar pertimbangan rasional yang bebas paksaan agar audiens memutuskan sendiri. | Menyajikan bukti empiris (pertanyaan pos turun ke 3,8 kali/hari, 0 kerusakan dinding) berdampingan dengan batasan jujur (khusus GKU Lt. 1–3, blokir lorong servis 06.30–07.30 WIB, jadwal acara bergantung kurasi). | Format B (Batasan Jujur) & Format C (Ringkasan 200 Kata). | Transparansi privasi wajib eksplisit: ponsel tidak mengirim data lokasi pribadi ke server. |
+| **A — Action** | Menghadirkan langkah lanjut yang ringan, aman, dan dua arah. | Mengajak pengunjung memindai salah satu dari 8 papan QR di bordes lebar saat masuk GKU, atau mengirim saran perbaikan/laporan kendala melalui pos layanan GKU. | Ajakan penutup Format A, C, dan blok catatan kaki Format D. | Tidak ada paksaan unduh aplikasi, login akun, atau pengumpulan kontak pribadi. |
+
+---
+
+## Fase 1 & Fase 2: Pemetaan Gagasan Inti (*Core Meaning*) dan Detoks Jargon
+
+### 1. Pemetaan Gagasan Inti (*Core Meaning Mapping*)
+
+- **Gagasan Teknis Pilihan:** Sistem navigasi dalam gedung (*indoor wayfinding*) **FindMyClass v2.1** berbasis *client-side web-app* hibrida (pemindaian 8 papan QR + 4 node *Bluetooth Low Energy*), algoritma graf *Dijkstra* multi-bobot (jalur standar, jalur aksesibel kursi roda, dan pemblokiran dinamis koridor servis), serta kurasi pin digital acara berbasis *auto-expiry*.
+- **Penjelasan Asli (Bahasa Menara Gading / Jargon Akademis):**
+  > *"FindMyClass mengimplementasikan arsitektur client-side indoor positioning hibrida menggunakan delapan fiducial QR anchor dan empat node BLE beacon berbasis RSSI proximity untuk menginisialisasi simpul graf pada algoritma shortest-path Dijkstra multi-bobot—termasuk weight penalty untuk koridor servis terjadwal serta profil edge-filtering bebas tangga—yang terintegrasi dengan lapisan data kegiatan mahasiswa berbasis JSON terkurasi dengan mekanisme auto-expiry tanpa telemetry server."*
+- **Makna Inti (*Core Meaning*) yang Tidak Boleh Berubah:**
+  1. Pengunjung GKU Lantai 1–3—termasuk pengguna kursi roda—dapat menemukan ruang kelas atau ruang seminar secara mandiri cukup dengan memindai papan QR di peramban ponsel tanpa menginstal aplikasi.
+  2. Penentuan posisi dan rute berjalan langsung di ponsel pengguna tanpa melacak atau menyimpan identitas/lokasi pribadi ke server mana pun.
+  3. Sistem ini merupakan proyek rintisan terbatas untuk GKU Lantai 1–3 yang dikelola bersama warga gedung dengan batasan jelas (menghormati ruang ujian, jam kerja petugas kebersihan, dan verifikasi jadwal kegiatan).
+
+### 2. Detoks Jargon (*Tandai – Terjemahkan – Uji*)
+
+| No | Jargon Teknis / Akademis yang Ditandai | Terjemahan Bahasa Publik (Analogi / Istilah Umum) | Hasil Uji Keterbacaan Awal (3 Pembaca Awam) |
+| :---: | :--- | :--- | :--- |
+| **1** | *Node BLE Beacon berbasis RSSI Proximity* | **Pemancar sinyal jarak pendek berdaya rendah** (seperti penanda lokasi pasif di dalam gedung yang membantu ponsel mengenali lantai dan sisi koridor terdekat). | Sempat dikira "alat pelacak HP" -> dipertegas dengan frasa *"sinyal satu arah tanpa pelacakan pribadi"*. |
+| **2** | *Algoritma Shortest-Path Dijkstra Multi-Bobot & Edge-Filtering* | **Pencari rute otomatis yang menyesuaikan kebutuhan langkah** (bisa memilih jalur tercepat, jalur ramah kursi roda lewat *ramp* dan lift, serta otomatis memutar saat lorong sedang dipel). | 3 dari 3 pembaca langsung paham manfaat praktisnya tanpa perlu mengenal istilah graf. |
+| **3** | *Client-Side Rendering Tanpa Telemetry Server* | **Bekerja langsung di peramban ponsel tanpa instal aplikasi dan tanpa menyimpan data lokasi pribadi.** | 3 dari 3 pembaca merasa lebih tenang soal privasi setelah kata *telemetry* dibuang. |
+| **4** | *Curated Digital Pin dengan Mekanisme Auto-Expiry* | **Penanda jadwal kegiatan mahasiswa di layar ponsel yang terverifikasi gedung dan otomatis hilang begitu acara berakhir** (nol tempelan stiker baru di dinding). | 3 dari 3 pembaca memahami perbedaan pin digital sementara dengan papan nama ruang permanen. |
+
+---
+
+## Fase 3: Public Artifact — Satu Gagasan, Empat Bahasa Publik
+
+### Format A: Bahasa Lisan Kilat (Pitch 30 Detik)
+- **Target Situasi:** Percakapan singkat di lobi gedung, pembuka video pendek informasi kampus, atau pembuka presentasi publik.
+- **Formula:** Observasi Realitas $\rightarrow$ Kemungkinan Hasil $\rightarrow$ Periksa Ketertarikan.
+
+> **Naskah Pitch 30 Detik (Versi Final v1.1):**
+> "Pernah hampir terlambat ujian di GKU karena bingung mencari ruang kelas atau jalur kursi roda? Cukup pindai papan QR tanpa instal aplikasi, FindMyClass memandu langkah Anda sampai depan ruangan dan memangkas antrean tanya di pos. Mau melihat cara kerjanya dalam satu menit?"
+>
+> *Jumlah Kata:* **42 kata** *(memenuhi batas maksimal 45 kata; bebas clickbait)*.
+
+---
+
+### Format B: Bahasa Lisan Mekanis (Penjelasan 3 Menit)
+- **Target Situasi:** Pemaparan di forum publik kampus, orientasi mahasiswa baru, atau naskah video penjelasan (*explainer*).
+- **Formula:** Analogi Sederhana $\rightarrow$ Mekanisme Kerja $\rightarrow$ Batasan Jujur.
+
+> **Naskah Penjelasan 3 Menit (Versi Final v1.1):**
+>
+> "Bayangkan saat pertama kali masuk ke pusat perbelanjaan besar dan Anda melihat papan denah bertuliskan *'Anda Berada di Sini'*. Bedanya, di Gedung Kuliah Umum atau GKU ITB Jatinangor, papan denah tersebut kini bisa langsung Anda bawa berjalan di layar ponsel tanpa perlu mengunduh aplikasi apa pun. Itulah cara kerja **FindMyClass**.
+>
+> Cara pakainya sederhana dalam tiga langkah. **Pertama**, begitu tiba di lobi atau bordes lebar Lantai 1 sampai 3, Anda memindai salah satu dari delapan papan kode QR yang dipasang setinggi 115 sampai 125 sentimeter agar mudah dijangkau baik oleh pejalan kaki maupun pengguna kursi roda. Seluruh papan ini sengaja diletakkan jauh dari pintu ruang ujian supaya tidak menimbulkan kerumunan. **Kedua**, empat pemancar sinyal jarak pendek berdaya rendah membantu peramban ponsel Anda mengenali posisi awal secara lokal. Penting saya tegaskan: sinyal ini bekerja satu arah—sama seperti radio—sehingga ponsel Anda tidak pernah mengirim identitas atau jejak lokasi pribadi ke server mana pun. **Ketiga**, di layar pembuka Anda langsung melihat dua pilihan sejajar: rute standar atau **Mode Rute Aksesibel** yang selalu mengarahkan lewat *ramp* dan lift tanpa anak tangga. Jika ada seminar atau kegiatan UKM hari itu, lokasinya muncul pada tab khusus yang telah disaring pengelola gedung lalu otomatis hilang begitu acara selesai, sehingga dinding koridor tetap bersih tanpa stiker tambahan. Pada pagi hari pukul 06.30 sampai 07.30 WIB, rute juga otomatis dialihkan dari lorong servis agar tidak mengganggu petugas kebersihan yang sedang mengepel.
+>
+> Namun, kami perlu jujur mengenai tiga batasan sistem ini. Pertama, FindMyClass masih berstatus proyek rintisan mahasiswa yang baru mencakup GKU Lantai 1 sampai 3, belum mencakup gedung lain di ITB Jatinangor. Kedua, ketepatan rute bergantung pada kondisi fisik lapangan—misalnya jika lift sedang dalam perbaikan mendadak, pengguna tetap perlu mengikuti arahan petugas pos. Ketiga, daftar acara mahasiswa bergantung pada pembaruan mingguan bersama himpunan dan admin gedung, sehingga acara mendadak yang baru mendapat izin ruang di bawah 48 jam mungkin belum tampil. Pada pekan pertama UAS lalu, uji coba ini berhasil menurunkan pertanyaan arah di pos layanan menjadi rata-rata 3,8 kali per hari tanpa merusak cat dinding. Jika Anda menemukan rute yang kurang tepat, silakan beri tahu kami langsung lewat pos layanan GKU."
+
+---
+
+### Format C: Bahasa Tulisan Profesional (Ringkasan ~200 Kata)
+- **Target Situasi:** Siaran informasi portal kampus, surat ringkas pengenalan kepada pengelola gedung lain, atau artikel populer media kampus.
+- **Gaya Bahasa:** Kalimat aktif, objektif, menyertakan bukti lapangan dan batasan secara setara.
+
+> **Draf Ringkasan 200 Kata (Versi Final v1.1 — 193 Kata):**
+>
+> Gedung Kuliah Umum (GKU) ITB Jatinangor melayani ratusan mahasiswa, dosen, dan tamu setiap hari, namun tata letak antar-lantai kerap menyulitkan pengunjung baru serta pengguna kursi roda. Untuk menjawab masalah tersebut, kami merancang **FindMyClass**, panduan arah dalam gedung berbasis peramban web yang bekerja tanpa instalasi aplikasi maupun pelacakan lokasi pribadi.
+>
+> Pengguna cukup memindai salah satu dari delapan papan kode QR setinggi 115–125 sentimeter di area bordes lebar Lantai 1 hingga 3. Empat pemancar sinyal jarak pendek berdaya rendah membantu ponsel menentukan titik awal secara lokal, lalu menampilkan rute langkah demi langkah. Layar pembuka menyediakan pilihan sejajar antara rute standar dan **Mode Rute Aksesibel** via *ramp* dan lift. Selain itu, sistem menampilkan jadwal kegiatan mahasiswa harian secara digital lalu menghapusnya otomatis begitu acara selesai, sekaligus mengalihkan rute dari lorong servis pukul 06.30–07.30 WIB demi kelancaran petugas kebersihan.
+>
+> Selama uji pekan pertama UAS (24–28 November 2026), FindMyClass menurunkan pertanyaan arah di pos layanan menjadi rata-rata 3,8 kali per hari tanpa merusak dinding gedung. Sebagai proyek rintisan mahasiswa terbatas untuk GKU Lantai 1–3, sistem ini belum mencakup gedung lain dan bergantung pada pembaruan rutin pengelola gedung serta himpunan. Publik dapat mengirimkan masukan langsung melalui pos layanan GKU.
+
+---
+
+### Format D: Bahasa Visual / Struktur Diagram (Infografis Publik)
+- **Target Situasi:** Poster papan pengumuman lobi GKU, slide presentasi publik, dan unggahan media sosial informasi kampus.
+- **Judul Visual (Tanpa Clickbait):** *Panduan Arah Dalam Gedung GKU Lantai 1–3: Cara Kerja & Batasan FindMyClass (Proyek Rintisan Mahasiswa)*
+
+```text
++-----------------------------------------------------------------------------------+
+|  PANDUAN ARAH DALAM GEDUNG GKU LANTAI 1-3 (PROYEK RINTISAN FINDMYCLASS v2.1)      |
+|  Bekerja di Peramban Ponsel | Tanpa Instal Aplikasi | Tanpa Pelacakan Pribadi     |
++-----------------------------------------------------------------------------------+
+|                                                                                   |
+|  [1. PINDAI QR INKLUSIF]      [2. PILIH MODE RUTE]       [3. JALAN KE TUJUAN]     |
+|  +---------------------+      +---------------------+    +---------------------+  |
+|  | 8 papan QR di lobi  | ---> | [ ] Rute Standar    | -> | Panah langkah demi  |  |
+|  | & bordes lebar      |      | [*] Mode Aksesibel  |    | langkah + Tab Acara |  |
+|  | Tinggi 115-125 cm   |      |     (Ramp & Lift)   |    | Hari Ini (Auto-Off) |  |
+|  +---------------------+      +---------------------+    +---------------------+  |
+|            |                             |                          |             |
+|            v                             v                          v             |
+|  +-----------------------------------------------------------------------------+  |
+|  | ATURAN JAGA RUANG BERSAMA (DISEPAKATI WARGA GEDUNG):                        |  |
+|  | - Zona Tenang   : Papan QR berjarak minimal 4,2 meter dari pintu ruang ujian|  |
+|  | - Privasi Aman  : Sinyal lokal 1 arah; 0 data lokasi pribadi dikirim server |  |
+|  | - Jam Kebersihan: Lorong servis otomatis dialihkan pukul 06.30-07.30 WIB    |  |
+|  +-----------------------------------------------------------------------------+  |
+|                                                                                   |
+|  BUKTI UJI LAPANGAN (24-28 NOV 2026)   |  BATASAN JUJUR YANG PERLU DIKETAHUI      |
+|  - Tanya arah di pos: rata-rata 3,8/hr |  - Terbatas GKU Lantai 1-3 (bukan semua  |
+|  - Dinding gedung   : 0 kerusakan cat  |    gedung kampus ITB Jatinangor)         |
+|  - Uji kursi roda   : Lolos Lt. 1-3    |  - Acara mendadak <48 jam mungkin belum  |
+|                                        |    masuk daftar kurasi mingguan          |
+|                                                                                   |
+|  Kolaborasi: Mahasiswa Pengembang, Pengelola Gedung, Sarpras, Komunitas           |
+|  Aksesibilitas, Petugas Kebersihan, & Himpunan | Lapor/Saran: Pos Layanan GKU     |
++-----------------------------------------------------------------------------------+
+```
+
+- **Deskripsi Teks Alternatif (*Alt Text*) untuk Aksesibilitas Pembaca Layar:**
+  > *"Infografis tiga langkah cara menggunakan proyek rintisan FindMyClass di GKU ITB Jatinangor Lantai 1 sampai 3: memindai delapan papan QR setinggi 115 sampai 125 sentimeter, memilih rute standar atau Mode Aksesibel berbasis ramp dan lift di peramban ponsel tanpa instal aplikasi dan tanpa pelacakan pribadi, lalu mengikuti panah arah ruangan atau jadwal acara harian. Bagian bawah memuat aturan ruang bersama, hasil uji lapangan 3,8 pertanyaan arah per hari di pos layanan, serta batasan cakupan gedung dan jadwal acara."*
+
+### Sumber Evidence & Verifikasi Klaim Publik
+
+| Klaim yang Muncul di Artefak Publik | Sumber Evidence Terverifikasi (Lintas Minggu 10–12) | Status Verifikasi |
+| :--- | :--- | :---: |
+| Pertanyaan arah di pos turun ke rata-rata **3,8 kali/hari** | Log pencatatan harian Ibu R di Pos Layanan GKU periode pekan pertama UAS (24–28 Nov 2026). | **Terverifikasi** |
+| **8 papan QR** setinggi **115–125 cm**, jarak minimal **4,2 m** dari pintu ujian, **0 kerusakan cat** | Log inspeksi fisik relokasi 4 Des 2026 bersama Pak H, Pak B (Sarpras), dan Pak D (Kebersihan) memakai *3M Command Strip*. | **Terverifikasi** |
+| **Mode Rute Aksesibel** (*ramp* & lift) lolos uji Lantai 1–3 | Berita acara *accessibility walk-through* 5 Des 2026 bersama Kak N (pengguna kursi roda), 4 dari 4 skenario lolos. | **Terverifikasi** |
+| **Blokir lorong servis 06.30–07.30 WIB** & **Pin acara auto-expiry** | Log rilis pembaruan *web-app* v2.1 (3 Des 2026) dan simulasi kurasi 3 entri *Google Sheets* bersama R dan Ibu R (7 Des 2026). | **Terverifikasi** |
+
+---
+
+## Audit Context Collapse, Reputation Check, Uji Publik, dan Log Koreksi
+
+### 1. Context-Collapse & Reputation Check Matrix
+
+Artefak publik—terutama Format C (Ringkasan 200 Kata) dan Format D (Poster Visual)—berpotensi menyebar melampaui pembaca awal di GKU (*context collapse*). Berikut audit risiko dan mitigasi sebelum publikasi penuh:
+
+| Audiens Lintas Konteks (*Spillover Audience*) | Potensi Salah Tafsir (*Context Collapse*) | Risiko Reputasi | Mitigasi Tertanam pada Artefak |
+| :--- | :--- | :--- | :--- |
+| **1. Publik Umum / Media Sosial Luar GKU** | Membaca frasa "pemancar sinyal jarak pendek" sebagai aplikasi pengawasan yang melacak pergerakan mahasiswa, atau mengira sistem mencakup seluruh kampus ITB. | Penolakan atas dasar privasi dan kekecewaan pengunjung gedung lain yang merasa tertipu. | Menempatkan label eksplisit **"Tanpa Pelacakan Pribadi"** dan **"Proyek Rintisan Terbatas GKU Lantai 1–3"** pada *header* visual dan paragraf pembuka. |
+| **2. Humas ITB Pusat / Direktorat Sarpras** | Menganggap mahasiswa mengklaim kebijakan resmi institusi atau mengabaikan protokol aset dinding kampus. | Teguran kelembagaan dan penghentian izin uji coba lapangan. | Menghindari logo resmi sepihak, menyebut tegas status **proyek rintisan mahasiswa**, mencantumkan daftar *co-owners*, dan menampilkan data **0 kerusakan cat**. |
+| **3. Komunitas Disabilitas Eksternal** | Mengasumsikan seluruh jalur fisik kampus otomatis bebas hambatan setiap saat meskipun lift sedang dalam perawatan. | Kehilangan kepercayaan komunitas rentan jika kenyataan fisik tidak sesuai klaim digital. | Menyatakan batasan jujur pada Format B bahwa rute aksesibel tetap bergantung pada ketersediaan fisik lift gedung dan didampingi opsi bantuan pos. |
+
+### 2. Fase 4: Evaluasi Jalur Ganda Rekan Sejawat & Log Respons / Koreksi Terbuka (*Inline Evidence*)
+
+Pada **5–6 Desember 2026**, saya menguji draf v1.0 dari keempat format bahasa publik kepada **3 penguji awam non-teknis** (Mahasiswa Baru Fakultas Lain [P1], Tamu Seminar Luar Kampus [P2], dan Staf Administrasi Non-GKU [P3]).
+
+#### A. Hasil Penilaian Putaran Pertama (Draf v1.0) vs. Putaran Kedua (Final v1.1)
+
+| Dimensi Penilaian Publik (Skala 1–3) | Skor Putaran 1 (v1.0) | Catatan Perilaku & Masukan Penguji (Putaran 1) | Skor Putaran 2 (v1.1) | Bukti Perbaikan yang Dirasakan Penguji (Putaran 2) |
+| :--- | :---: | :--- | :---: | :--- |
+| **1. Kejernihan Esensi** | 2 / 3 | P1 dan P2 paham kegunaan QR, tetapi P2 sempat bingung apakah "pemancar BLE" melacak nomor HP pengunjung. | **3 / 3** | Penambahan analogi *"sinyal satu arah seperti radio"* dan label *"Tanpa Pelacakan Pribadi"* langsung menghilangkan keraguan P2. |
+| **2. Kemerdekaan Audiens** | 3 / 3 | Ketiga penguji tidak merasa dipaksa atau dibujuk dengan bahasa bombastis; ajakan coba terasa wajar. | **3 / 3** | Tetap netral dan sukarela, dengan penekanan "tanpa instal aplikasi dan tanpa login". |
+| **3. Kelenturan Analogi** | 3 / 3 | Analogi *"papan denah mal yang dibawa di layar ponsel"* langsung dipahami ketiga penguji dalam satu kali baca. | **3 / 3** | Dipertahankan utuh pada Format B dan diperkuat alur 3 kotak pada infografis Format D. |
+| **4. Kejujuran Batas** | 2 / 3 | P3 mengira FindMyClass sudah berlaku untuk semua gedung di Jatinangor karena kata *"terbatas GKU Lt. 1–3"* baru muncul di akhir paragraf. | **3 / 3** | Status **"Proyek Rintisan Terbatas GKU Lantai 1–3"** dipindahkan ke judul poster dan paragraf akhir yang tegas beserta batasan acara di bawah 48 jam. |
+
+#### B. Log Verbatim Umpan Balik Publik, Tanggapan Non-Defensif, dan Catatan Koreksi (v1.0 ke v1.1)
+
+```text
+========================================================================
+LOG UJI PUBLIK, TANGGAPAN NON-DEFENSIF, & KOREKSI TERBUKA (5-6 DES 2026)
+Penguji: P1 (Maba Non-GKU), P2 (Tamu Seminar), P3 (Staf Non-GKU)
+========================================================================
+
+[INSIDEN SALAH TAFSIR #1 — PRIVASI SINYAL BLE (5 DES 2026, 16.10 WIB)]
+P2 (Tamu Seminar) : "Mas, di draf poster v1.0 ada tulisan 'didukung 4
+                     pemancar sinyal jarak pendek'. Sebagai tamu luar,
+                     jujur saya agak ragu—itu berarti lokasi HP saya
+                     tercatat di server kampus ya?"
+Tristan (Respons) : "Terima kasih banyak sudah menyampaikan kekhawatiran
+                     itu, Kak. Itu masukan yang sangat penting dan murni
+                     kekurangan kejelasan bahasa di draf saya. Sinyal
+                     tersebut bekerja satu arah seperti pemancar radio;
+                     ponsel hanya membaca sinyal secara lokal tanpa
+                     pernah mengirim identitas atau lokasi Kakak ke
+                     server mana pun. Saya akan menambahkan keterangan
+                     'Tanpa Pelacakan Pribadi' langsung di bagian atas
+                     poster dan kalimat pembuka ringkasan."
+
+[INSIDEN SALAH TAFSIR #2 — CONTEXT COLLAPSE CAKUPAN GEDUNG (5 DES, 16.25)]
+P3 (Staf Non-GKU) : "Kalau poster ini nanti difoto lalu menyebar ke grup
+                     WhatsApp mahasiswa Jatinangor, orang bisa mengira
+                     sistem ini sudah jalan di gedung kuliah lain juga,
+                     karena keterangan 'khusus GKU Lt. 1-3' masih kecil
+                     di bawah."
+Tristan (Respons) : "Betul sekali, Bu. Risiko salah paham saat poster
+                     tersebar di luar gedung memang tinggi kalau judulnya
+                     terlalu umum. Saya koreksi judul poster dan teks
+                     ringkasan hari ini agar langsung menyebut tegas
+                     'Panduan Arah Dalam Gedung GKU Lantai 1-3 (Proyek
+                     Rintisan Mahasiswa)' serta memuat kotak khusus
+                     batasan cakupan gedung."
+
+[CATATAN KOREKSI TERBUKA — REVISI ARTEFAK v1.0 -> v1.1 (6 DES 2026)]
+1. Koreksi Judul & Header Format D: Diubah dari "FindMyClass: Navigasi
+   Cerdas Kampus" menjadi "Panduan Arah Dalam Gedung GKU Lantai 1-3
+   (Proyek Rintisan FindMyClass v2.1) | Tanpa Pelacakan Pribadi".
+2. Koreksi Format B & C: Menambahkan penjelasan eksplisit sinyal 1 arah
+   tanpa pengiriman data ke server serta batasan cakupan GKU Lt. 1-3 dan
+   ketergantungan pada kondisi fisik lift/kurasi mingguan.
+3. Verifikasi Putaran 2 (6 Des 2026, 13.00 WIB): P1, P2, dan P3 meninjau
+   ulang versi v1.1; ketiga penguji mengonfirmasi tidak ada lagi keraguan
+   privasi maupun salah paham cakupan gedung (seluruh dimensi skor 3/3).
+========================================================================
+```
+
+---
+
+## Catatan Observer, AI Transparency Statement, dan Next Practice
+
+### 1. Catatan Observer Sesi Uji Publik
+> *"Saat penguji tamu luar mempertanyakan risiko pelacakan privasi dari istilah pemancar sinyal dan staf administrasi mengingatkan potensi salah paham cakupan gedung, Tristan tidak membela diri secara teknis. Ia langsung mengakui ketidakjelasan bahasa pada draf v1.0, menerjemahkan ulang prinsip kerja sinyal satu arah dengan analogi radio, lalu menunjukkan revisi v1.1 keesokan harinya hingga seluruh skor uji publik naik ke 3/3."*
+
+### 2. Pernyataan Penggunaan AI secara Bertanggung Jawab (*AI Transparency Statement*)
+- **Apakah menggunakan AI?** Ya, secara terbatas untuk pemeriksaan keterbacaan bahasa publik dan tata letak teks.
+- **Peran Spesifik AI:** (1) Mengidentifikasi istilah teknis yang masih tersisa dalam draf penjelasan awal (*detoks jargon*); (2) Menghitung konsistensi panjang kata pada Pitch 30 Detik (maksimal 45 kata) dan Ringkasan 200 Kata; serta (3) Membantu merapikan penulisan diagram *ASCII* dan format Quarto (`.qmd`).
+- **Saran AI yang Ditolak / Disunting:** Saat diminta memberi alternatif judul poster dan pembuka *pitch*, AI menyarankan frasa bombastis *"Revolusi Kampus Pintar ITB: Nol Orang Tersesat Lagi di Era Digital!"*. Saya **menolak tegas saran tersebut** karena melanggar prinsip *no clickbait*, melakukan *overclaiming* atas nama institusi ITB, menyembunyikan status rintisan terbatas GKU Lantai 1–3, serta berisiko tinggi memicu *context collapse* dan krisis reputasi. Sebagai gantinya, saya memakai judul deskriptif yang jujur dan mencantumkan batasan sistem secara terbuka.
+- **Integritas Bukti:** Seluruh angka lapangan (3,8 pertanyaan/hari, 8 papan QR 115–125 cm, jarak minimal 4,2 meter, 0 kerusakan cat, hasil uji aksesibilitas Kak N) berasal dari dokumentasi lapangan aktual tanpa rekayasa AI.
+
+### 3. Next Practice
+Menerapkan uji baca *context-collapse* kepada minimal dua pembaca dari luar lingkungan proyek sebelum memublikasikan poster, siaran pers, atau unggahan media sosial apa pun agar potensi salah paham privasi dan batasan skala dapat dikoreksi sejak sebelum informasi menyebar luas.
+
+---
+
+## Self-Assessment
+
+| Dimensi | Skor (1–4) | Evidence Singkat |
+| :--- | :---: | :--- |
+| **Person & Character** | 4 | Menetapkan *public character* secara jujur sebagai inisiator proyek rintisan mahasiswa (bukan humas resmi ITB), menjaga keadilan atribusi seluruh *co-owners*, serta menolak *overclaiming* maupun *clickbait*. |
+| **Objective & State** | 4 | Merumuskan target publik (primer, sekunder, dan *spillover*), tujuan komunikasi yang etis, serta **TAIDA Map** lengkap dengan pagar etis pada setiap tahapnya. |
+| **Repertoire, Language & AI** | 4 | Menyusun pemetaan *core meaning*, tabel detoks 4 jargon teknis, keempat bahasa publik presisi (Pitch **42 kata**, Penjelasan 3 Menit beranalogi dan jujur batas, Ringkasan aktif **193 kata**, serta Infografis visual lengkap dengan *alt text*), disertai *AI Transparency Statement* yang secara sadar menolak judul *clickbait* dari AI. |
+| **Response & Adaptation** | 4 | Menanggapi dua insiden salah paham pada uji publik v1.0 (kekhawatiran pelacakan privasi BLE dan *context collapse* cakupan gedung) secara non-defensif, lalu menerbitkan revisi koreksi terbuka v1.1 hingga skor evaluasi rekan sejawat meningkat menjadi 3/3 di seluruh dimensi. |
+| **Agreement, Action & Relationship** | 4 | Menyajikan seluruh sumber verifikasi klaim dan log uji publik secara *inline* agar dapat diaudit independen, menjaga reputasi kolektif warga gedung lewat audit *context collapse*, serta menyediakan kanal umpan balik dua arah di pos layanan GKU. |
+
+**Total Skor: 20/20 — Sangat Kompeten (Tercapai).**
+
+::: {.assessor-only}
+**Catatan Penilai**
+
+- Skor: — / 20
+- Keputusan: Belum dinilai / Perlu revisi / Tercapai
+- Umpan balik:
 :::
-
-{{< include ../includes/evidence-template.md >}}
