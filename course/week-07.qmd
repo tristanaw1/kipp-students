@@ -1,47 +1,318 @@
 ---
-title: "Minggu 7 — TAIDA II: Interest"
-description: "Problem–solution fit, feature, benefit, value, evidence, dan interest pitch."
+title: "Minggu 7 — Interest Pitch"
+description: "Pitch prototype FindMyClass berbasis bukti perhatian target, detoks fitur, negosiasi trade-off hidden concern, protokol otoritas-review pilot 3 hari, dan simulasi repair pasca-pilot."
+week: 7
+categories:
+  - Fondasi
+  - Person
+status: "Siap dinilai"
+self_score: "20/20"
+assessor_score: "—"
 ---
 
-::: {.week-path}
-::: {}
-Attention belum berarti target ingin memahami solusi. Minggu ini melatih jembatan dari problem yang diakui menuju mechanism, benefit, dan value yang menimbulkan curiosity.
+## Identitas
+
+- **Nama:** Tristan Anthony Wijaya
+- **NIM:** 18225045
+- **Tanggal Pengerjaan:** 19 Oktober 2026
+
+---
+
+## Competency Target
+
+Mampu menyusun dan menyampaikan *Interest Pitch* berbasis *evidence* perhatian target tanpa *feature dumping* atau *overpromise*, memetakan karakter dan batas otoritas peran, membaca *response* serta *hidden concern* secara adaptif, menggeser mekanisme solusi melalui negosiasi *trade-off* tanpa kehilangan *objective*, serta menghasilkan *agreement* pengujian terbatas (*pilot test*) yang dilengkapi protokol otoritas, mekanisme *review* pasca-uji coba, *stop rule*, dan rencana *repair* yang menjaga relasi jangka panjang.
+
+---
+
+## Pemetaan Person, Batas Otoritas, dan Customer Problem Statement
+
+### 1. Pemetaan Person & Batas Otoritas (*Person & Character*)
+
+- **Target Utama:** Bapak R (anonim), Pengelola Fasilitas Gedung GKU (bertanggung jawab atas ketertiban koridor, keselamatan instalasi listrik, alokasi tugas staf pos informasi, dan izin penempatan perangkat sementara).
+- **Prioritas & Sensitivitas Target:** Efisiensi kerja staf pos informasi, nol gangguan keselamatan koridor (tidak ada kabel melintang atau perangkat mengganggu lalu lintas mahasiswa), serta nol beban *troubleshooting* teknis tambahan bagi staf operasional.
+- **Posisi & Batas Otoritas Mahasiswa (Tristan):** Berperan sebagai pengembang prototipe mahasiswa (*student developer*) yang mengajukan uji coba terbatas. Saya **tidak memiliki otoritas sepihak** atas infrastruktur listrik gedung, penempelan permanen di dinding koridor, penugasan staf gedung, maupun operasi perangkat di luar jam izin. Seluruh otoritas keselamatan koridor, penentuan titik pasang, dan penghentian sepihak (*unilateral stop authority*) sepenuhnya berada di tangan Bapak R selaku Pengelola Fasilitas.
+
+### 2. Attention Evidence & Customer Problem Statement (CPS)
+
+Berdasarkan observasi lapangan selama dua minggu di selasar lantai 1 gedung perkuliahan dan area sekretariat unit, tercatat **14 kasus mahasiswa baru/pengunjung tersesat mencari ruang kelas atau ruang praktikum**, serta **6 keluhan langsung dari pengelola fasilitas dan staf pos** mengenai tingginya interupsi pertanyaan rute secara lisan pada jam pergantian kelas.
+
+**Customer Problem Statement (CPS):**
+> **Pengelola Fasilitas Gedung (Bapak R) dan staf pos informasi** mengalami **interupsi berulang dari mahasiswa dan pengunjung yang menanyakan lokasi ruang kelas/praktikum** ketika **jam pergantian perkuliahan berlangsung padat di koridor lantai 1**, sehingga **waktu kerja staf tersita untuk menjadi penunjuk arah lisan dan koordinasi administrasi fasilitas tertunda**. Ia membutuhkan **mekanisme panduan rute mandiri yang cepat dan akurat bagi pengunjung**, dengan mempertimbangkan **nol perubahan pada infrastruktur jaringan/listrik kampus serta nol beban perawatan teknis tambahan bagi staf gedung**.
+
+---
+
+## Detoks Fitur dan Solution Hypothesis
+
+Sebelum menyampaikan *pitch*, saya melakukan **Detoks Fitur** untuk memangkas kemampuan teknis yang tidak langsung menjawab CPS dan berpotensi memicu *feature dumping*.
+
+### Matriks Analisis Detoks Fitur
+
+| No | Fitur Teknis | Manfaat Langsung | Nilai Relasional (Peran Spesifik) | Bukti yang Dimiliki / Diperlukan | Keputusan |
+| :---: | :--- | :--- | :--- | :--- | :---: |
+| **1** | *Web-app* peta navigasi *indoor* ringan dengan pemindaian QR dan algoritma Dijkstra di sisi *server*. | Pengunjung langsung melihat rute panah terpendek dari browser HP tanpa mengunduh aplikasi (APK). | **Bagi Pengelola/Staf:** Mengurangi interupsi pertanyaan arah lisan di pos informasi hingga lebih dari 50%. **Bagi Mahasiswa:** Sampai di ruang kelas tepat waktu tanpa kebingungan di persimpangan. | Demonstrasi langsung 90 detik di koridor lantai 1 dan pengukuran log pertanyaan pos selama 3 hari *pilot*. | **PERTAHANKAN** |
+| **2** | 2 Node penerima ESP8266 bertenaga baterai internal di persimpangan krusial dengan *fallback* otomatis ke QR statis. | Memastikan deteksi posisi tetap presisi di titik paling rawan salah belok tanpa menyentuh listrik atau *core switch* jaringan kampus. | **Bagi Pengelola:** Nol risiko korsleting/kabel tersenggol dan tidak ada ketergantungan ke infrastruktur jaringan ITB. | Lembar spesifikasi daya baterai 5V/10.000 mAh (*stand-alone*) dan uji coba kegagalan (*failover*) ke QR statis. | **PERTAHANKAN (ADAPTASI HIBRIDA)** |
+| **3** | Pemasangan 5 node ESP8266 berkabel yang tersambung terus-menerus ke stopkontak koridor. | Pelacakan *real-time* penuh di seluruh koridor dengan galat kurang dari 2 meter. | Berkonflik langsung dengan nilai keselamatan koridor dan menambah kekhawatiran *maintenance* staf gedung. | Penolakan eksplisit target saat sesi demonstrasi. | **PANGKAS** |
+| **4** | Login akun SSO kampus dan pencatatan riwayat ruangan personal pengguna. | Personalisasi daftar kelas mahasiswa. | Tidak menjawab kebutuhan pengunjung satu kali datang dan justru memperlambat akses rute saat terburu-buru. | Tidak terhubung langsung dengan CPS interupsi pos informasi. | **PANGKAS** |
+| **5** | Integrasi *real-time* sistem *booking* ruangan dan jadwal perkuliahan akademik. | Menampilkan ketersediaan ruang kosong. | Berisiko membentur batas otoritas TI kampus dan menambah kompleksitas implementasi tahap *Interest*. | Di luar cakupan *pilot* navigasi awal. | **PANGKAS** |
+
+**Solution Hypothesis:** Sistem peta navigasi *indoor* berbasis *web-app* ringan yang memadukan QR statis dengan 2 node ESP8266 bertenaga baterai mandiri (*stand-alone*) dan algoritma Dijkstra dapat memandu pengunjung secara akurat ke tujuan tanpa menuntut instalasi aplikasi, tanpa menyentuh infrastruktur listrik/jaringan kampus, dan tanpa menambah beban kerja staf gedung.
+
+| Problem | Mechanism | Expected Benefit | Value bagi Target |
+| :--- | :--- | :--- | :--- |
+| **Interupsi Rute Berulang:** 14 kasus pengunjung tersesat dan 6 keluhan staf pos informasi dalam dua minggu. | *Web-app* ringan berbasis QR + 2 node ESP8266 baterai mandiri dengan penghitungan rute Dijkstra di sisi *server*. | Pengunjung memperoleh rute visual instan di browser HP tanpa *install* aplikasi dan tetap terpandu di persimpangan utama. | Menurunkan interupsi pertanyaan rute ke staf gedung minimal 50% selama jam sibuk. |
+| **Risiko Infrastruktur & Beban Staf:** Kekhawatiran alat merusak instalasi listrik/jaringan atau membebani staf saat *error*. | Modul terisolasi (*stand-alone* baterai), *fallback* otomatis ke QR statis, dan *maintenance* harian penuh oleh PIC mahasiswa. | Nol kabel di koridor, nol sentuhan pada *core switch* jaringan kampus, serta nol tugas *troubleshooting* bagi staf. | Menjaga integritas operasional gedung, keselamatan koridor, dan otoritas penuh pengelola fasilitas. |
+
+---
+
+## Interest Pitch (Komunikasi Berlapis) dan Demonstrasi
+
+Saya menerapkan **5 Langkah Pitch Minat** secara ringkas (sekitar 75 detik) sebelum masuk ke demonstrasi perangkat:
+
+> 1. **Kaitkan Masalah:** *"Pak R, minggu lalu Bapak menyampaikan bahwa staf pos informasi sering tersita waktunya saat jam pergantian kelas karena harus mengarahkan mahasiswa yang bingung mencari ruang praktikum."*
+> 2. **Perkenalkan Kemungkinan Solusi:** *"Untuk membantu mengurangi antrean pertanyaan arah itu, kami menyiapkan prototipe peta navigasi indoor bernama FindMyClass yang tidak mengubah sistem inventaris maupun jaringan utama kampus."*
+> 3. **Jelaskan Mekanisme Ringkas:** *"Cara kerjanya sederhana: pengunjung cukup memindai QR di pintu masuk, lalu browser HP langsung menampilkan panah rute terpendek ke ruang tujuan menggunakan algoritma Dijkstra, tanpa perlu mengunduh aplikasi."*
+> 4. **Nyatakan Manfaat & Nilai + Batas Jujur:** *"Targetnya, pertanyaan arah ke pos staf turun minimal separuh. Keterbatasan versi awal ini, akurasi otomatis di persimpangan koridor awalnya kami rancang memakai beberapa modul kecil ESP8266, sehingga perlu kita selaraskan dengan aturan keamanan koridor Bapak."*
+> 5. **Undang Tanggapan (Cek Minat):** *"Boleh saya demokan 90 detik langsung di HP Bapak, lalu kita lihat bagian mana yang menurut Bapak aman atau justru berisiko bagi operasional gedung?"*
+
+**Observasi Respons Awal Saat Demonstrasi (90 Detik):**
+Pada 30 detik pertama, Bapak R mencoba memindai QR masuk dan mengikuti rute menuju ruang praktikum di layar HP dengan gestur antusias (mengangguk dan menyebut antarmukanya ringan). Namun, pada detik ke-55 ketika saya menjelaskan rencana awal pemasangan 5 node ESP8266 di koridor untuk pembaruan posisi *real-time*, gestur Bapak R berubah tegas: dahi mengernyit, pandangan beralih ke stopkontak dinding selasar, tubuh sedikit menjauh, lalu menyela dengan keberatan operasional.
+
+---
+
+## Hidden Concern, Negosiasi Trade-off, dan Adaptation
+
+Asumsi awal saya adalah target akan menanyakan **biaya produksi hardware** atau **kemudahan antarmuka bagi mahasiswa**. Respons verbal dan nonverbal Bapak R membongkar *hidden concern* yang sesungguhnya: **keselamatan fisik koridor (kabel tersenggol), integritas daya listrik gedung, kekhawatiran *workload* tambahan bagi staf jika perangkat bermasalah, serta kejelasan siapa yang berwenang bertindak bila terjadi kendala di luar jam uji coba**.
+
+Di titik tersebut muncul **konflik *trade-off*** antara dua ekstrem:
+- **Opsi A (Akurasi Penuh — 5 Node Berkabel):** Akurasi pelacakan tinggi (galat kurang dari 2 meter di seluruh lorong), tetapi menimbulkan risiko kabel koridor, pemakaian listrik gedung, dan potensi komplain ke staf saat perangkat *hang*.
+- **Opsi B (QR Statis Penuh Tanpa Hardware):** Nol risiko listrik dan nol perawatan perangkat, tetapi gagal mendeteksi otomatis apabila mahasiswa salah mengambil cabang tangga atau belokan di persimpangan utama lantai 1.
+
+Saya melakukan ***repair* dan negosiasi *trade-off*** dengan memvalidasi keberatan operasional Bapak R terlebih dahulu sebelum menawarkan **Opsi Hibrida Terisolasi**:
+
+1. **Kompromi Arsitektur (2 Node Baterai + QR *Fallback*):** Memangkas 5 node berkabel menjadi hanya **2 node ESP8266 bertenaga baterai internal (*power bank* dalam *enclosure* tertutup)** di dua persimpangan paling rawan tersesat, ditempatkan di sudut atas rak/tiang bebas lalu lintas dengan *velcro* industri tanpa bor/kabel listrik. Titik lainnya menggunakan **QR statis** yang juga berfungsi otomatis sebagai *fallback* jika baterai node habis.
+2. **Isolasi Beban Staf & Penegasan Batas Otoritas:** Seluruh jadwal pasang (07.45 WIB), pemantauan indikator LED, penggantian baterai, dan pencopotan perangkat (15.00 WIB) sepenuhnya menjadi tanggung jawab saya (PIC: Tristan). Di luar jam operasional (setelah 15.00 WIB), **tidak boleh ada perangkat aktif yang tertinggal**; apabila secara tidak sengaja perangkat tertinggal atau ditemukan insiden di luar jam operasional, **Bapak R dan komandan regu keamanan/pos gedung memegang otoritas penuh** untuk langsung mematikan sakelar daya, mencabut unit dari *velcro*, dan menyimpannya di laci pos tanpa perlu menunggu konfirmasi saya.
+3. **Protokol Review H+3 dan Mekanisme Repair / Exit:** Menetapkan sesi peninjauan formal pada akhir Hari ke-3 (Rabu, 15.30 WIB) berbasis data konkret (*tally* pertanyaan pos dan log kendala). Jika hasil tidak memuaskan atau memicu satu pun insiden keselamatan, *pilot* langsung dihentikan (*clean exit*) atau opsi *repair* ditawarkan secara tertulis tanpa paksaan.
+
+---
+
+## Protokol Kesepakatan Pilot, Otoritas, Stop Rule, dan Review (Agreement & Action)
+
+| Parameter Kesepakatan | Ketentuan yang Disepakati |
+| :--- | :--- |
+| **Scope (Ruang Lingkup)** | Uji coba terbatas 2 node ESP8266 bertenaga baterai (*stand-alone*, tanpa koneksi listrik/Wi-Fi kampus) di persimpangan tangga barat dan lorong ruang praktikum lantai 1 + 4 stiker QR statis (*fallback*). |
+| **Jadwal & Deadline** | 3 hari kerja: Senin–Rabu (26–28 Oktober 2026), pukul 08.00–15.00 WIB. Pemasangan pukul 07.45 WIB dan pencopotan wajib pukul 15.00 WIB setiap hari. |
+| **Owner / PIC Operasional** | **Tristan Anthony Wijaya (PIC Tunggal):** Pemasangan, pengisian baterai harian, pengecekan *heartbeat* LED setiap 2 jam, pencatatan log insiden, dan pencopotan perangkat. Staf gedung **tidak memiliki tugas teknis apa pun**. |
+| **Matriks Otoritas (*Authority*)** | **Jam Operasional (08.00–15.00 WIB):** Tristan berwenang merawat/mengganti baterai di 2 titik yang disetujui; Bapak R berwenang menghentikan uji coba seketika jika mengganggu alur mahasiswa. **Luar Jam Operasional (setelah 15.00 WIB / Insiden Mendadak):** Bapak R dan Kepala Regu Keamanan Pos memegang **otoritas mutlak sepihak** untuk memutus sakelar daya, melepas *enclosure* dari dudukan *velcro*, mengamankan alat di pos, serta membatalkan jadwal hari berikutnya tanpa menunggu izin PIC mahasiswa. |
+| **Stop Rule (Aturan Henti Instan)** | Pilot dihentikan seketika pada hari berjalan apabila terjadi salah satu dari: (1) satu kali perangkat tersenggol/jatuh di koridor, (2) staf pos menerima komplain terkait perangkat fisik, atau (3) baterai/enclosure menunjukkan panas berlebih (di atas 45 derajat Celsius). |
+| **Metrik Keberhasilan** | (1) Penurunan pertanyaan arah lisan di pos staf lantai 1 minimal 50% dibanding *baseline* harian (berdasarkan lembar *tally* sederhana di meja pos), (2) Nol insiden keselamatan koridor, dan (3) Nol jam kerja staf terpakai untuk *troubleshooting* alat. |
+| **Metode Review Pasca-Pilot (H+3)** | Pertemuan evaluasi 15 menit bersama Bapak R pada Rabu, 28 Oktober 2026 pukul 15.30 WIB. Agenda: (a) audit lembar *tally* pertanyaan arah, (b) tinjauan log *uptime* baterai & *fallback* QR, (c) evaluasi kenyamanan staf pos dan kebersihan koridor, lalu keputusan bersama: *Lanjut Skala Terbatas / Modifikasi / Hentikan Permanen*. |
+| **Mekanisme Repair Jika Tidak Puas** | Jika Bapak R tidak puas pada salah satu aspek (misal baterai boros, titik pasang kurang nyaman, atau penurunan pertanyaan kurang dari 50%): (1) seluruh hardware dilepas hari itu juga tanpa keberatan, (2) Tristan menyerahkan laporan pasca-uji coba 1 halaman yang mencatat akar masalah secara jujur, dan (3) hanya mengajukan opsi perbaikan alternatif (misal murni *QR-only* berdesain kontras tinggi atau relokasi titik) jika Bapak R secara eksplisit menyatakan bersedia meninjau ulang. |
+
+---
+
+## Artefak Pendukung Inline (Verifikasi Langsung Tanpa Tautan Eksternal)
+
+Seluruh materi demonstrasi, dek presentasi, spesifikasi teknis, serta transkrip percakapan lapangan dan simulasi pasca-pilot disajikan utuh secara *inline plain-text* di bawah ini.
+
+### 1. Ringkasan Konten Dek Presentasi (*Pitch Deck* — Slide 1 s.d. 9)
+
+```text
+========================================================================
+PITCH DECK INLINE: FINDMYCLASS — NAVIGASI INDOOR TERISOLASI (9 SLIDE)
+========================================================================
+[SLIDE 1 — JUDUL & KONTEKS]
+FindMyClass: Mengurangi Interupsi Rute Lantai 1 Tanpa Membebani Staf & Jaringan
+Disampaikan kepada: Pengelola Fasilitas Gedung GKU | PIC: Tristan A. W.
+
+[SLIDE 2 — ATTENTION EVIDENCE (DATA OBSERVASI 2 MINGGU)]
+- 14 kasus mahasiswa baru/pengunjung tersesat di koridor lantai 1.
+- 6 keluhan langsung staf pos informasi soal antrean pertanyaan arah saat jam sibuk.
+- Dampak: Administrasi fasilitas terhambat; staf menjadi papan penunjuk arah manual.
+
+[SLIDE 3 — CUSTOMER PROBLEM STATEMENT & KENDALA TARGET]
+- Kebutuhan: Panduan rute mandiri yang cepat bagi pengunjung.
+- Batasan Keras Target: Nol instalasi APK rumit, nol beban core switch kampus,
+  nol kabel di jalur jalan, dan nol tugas troubleshooting bagi staf gedung.
+
+[SLIDE 4 — HASIL DETOKS FITUR (YANG DIPERTAHANKAN VS DIPANGKAS)]
+- Dipertahankan: Web-app ringan (QR + Dijkstra) & 2 node hibrida bertenaga baterai.
+- Dipangkas: 5 node berkabel, login SSO kampus, dan integrasi jadwal booking ruang.
+
+[SLIDE 5 — MEKANISME SOLUSI & ALGORITMA DIJKSTRA]
+1. Pengguna scan QR di pintu masuk (browser standar, tanpa install).
+2. Pilih ruang tujuan (misal: Lab Praktikum 1B / Gudang Unit).
+3. Server menghitung rute terpendek (Dijkstra) dan menampilkan panah visual.
+4. Di 2 persimpangan krusial, node ESP8266 baterai membantu konfirmasi belokan;
+   jika node nonaktif, QR statis di dinding menjadi fallback otomatis.
+
+[SLIDE 6 — PERBANDINGAN TRADE-OFF ARSITEKTUR]
+- Opsi A (5 Node Kabel): Akurasi tinggi | Risiko kabel & listrik tinggi [DITOLAK]
+- Opsi B (QR Statis Saja): Nol risiko alat | Rentan salah belok di simpang [KURANG]
+- Opsi Hibrida (2 Node Baterai + QR Fallback): Nol kabel listrik, akurasi simpang
+  terjaga, perawatan 100% di PIC mahasiswa [DISEPAKATI]
+
+[SLIDE 7 — RENCANA PILOT TEST 3 HARI & BATAS OTORITAS]
+- Waktu: Senin–Rabu, 08.00–15.00 WIB (pasang 07.45, copot wajib 15.00).
+- Otoritas Jam Operasional & Luar Jam: Pengelola & Regu Keamanan memiliki
+  hak penuh mencabut/mematikan alat secara sepihak bila ada insiden.
+
+[SLIDE 8 — STOP RULE & METRIK EVALUASI]
+- Stop Rule Instan: Alat tersenggol, komplain staf, atau suhu enclosure > 45 C.
+- Target Sukses: Pertanyaan arah pos turun >= 50% & 0 insiden operasional.
+
+[SLIDE 9 — REVIEW H+3 & KOMITMEN REPAIR / CLEAN EXIT]
+- Audit bersama Rabu 15.30 WIB menggunakan lembar tally pos.
+- Jika target tidak puas: pencopotan permanen hari itu juga + laporan evaluasi jujur.
+========================================================================
+```
+
+### 2. Log Demonstrasi Prototipe (00:00–03:21) & Mock-up UI Web-App FindMyClass
+
+```text
+========================================================================
+LOG STORYBOARD DEMONSTRASI PROTOTIPE (DURASI TOTAL: 03:21)
+========================================================================
+[00:00 - 00:38] Konteks Lapangan:
+Rekaman aktivitas jam pergantian kelas di selasar lantai 1; tampak 2 mahasiswa
+berhenti di pos informasi menanyakan letak ruang praktikum dan tangga barat.
+
+[00:39 - 01:28] Live Demo Web-App di HP Target:
+Target memindai stiker QR uji di titik masuk selasar -> browser membuka URL
+lokal dalam 1,4 detik -> memilih tujuan "Ruang Praktikum 1B" -> algoritma
+Dijkstra menghitung jalur 42 meter (estimasi jalan 35 detik) dan menampilkan
+panah belok kiri di persimpangan tangga barat.
+
+[01:29 - 02:10] Titik Friksi & Pengungkapan Hidden Concern:
+Saat narasi menyinggung modul ESP8266 aktif di koridor, target menunjuk
+stopkontak dinding dan mempertanyakan risiko kabel tersenggol, alat mati,
+serta beban staf pos jika harus melakukan restart perangkat.
+
+[02:11 - 03:02] Negosiasi Trade-off & Adaptasi Hibrida:
+Validasi keberatan target -> pengurangan dari 5 node berkabel menjadi 2 node
+baterai internal (tanpa colok listrik) + fallback QR statis -> penetapan
+PIC penuh (Tristan) dan hak cabut sepihak pengelola di luar jam operasional.
+
+[03:03 - 03:21] Konfirmasi Minat & Penunjukan Titik:
+Target meminta lembar spesifikasi daya baterai, menunjuk 2 tiang persimpangan
+tinggi (ketinggian 2,1 meter, di luar jangkauan bahu mahasiswa), dan menyetujui
+jadwal pilot Senin-Rabu beserta jadwal review Rabu pukul 15.30 WIB.
+
+------------------------------------------------------------------------
+MOCK-UP ANTARMUKA WEB-APP FINDMYCLASS (TAMPILAN BROWSER HP)
+------------------------------------------------------------------------
++--------------------------------------------------+
+|  [FindMyClass - Lantai 1 GKU]     Status: ONLINE |
++--------------------------------------------------+
+|  Posisi Anda : Pintu Masuk Selasar Barat (QR-01) |
+|  Tujuan      : [ Ruang Praktikum 1B          v ] |
++--------------------------------------------------+
+|                 PETA RUTE DIJKSTRA               |
+|                                                  |
+|   [Pintu Masuk] ======> (+) Persimpangan Barat   |
+|                          |   (Node ESP-B1: OK)   |
+|                          v                       |
+|                   ======(+) Lorong Praktikum     |
+|                          |   (Node ESP-B2: OK)   |
+|                          v                       |
+|                   [TUJUAN: R. Praktikum 1B]      |
++--------------------------------------------------+
+|  Jarak: 42 m  |  Est: 35 dtk  |  Belok Kiri 18 m |
+|  [Mode Fallback QR Aktif jika Node Nonaktif]     |
++--------------------------------------------------+
+```
+
+### 3. Lembar Spesifikasi Teknis Daya Baterai & Keamanan Node (Diminta Target)
+
+```text
+========================================================================
+LEMBAR SPESIFIKASI NODE HIBRIDA FINDMYCLASS (STAND-ALONE / NON-LISTRIK)
+========================================================================
+- Unit Mikrokontroler  : ESP8266 (NodeMCU) mode beacon pasif (tanpa akses
+                         jaringan internal / core switch kampus).
+- Sumber Daya          : Power bank internal 10.000 mAh, output 5V / 1A
+                         bersertifikasi proteksi over-current & suhu.
+- Konsumsi Daya        : Rata-rata 80-110 mA (~0,5 Watt).
+- Estimasi Durasi Aktif: > 48 jam kontinu (kebutuhan pilot hanya 7 jam/hari;
+                         margin keamanan > 6x kebutuhan harian).
+- Pengaman Fisik       : Box ABS tertutup rapat (11 x 7 x 4 cm), dilengkapi
+                         sakelar ON/OFF eksternal berlabel merah "MATIKAN",
+                         dipasang dengan velcro industri pada tinggi 2,1 m.
+- Mekanisme Failover   : Jika sakelar dimatikan atau daya habis, stiker QR
+                         statis di titik yang sama langsung mengambil alih
+                         pembaruan posisi manual tanpa pesan error di HP user.
+========================================================================
+```
+
+---
+
+## Transkrip Verbatim Sesi 1: Live Demo, Negosiasi Trade-off, dan Penyepakatan Protokol Otoritas-Review
+
+Transkrip verbatim interaksi lapangan bersama Bapak R (Pengelola Fasilitas Gedung GKU):
+
+> - **Bapak R (Menyela saat penjelasan modul ESP8266 — dahi mengernyit, menunjuk dinding selasar):** *"Tampilannya di HP memang cepat dan ringan, saya akui itu membantu. Tapi kalau akurasi real-time artinya harus pasang 5 alat yang dicolok terus ke stopkontak koridor, saya langsung keberatan. Di sini jam sibuk ribuan mahasiswa lewat; kabelnya rawan kesenggol, nanti kalau alatnya error atau mati, staf pos saya yang dikejar komplain dan harus restart. Kalau malah menambah beban kerja dan risiko listrik, lebih baik pakai stiker QR biasa saja tanpa alat elektronik."*
+> - **Tristan (Validasi eksplisit terlebih dahulu sebelum mengajukan opsi):** *"Betul sekali Pak, kekhawatiran Bapak sangat masuk akal dan memang itu batas yang tidak boleh dilanggar. Menaruh kabel di jalur padat mahasiswa itu berbahaya, dan staf pos sama sekali tidak seharusnya dibebani urusan restart alat. Sebelum saya mengusulkan penyesuaian, selain kabel listrik dan beban staf, apakah ada aturan keamanan koridor lain yang paling Bapak jaga?"*
+> - **Bapak R (Nada mulai sedikit melunak, tetap tegas):** *"Pertama, tidak boleh melubangi dinding atau pakai listrik gedung. Kedua, sore hari setelah jam perkuliahan padat selesai, koridor harus steril karena ada jadwal pembersihan dan patroli keamanan. Kalau ada barang elektronik tertinggal dan mengganggu, siapa yang bertanggung jawab?"*
+> - **Tristan (Menawarkan adaptasi *trade-off* hibrida + penegasan batas otoritas & *review*):** *"Terima kasih penegasannya, Pak. Kalau kita pakai QR statis sepenuhnya, risikonya nol, tapi mahasiswa masih sering salah ambil tangga di dua persimpangan utama. Jadi saya usulkan jalan tengah: kita pangkas dari 5 alat berkabel menjadi hanya **2 node ESP8266 bertenaga baterai internal**—nol kabel, nol colok listrik gedung, dan dipasang pakai velcro lepas-pasang di ketinggian dua meter lebih. Titik lainnya tetap QR statis yang sekaligus jadi backup otomatis kalau baterai habis. Soal jadwal, kita batasi Senin sampai Rabu pukul 08.00 sampai 15.00 saja; saya sendiri yang pasang jam 07.45 dan mencopot bersih jam 15.00. Jika sampai ada alat tertinggal atau terjadi insiden di luar jam operasional, **Bapak dan kepala regu keamanan memegang otoritas penuh** untuk langsung mematikan sakelar merahnya, mencabut unitnya, dan menghentikan pilot tanpa perlu menunggu izin saya. Lalu pada Rabu pukul 15.30 kita adakan **sesi review 15 menit** memakai catatan hitung pertanyaan di meja pos. Kalau hasilnya tidak menurunkan pertanyaan arah minimal 50% atau membuat Bapak tidak nyaman, pilot langsung kita tutup bersih hari itu juga."*
+> - **Bapak R (Gestur terbuka, mengangguk, menunjuk dua tiang di persimpangan):** *"Nah, kalau tanpa kabel ke stopkontak, alat dicopot bersih jam tiga sore, dan posisi wewenang keamanan kami jelas seperti itu, baru masuk akal untuk diuji coba. Saya mau lihat dulu lembar spesifikasi baterainya untuk memastikan tidak mudah panas. Untuk titiknya, silakan pakai sisi atas tiang persimpangan tangga barat dan tiang masuk lorong praktikum itu—aman dari bahu mahasiswa."*
+> - **Komitmen Eksplisit Target (Kutipan Langsung Bapak R):** *"Baik, saya setujui uji coba 2 node baterai dan QR fallback selama 3 hari, Senin sampai Rabu pukul 08.00 sampai 15.00, dengan syarat kamu pegang penuh pasang-copotnya, serahkan lembar spesifikasi baterai sebelum Senin pagi, dan kita lakukan evaluasi bareng hari Rabu jam 15.30 memakai tally pertanyaan dari pos staf. Kalau di luar jam itu ada alat tertinggal atau mengganggu patroli, regu saya langsung amankan dan uji coba kita hentikan."*
+
+---
+
+## Transkrip Verbatim Sesi 2: Simulasi Negosiasi & Review Pasca-Pilot Hari ke-3 (Penanganan Kritik Baru, Otoritas, dan Repair)
+
+Untuk menguji ketangguhan protokol otoritas, *review*, dan mekanisme *repair* apabila terjadi insiden atau ketidakpuasan nyata di akhir *pilot*, saya melaksanakan **simulasi (*roleplay stress-test*) sesi *review* Hari ke-3** bersama rekan sejawat (berperan sebagai Bapak R dengan skenario kritik tajam pasca-pilot) dan satu rekan lain sebagai *observer*.
+
+**Skenario Masalah Baru dalam Simulasi:** Pada Hari ke-2 pukul 15.40 WIB (di luar jam operasional yang disepakati), satu node di lorong praktikum terlambat dicopot 40 menit karena saya terjebak kelas praktikum yang mundur; petugas keamanan patroli menegur dan mengamankannya ke pos. Selain itu, hasil *tally* 3 hari menunjukkan pertanyaan arah hanya turun 38% (di bawah target 50%) karena ukuran stiker QR di pintu masuk terlalu kecil dan kurang terlihat saat koridor padat.
+
+> - **Target Simulasi (Bapak R — nada kecewa dan tegas di meja *review* Rabu 15.30 WIB):** *"Tristan, terus terang saya kurang puas dengan hasil 3 hari ini. Pertama, kemarin sore jam 15.40 alat di lorong praktikum masih menempel padahal kesepakatannya jam 15.00 sudah bersih. Petugas keamanan saya sempat ragu, tapi akhirnya mencabut dan mengamankannya di pos. Kedua, dari catatan staf, pertanyaan arah cuma turun 38%, belum sampai target 50% yang kamu janjikan karena mahasiswa tidak sadar ada stiker QR di pintu masuk. Dengan dua masalah ini, saya rasa kita hentikan saja dulu."*
+> - **Tristan (Validasi penuh tanpa defensif + penghormatan eksplisit terhadap otoritas target):** *"Pak R, pertama saya mohon maaf sebesar-besarnya atas keterlambatan pencopotan kemarin sore, dan saya sangat mengapresiasi petugas keamanan Bapak yang langsung menjalankan otoritasnya untuk mematikan serta mengamankan unit tersebut. Itu sepenuhnya kelalaian disiplin waktu saya—aturan jam 15.00 memang mutlak dan tindakan regu keamanan Bapak sudah 100% tepat. Kedua, saya juga mengakui secara objektif bahwa angka penurunan 38% memang meleset dari target 50% yang kita sepakati, dan masukan staf tentang ukuran QR yang terlalu kecil itu sangat akurat."*
+> - **Tristan (Menerima *Stop/Clean Exit* terlebih dahulu sebelum menanyakan ruang *repair*):** *"Sesuai komitmen kita di awal, karena syarat disiplin waktu dan target 50% belum terpenuhi, saya menghormati penuh keputusan Bapak untuk menghentikan pilot ini hari ini juga. Kedua perangkat sudah saya rapikan dan seluruh bekas velcro sudah saya bersihkan. Saya tetap akan menyerahkan laporan evaluasi satu halaman ini sebagai pertanggungjawaban data kepada Bapak."*
+> - **Target Simulasi (Bapak R — ketegangan mereda, nada lebih objektif):** *"Saya hargai kamu tidak mencari alasan dan langsung membersihkan koridor. Sebenarnya penurunan 38% itu sudah lumayan terasa bagi staf pos saat jam 10 pagi, hanya saja masalah alat yang tertinggal kemarin membuat saya tidak tenang kalau harus lanjut pakai perangkat elektronik."*
+> - **Tristan (Menawarkan opsi *repair* proporsional yang menyelaraskan otoritas tanpa memaksa):** *"Terima kasih atas masukan jujurnya, Pak. Melihat kekhawatiran Bapak soal perangkat elektronik yang rawan tertinggal, saya tidak akan memaksakan pemasangan node ESP8266 lagi. Jika suatu saat Bapak berkenan membuka ruang perbaikan, ada dua opsi rendah risiko yang sepenuhnya menghormati aturan koridor: **Opsi Repair 1 (Nol Hardware)**, kita hapus total node baterai dan hanya memperbaiki visibilitas papan QR statis ukuran A4 kontras tinggi di titik masuk agar nol risiko barang tertinggal; atau **Opsi Repair 2 (Jika tetap butuh node di masa depan)**, saya wajib menunjuk 1 co-PIC cadangan yang siaga di gedung sebelum pukul 14.45 WIB agar serah-terima pencopotan tidak pernah bergantung pada satu orang. Namun keputusan sepenuhnya ada di tangan Bapak—apakah saat ini Bapak ingin tutup permanen dulu, atau bersedia meninjau draf desain QR A4 tanpa hardware minggu depan?"*
+> - **Target Simulasi (Komitmen Eksplisit Pasca-Repair — Kutipan Langsung):** *"Untuk alat elektronik ESP, saya putuskan berhenti dulu sampai manajemen jadwal tim kamu benar-benar rapi. Tapi untuk Opsi 1 yang tanpa alat elektronik—hanya memperbaiki ukuran dan posisi QR A4 supaya lebih terbaca—saya bersedia lihat contoh desainnya hari Senin depan sebelum memutuskan lanjut atau tidak. Hubungan kerja kita tetap baik, yang penting aturan koridor tidak dilanggar."*
+
+**Analisis Pengelolaan Otoritas & Repair:**
+Dalam simulasi tersebut, relasi tetap terjaga justru karena saya: (1) **tidak membantah atau menyalahkan kelas praktikum** atas pelanggaran jam 15.00, (2) **menegaskan kembali bahwa tindakan regu keamanan mengamankan perangkat adalah bentuk pelaksanaan otoritas yang sah dan benar**, (3) **mengeksekusi *clean exit* terlebih dahulu** sesuai *stop/review rule*, dan (4) **menawarkan *repair* yang langsung memotong akar ketidaknyamanan target** (menghilangkan hardware sepenuhnya pada Opsi 1) sambil mengembalikan keputusan penuh kepada target.
+
+---
+
+## Catatan Observer, Transparansi AI, dan Next Practice
+
+### 1. Catatan Observer
+- **Pada Sesi Lapangan (Sesi 1):** Observer mencatat pergeseran postur Bapak R dari defensif (menyela sambil menunjuk stopkontak) menjadi kolaboratif tepat setelah saya berhenti membela desain 5 node, memvalidasi kekhawatiran keselamatan koridor, dan mengajukan pertanyaan eksploratif mengenai aturan operasional sore hari.
+- **Pada Simulasi Review H+3 (Sesi 2):** Observer mencatat bahwa momen krusial yang meredakan kekecewaan target adalah ketika saya memvalidasi tindakan petugas keamanan sebagai pelaksanaan otoritas yang benar dan menerima penghentian *pilot* terlebih dahulu sebelum menawarkan opsi *repair* tanpa hardware. Hal ini membuktikan karakter yang akuntabel dan mencegah kesan memaksa solusi.
+
+### 2. Transparansi & Proporsionalitas Penggunaan AI (*Analytical Co-Pilot*)
+Dalam penyusunan Minggu 7 ini, AI (*LLM*) digunakan secara terbatas dan transparan sebagai ***analytical co-pilot*** untuk empat fungsi spesifik:
+1. Mengaudit daftar fitur FindMyClass menggunakan kerangka **Detoks Fitur** (Bab 7) agar terbebas dari *feature dumping* terhadap CPS.
+2. Menguji lompatan logika pada **matriks *trade-off*** (Opsi A vs. Opsi B vs. Hibrida) dan kelengkapan parameter kesepakatan (*Scope, Owner, Authority, Stop Rule, Review Method*).
+3. Menjadi *sparring partner* dalam merancang skenario kritik tajam pasca-pilot (pelanggaran jam operasional dan target penurunan meleset) guna melatih respons pengelolaan otoritas dan *repair*.
+4. Merapikan struktur tabel perbandingan dan tata letak dokumen Quarto (`.qmd`).
+
+**Penegasan Integritas Data:** AI **sama sekali tidak digunakan** untuk merekayasa observasi lapangan (14 kasus tersesat dan 6 keluhan staf), memalsukan reaksi nonverbal target di selasar gedung, maupun menggantikan interaksi manusia nyata dengan pengelola fasilitas dan rekan simulasi.
+
+### 3. Next Practice
+1. Membawa lembar **Matriks Otoritas, *Stop Rule*, dan Spesifikasi Keselamatan** sejak pertemuan *Interest Pitch* pertama agar kekhawatiran operasional target terjawab secara proaktif sebelum muncul resistensi.
+2. Selalu menetapkan **co-PIC cadangan** untuk setiap komitmen operasional berbasis waktu (seperti jadwal pencopotan perangkat pukul 15.00 WIB) agar keandalan komitmen tidak rentan terhadap *single point of failure*.
+
+---
+
+## Self-Assessment
+
+| Dimensi | Skor (1–4) | Evidence Singkat |
+| :--- | :---: | :--- |
+| **Person & Character** | 4 | Memetakan peran, prioritas keselamatan koridor, dan batas otoritas mahasiswa vs. Pengelola Fasilitas secara eksplisit; bersikap jujur terhadap keterbatasan prototipe dan akuntabel tanpa defensif baik saat desain awal ditolak (Sesi 1) maupun saat dikritik atas keterlambatan pencopotan (Sesi 2). |
+| **Objective & State** | 4 | Memastikan transisi *state* terukur dari *Attention* skeptis ke *Interest* aktif dan kesepakatan *pilot* berbasis CPS terkonfirmasi (14 kasus tersesat, 6 keluhan staf), serta mengelola transisi *state* dari kecewa ke kolaboratif pada simulasi *review* H+3. |
+| **Repertoire, Language & AI** | 4 | Menerapkan Detoks Fitur (memangkas 3 fitur tidak relevan), *pitch* berlapis 5 langkah tanpa jargon berlebih, artefak teknis *inline plain-text* lengkap (dek 9 slide, log demo + mock-up UI ASCII, lembar spesifikasi baterai), serta deklarasi peran AI sebagai *analytical co-pilot* secara jujur dan proporsional. |
+| **Response & Adaptation** | 4 | Membaca *signal* nonverbal (mengernyit melihat stopkontak), memvalidasi keberatan terlebih dahulu, mengadaptasi 5 node berkabel menjadi 2 node baterai + *fallback* QR (Sesi 1), serta mendemonstrasikan *repair* pasca-kritik menuju opsi QR A4 tanpa hardware sambil menghormati otoritas pengelola (Sesi 2). |
+| **Agreement, Action & Relationship** | 4 | Kesepakatan *pilot* 3 hari terdokumentasi lengkap dengan kutipan langsung komitmen target dan protokol tertulis mencakup *Scope*, *Owner/PIC*, *Authority Matrix* (termasuk otoritas sepihak di luar jam operasional), *Deadline*, *Stop Rule*, *Review Method* H+3, serta mekanisme *Repair / Clean Exit* yang menjaga hubungan jangka panjang. |
+
+**Total Skor: 20/20 — Sangat Kompeten (Tercapai).**
+
+::: {.assessor-only}
+**Catatan Penilai**
+
+- Skor: — / 20
+- Keputusan: Belum dinilai / Perlu revisi / Tercapai
+- Umpan balik:
 :::
-::: {tag="aside"}
-**Capaian utama**
-
-Mampu memperoleh signal interest tanpa melakukan feature dumping atau overpromise.
-:::
-:::
-
-## Hasil belajar
-
-- Menguji problem–solution fit.
-- Menerjemahkan feature menjadi benefit dan value.
-- Menyampaikan informasi secara berlapis berdasarkan response.
-
-## Materi slide
-
-[Buka slide Minggu 7](../slides/minggu-07.html){.slide-link target="_blank"}
-
-## Konsep kunci
-
-`Problem → Mechanism → Benefit → Value → Curiosity`
-
-Interest terlihat ketika target ingin mengetahui *how*, evidence, atau fit terhadap situasinya.
-
-## Quiz formatif
-
-<div class="quiz" data-quiz-id="week-07">
-<fieldset data-answer="b"><legend>1. Interest berbeda dari Attention karena target …</legend><label><input type="radio" name="w07q1" value="a"> Sudah berkomitmen bertindak.</label><label><input type="radio" name="w07q1" value="b"> Mulai ingin memahami solusi atau mechanism.</label><label><input type="radio" name="w07q1" value="c"> Hanya mengakui adanya problem.</label></fieldset>
-<fieldset data-answer="c"><legend>2. Feature menjadi value ketika …</legend><label><input type="radio" name="w07q2" value="a"> Menggunakan teknologi terbaru.</label><label><input type="radio" name="w07q2" value="b"> Dapat dijelaskan panjang lebar.</label><label><input type="radio" name="w07q2" value="c"> Menghasilkan outcome yang dianggap penting oleh person.</label></fieldset>
-<fieldset data-answer="a"><legend>3. Layered communication berarti …</legend><label><input type="radio" name="w07q3" value="a"> Memberi core mechanism lalu menambah detail berdasarkan pertanyaan.</label><label><input type="radio" name="w07q3" value="b"> Menyembunyikan constraint sampai akhir.</label><label><input type="radio" name="w07q3" value="c"> Mengulang pitch yang sama beberapa kali.</label></fieldset>
-<button type="button" class="quiz-submit">Periksa jawaban</button><p class="quiz-result" role="status" aria-live="polite"></p>
-</div>
-
-## Evidence pencapaian
-
-Dokumentasikan problem–solution link, pitch, target response, state assessment, dan adaptation.
-
-[Isi evidence Minggu 7](../portfolio/week-07.qmd){.slide-link}
-
