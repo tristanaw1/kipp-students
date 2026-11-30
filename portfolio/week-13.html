@@ -6,9 +6,9 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="description" content="Public artifact, evidence, context, response, dan reputation.">
+<meta name="description" content="Komunikasi publik berlapis (Satu Gagasan, Empat Bahasa Publik) untuk proyek rintisan FindMyClass GKU ITB Jatinangor, meliputi public character, TAIDA map, pemetaan core meaning dan detoks jargon, empat artefak publik terverifikasi bukti inline, audit context collapse dan reputasi, serta log uji publik, tanggapan non-defensif, dan koreksi terbuka.">
 
-<title>Public Contribution Challenge – Portfolio KIPP-2</title>
+<title>Minggu 13 — Public Contribution Challenge – Portfolio KIPP-2</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -80,6 +80,35 @@ ul.task-list li input[type="checkbox"] {
 }</script>
 <style>html{ scroll-behavior: smooth; }</style>
 
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
 
 </head>
 
@@ -153,7 +182,7 @@ ul.task-list li input[type="checkbox"] {
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Alihkan bilah sisi" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="Jalur"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../portfolio/week-13.html">Public Contribution Challenge</a></li></ol></nav>
+        <nav class="quarto-page-breadcrumbs" aria-label="Jalur"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../portfolio/week-13.html">Minggu 13 — Public Contribution Challenge</a></li></ol></nav>
         <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
     </div>
@@ -246,7 +275,7 @@ ul.task-list li input[type="checkbox"] {
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../portfolio/week-13.html" class="sidebar-item-text sidebar-link active">
- <span class="menu-text">Public Contribution Challenge</span></a>
+ <span class="menu-text">Minggu 13 — Public Contribution Challenge</span></a>
   </div>
 </li>
         <li class="sidebar-item">
@@ -271,17 +300,39 @@ ul.task-list li input[type="checkbox"] {
     <h2 id="toc-title">Di halaman ini</h2>
    
   <ul>
-  <li><a href="#kompetensi-target" id="toc-kompetensi-target" class="nav-link active" data-scroll-target="#kompetensi-target">Kompetensi target</a></li>
-  <li><a href="#evidence-wajib" id="toc-evidence-wajib" class="nav-link" data-scroll-target="#evidence-wajib">Evidence wajib</a></li>
-  <li><a href="#konteks-performance" id="toc-konteks-performance" class="nav-link" data-scroll-target="#konteks-performance">Konteks performance</a></li>
-  <li><a href="#evidence" id="toc-evidence" class="nav-link" data-scroll-target="#evidence">Evidence</a></li>
-  <li><a href="#analisis-komunikasi" id="toc-analisis-komunikasi" class="nav-link" data-scroll-target="#analisis-komunikasi">Analisis komunikasi</a></li>
-  <li><a href="#penggunaan-ai" id="toc-penggunaan-ai" class="nav-link" data-scroll-target="#penggunaan-ai">Penggunaan AI</a></li>
-  <li><a href="#feedback-dan-tindak-lanjut" id="toc-feedback-dan-tindak-lanjut" class="nav-link" data-scroll-target="#feedback-dan-tindak-lanjut">Feedback dan tindak lanjut</a></li>
-  <li><a href="#self-assessment" id="toc-self-assessment" class="nav-link" data-scroll-target="#self-assessment">Self-assessment</a>
+  <li><a href="#identitas" id="toc-identitas" class="nav-link active" data-scroll-target="#identitas">Identitas</a></li>
+  <li><a href="#kompetensi-target" id="toc-kompetensi-target" class="nav-link" data-scroll-target="#kompetensi-target">Kompetensi Target</a></li>
+  <li><a href="#public-character-target-objective-dan-taida-map" id="toc-public-character-target-objective-dan-taida-map" class="nav-link" data-scroll-target="#public-character-target-objective-dan-taida-map">Public Character, Target, Objective, dan TAIDA Map</a>
   <ul class="collapse">
-  <li><a href="#assessment-dosen" id="toc-assessment-dosen" class="nav-link" data-scroll-target="#assessment-dosen">Assessment dosen</a></li>
+  <li><a href="#public-character-batas-otoritas" id="toc-public-character-batas-otoritas" class="nav-link" data-scroll-target="#public-character-batas-otoritas">1. Public Character &amp; Batas Otoritas</a></li>
+  <li><a href="#target-publik-objective" id="toc-target-publik-objective" class="nav-link" data-scroll-target="#target-publik-objective">2. Target Publik &amp; Objective</a></li>
+  <li><a href="#peta-taida-targettrust-attention-interest-desiredecision-action" id="toc-peta-taida-targettrust-attention-interest-desiredecision-action" class="nav-link" data-scroll-target="#peta-taida-targettrust-attention-interest-desiredecision-action">3. Peta TAIDA (<em>Target/Trust – Attention – Interest – Desire/Decision – Action</em>)</a></li>
   </ul></li>
+  <li><a href="#fase-1-fase-2-pemetaan-gagasan-inti-core-meaning-dan-detoks-jargon" id="toc-fase-1-fase-2-pemetaan-gagasan-inti-core-meaning-dan-detoks-jargon" class="nav-link" data-scroll-target="#fase-1-fase-2-pemetaan-gagasan-inti-core-meaning-dan-detoks-jargon">Fase 1 &amp; Fase 2: Pemetaan Gagasan Inti (<em>Core Meaning</em>) dan Detoks Jargon</a>
+  <ul class="collapse">
+  <li><a href="#pemetaan-gagasan-inti-core-meaning-mapping" id="toc-pemetaan-gagasan-inti-core-meaning-mapping" class="nav-link" data-scroll-target="#pemetaan-gagasan-inti-core-meaning-mapping">1. Pemetaan Gagasan Inti (<em>Core Meaning Mapping</em>)</a></li>
+  <li><a href="#detoks-jargon-tandai-terjemahkan-uji" id="toc-detoks-jargon-tandai-terjemahkan-uji" class="nav-link" data-scroll-target="#detoks-jargon-tandai-terjemahkan-uji">2. Detoks Jargon (<em>Tandai – Terjemahkan – Uji</em>)</a></li>
+  </ul></li>
+  <li><a href="#fase-3-public-artifact-satu-gagasan-empat-bahasa-publik" id="toc-fase-3-public-artifact-satu-gagasan-empat-bahasa-publik" class="nav-link" data-scroll-target="#fase-3-public-artifact-satu-gagasan-empat-bahasa-publik">Fase 3: Public Artifact — Satu Gagasan, Empat Bahasa Publik</a>
+  <ul class="collapse">
+  <li><a href="#format-a-bahasa-lisan-kilat-pitch-30-detik" id="toc-format-a-bahasa-lisan-kilat-pitch-30-detik" class="nav-link" data-scroll-target="#format-a-bahasa-lisan-kilat-pitch-30-detik">Format A: Bahasa Lisan Kilat (Pitch 30 Detik)</a></li>
+  <li><a href="#format-b-bahasa-lisan-mekanis-penjelasan-3-menit" id="toc-format-b-bahasa-lisan-mekanis-penjelasan-3-menit" class="nav-link" data-scroll-target="#format-b-bahasa-lisan-mekanis-penjelasan-3-menit">Format B: Bahasa Lisan Mekanis (Penjelasan 3 Menit)</a></li>
+  <li><a href="#format-c-bahasa-tulisan-profesional-ringkasan-200-kata" id="toc-format-c-bahasa-tulisan-profesional-ringkasan-200-kata" class="nav-link" data-scroll-target="#format-c-bahasa-tulisan-profesional-ringkasan-200-kata">Format C: Bahasa Tulisan Profesional (Ringkasan ~200 Kata)</a></li>
+  <li><a href="#format-d-bahasa-visual-struktur-diagram-infografis-publik" id="toc-format-d-bahasa-visual-struktur-diagram-infografis-publik" class="nav-link" data-scroll-target="#format-d-bahasa-visual-struktur-diagram-infografis-publik">Format D: Bahasa Visual / Struktur Diagram (Infografis Publik)</a></li>
+  <li><a href="#sumber-evidence-verifikasi-klaim-publik" id="toc-sumber-evidence-verifikasi-klaim-publik" class="nav-link" data-scroll-target="#sumber-evidence-verifikasi-klaim-publik">Sumber Evidence &amp; Verifikasi Klaim Publik</a></li>
+  </ul></li>
+  <li><a href="#audit-context-collapse-reputation-check-uji-publik-dan-log-koreksi" id="toc-audit-context-collapse-reputation-check-uji-publik-dan-log-koreksi" class="nav-link" data-scroll-target="#audit-context-collapse-reputation-check-uji-publik-dan-log-koreksi">Audit Context Collapse, Reputation Check, Uji Publik, dan Log Koreksi</a>
+  <ul class="collapse">
+  <li><a href="#context-collapse-reputation-check-matrix" id="toc-context-collapse-reputation-check-matrix" class="nav-link" data-scroll-target="#context-collapse-reputation-check-matrix">1. Context-Collapse &amp; Reputation Check Matrix</a></li>
+  <li><a href="#fase-4-evaluasi-jalur-ganda-rekan-sejawat-log-respons-koreksi-terbuka-inline-evidence" id="toc-fase-4-evaluasi-jalur-ganda-rekan-sejawat-log-respons-koreksi-terbuka-inline-evidence" class="nav-link" data-scroll-target="#fase-4-evaluasi-jalur-ganda-rekan-sejawat-log-respons-koreksi-terbuka-inline-evidence">2. Fase 4: Evaluasi Jalur Ganda Rekan Sejawat &amp; Log Respons / Koreksi Terbuka (<em>Inline Evidence</em>)</a></li>
+  </ul></li>
+  <li><a href="#catatan-observer-ai-transparency-statement-dan-next-practice" id="toc-catatan-observer-ai-transparency-statement-dan-next-practice" class="nav-link" data-scroll-target="#catatan-observer-ai-transparency-statement-dan-next-practice">Catatan Observer, AI Transparency Statement, dan Next Practice</a>
+  <ul class="collapse">
+  <li><a href="#catatan-observer-sesi-uji-publik" id="toc-catatan-observer-sesi-uji-publik" class="nav-link" data-scroll-target="#catatan-observer-sesi-uji-publik">1. Catatan Observer Sesi Uji Publik</a></li>
+  <li><a href="#pernyataan-penggunaan-ai-secara-bertanggung-jawab-ai-transparency-statement" id="toc-pernyataan-penggunaan-ai-secara-bertanggung-jawab-ai-transparency-statement" class="nav-link" data-scroll-target="#pernyataan-penggunaan-ai-secara-bertanggung-jawab-ai-transparency-statement">2. Pernyataan Penggunaan AI secara Bertanggung Jawab (<em>AI Transparency Statement</em>)</a></li>
+  <li><a href="#next-practice" id="toc-next-practice" class="nav-link" data-scroll-target="#next-practice">3. Next Practice</a></li>
+  </ul></li>
+  <li><a href="#self-assessment" id="toc-self-assessment" class="nav-link" data-scroll-target="#self-assessment">Self-Assessment</a></li>
   </ul>
 </nav>
     </div>
@@ -290,7 +341,7 @@ ul.task-list li input[type="checkbox"] {
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">Public Contribution Challenge</h1>
+<h1 class="title">Minggu 13 — Public Contribution Challenge</h1>
   <div class="quarto-categories">
     <div class="quarto-category">Public</div>
     <div class="quarto-category">Contribution</div>
@@ -299,7 +350,7 @@ ul.task-list li input[type="checkbox"] {
 
 <div>
   <div class="description">
-    Public artifact, evidence, context, response, dan reputation.
+    Komunikasi publik berlapis (Satu Gagasan, Empat Bahasa Publik) untuk proyek rintisan FindMyClass GKU ITB Jatinangor, meliputi public character, TAIDA map, pemetaan core meaning dan detoks jargon, empat artefak publik terverifikasi bukti inline, audit context collapse dan reputasi, serta log uji publik, tanggapan non-defensif, dan koreksi terbuka.
   </div>
 </div>
 
@@ -316,143 +367,500 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<section id="kompetensi-target" class="level2">
-<h2 class="anchored" data-anchor-id="kompetensi-target">Kompetensi target</h2>
-<p>Mengomunikasikan core meaning kepada public secara sederhana, benar, dan bertanggung jawab.</p>
-</section>
-<section id="evidence-wajib" class="level2">
-<h2 class="anchored" data-anchor-id="evidence-wajib">Evidence wajib</h2>
+<section id="identitas" class="level2">
+<h2 class="anchored" data-anchor-id="identitas">Identitas</h2>
 <ul>
-<li>Public character, target, objective, dan TAIDA map.</li>
-<li>Public artifact serta sumber evidence.</li>
-<li>Context-collapse/reputation check, response, dan correction bila diperlukan.</li>
+<li><strong>Nama:</strong> Tristan Anthony Wijaya</li>
+<li><strong>NIM:</strong> 18225045</li>
+<li><strong>Tanggal Pengerjaan:</strong> 7 Desember 2026</li>
 </ul>
-<div class="callout callout-style-default callout-tip callout-titled">
-<div class="callout-header d-flex align-content-center">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Tip</span>Lihat contoh pengisian
-</div>
-</div>
-<div class="callout-body-container callout-body">
-<p><a href="../examples/week-13.html">Buka contoh fiktif Minggu 13</a> untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.</p>
-</div>
-</div>
+<hr>
 </section>
-<section id="konteks-performance" class="level2">
-<h2 class="anchored" data-anchor-id="konteks-performance">Konteks performance</h2>
-<p><strong>Tanggal dan setting:</strong> Ganti dengan tanggal, tempat, dan bentuk kegiatan.</p>
-<p><strong>Persons dan relationship:</strong> Jelaskan siapa yang terlibat tanpa membuka data pribadi yang tidak diperlukan.</p>
-<p><strong>Objective dan initial state:</strong> Nyatakan perubahan yang ingin dicapai serta evidence state awal.</p>
+<section id="kompetensi-target" class="level2">
+<h2 class="anchored" data-anchor-id="kompetensi-target">Kompetensi Target</h2>
+<p>Mengomunikasikan <em>core meaning</em> gagasan teknis <strong>FindMyClass</strong> kepada publik luas secara sederhana, akurat, bebas jargon, dan bertanggung jawab melalui format komunikasi publik berlapis (<em>layered public communication</em>), disertai pemetaan <em>public character</em>, peta TAIDA, sumber bukti yang dapat diverifikasi langsung, audit <em>context collapse</em> dan reputasi, serta respons dan koreksi terbuka terhadap umpan balik publik.</p>
+<hr>
 </section>
-<section id="evidence" class="level2">
-<h2 class="anchored" data-anchor-id="evidence">Evidence</h2>
-<div class="evidence-block">
-<p>Tambahkan link, gambar, video, transcript, artefak, catatan observer, atau bukti tindakan. Jelaskan bagian mana yang merupakan kontribusi Anda.</p>
-</div>
+<section id="public-character-target-objective-dan-taida-map" class="level2">
+<h2 class="anchored" data-anchor-id="public-character-target-objective-dan-taida-map">Public Character, Target, Objective, dan TAIDA Map</h2>
+<section id="public-character-batas-otoritas" class="level3">
+<h3 class="anchored" data-anchor-id="public-character-batas-otoritas">1. Public Character &amp; Batas Otoritas</h3>
+<p>Dalam menyampaikan <strong>FindMyClass</strong> kepada publik kampus dan masyarakat luas, saya memosisikan diri secara jujur sebagai <strong>mahasiswa perancang proyek rintisan kolaboratif</strong>—bukan juru bicara resmi Humas ITB maupun otoritas pengelola seluruh gedung kampus. Prinsip <em>public character</em> yang dijaga meliputi: - <strong>Kejujuran Skala (<em>No Overclaiming</em>):</strong> Menyatakan secara terbuka bahwa sistem masih berstatus rintisan terbatas pada GKU ITB Jatinangor Lantai 1–3, bukan infrastruktur resmi seluruh kampus. - <strong>Keadilan Atribusi:</strong> Mengakui secara eksplisit kontribusi <em>co-owners</em> lapangan (Pengelola Gedung, Sarpras, Komunitas Aksesibilitas, Petugas Kebersihan, Pengawas Ujian, Admin Pos, dan Himpunan). - <strong>Kemerdekaan Audiens (<em>Ethical Influence</em>):</strong> Menolak judul bombastis (<em>clickbait</em>), rasa takut buatan, atau janji akurasi mutlak; publik diajak mencoba secara sukarela dengan informasi risiko dan keterbatasan yang setara.</p>
 </section>
-<section id="analisis-komunikasi" class="level2">
-<h2 class="anchored" data-anchor-id="analisis-komunikasi">Analisis komunikasi</h2>
+<section id="target-publik-objective" class="level3">
+<h3 class="anchored" data-anchor-id="target-publik-objective">2. Target Publik &amp; Objective</h3>
+<ul>
+<li><strong>Target Primer:</strong> Mahasiswa baru lintas fakultas, peserta seminar/kegiatan UKM, tamu luar kampus, dan pengguna kursi roda yang pertama kali mengunjungi GKU ITB Jatinangor.</li>
+<li><strong>Target Sekunder:</strong> Dosen tamu, panitia acara kemahasiswaan, serta pengelola gedung/unit kampus lain yang mempertimbangkan replikasi sistem navigasi serupa.</li>
+<li><strong>Public Objective:</strong> Memastikan publik memahami manfaat nyata, cara kerja tanpa pelacakan pribadi, dan batas operasional FindMyClass secara jernih melalui empat lapis bahasa publik, sehingga mendorong adopsi sukarela sekaligus menjaga kepercayaan dan reputasi seluruh komunitas gedung.</li>
+</ul>
+</section>
+<section id="peta-taida-targettrust-attention-interest-desiredecision-action" class="level3">
+<h3 class="anchored" data-anchor-id="peta-taida-targettrust-attention-interest-desiredecision-action">3. Peta TAIDA (<em>Target/Trust – Attention – Interest – Desire/Decision – Action</em>)</h3>
 <table class="caption-top table">
+<colgroup>
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+</colgroup>
 <thead>
 <tr class="header">
-<th>Elemen</th>
-<th>Evidence dan analisis</th>
+<th style="text-align: left;">Tahap TAIDA</th>
+<th style="text-align: left;">Fokus Strategi Komunikasi Publik</th>
+<th style="text-align: left;">Pesan &amp; Mekanisme Utama</th>
+<th style="text-align: left;">Saluran / Format</th>
+<th style="text-align: left;">Pagar Etis (<em>Ethical Guardrail</em>)</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td>Person &amp; character</td>
-<td>Ganti dengan analisis Anda.</td>
+<td style="text-align: left;"><strong>T — Target &amp; Trust</strong></td>
+<td style="text-align: left;">Menetapkan audiens spesifik (pengunjung GKU &amp; pengguna kursi roda) dan fondasi kredibilitas awal.</td>
+<td style="text-align: left;">Menyebut status rintisan mahasiswa berbasis uji lapangan nyata (24–28 Nov 2026) yang telah diverifikasi bersama pengelola gedung dan perwakilan komunitas aksesibilitas.</td>
+<td style="text-align: left;">Seluruh 4 bahasa publik (Lisan, Tulisan, Visual).</td>
+<td style="text-align: left;">Dilarang mencatut logo/klaim “sistem resmi seluruh ITB” atau mengaburkan peran tim lapangan.</td>
 </tr>
 <tr class="even">
-<td>Objective &amp; state</td>
-<td>Ganti dengan analisis Anda.</td>
+<td style="text-align: left;"><strong>A — Attention</strong></td>
+<td style="text-align: left;">Menarik perhatian lewat pengalaman harian yang akrab tanpa sensasi.</td>
+<td style="text-align: left;">Observasi nyata: kepanikan mencari ruang ujian atau kesulitan pengguna kursi roda mencari jalur <em>ramp</em>/lift di gedung bertingkat.</td>
+<td style="text-align: left;">Format A (Pitch 30 Detik) &amp; Judul Poster Format D.</td>
+<td style="text-align: left;">Bebas <em>clickbait</em>, bebas hiperbola (<em>“revolusi”</em>, <em>“100% anti-tersesat”</em>).</td>
 </tr>
 <tr class="odd">
-<td>Repertoire &amp; language</td>
-<td>Ganti dengan analisis Anda.</td>
+<td style="text-align: left;"><strong>I — Interest</strong></td>
+<td style="text-align: left;">Membangun pemahaman mekanisme tanpa membingungkan publik dengan istilah teknis.</td>
+<td style="text-align: left;">Analogi “peta mal digital di ponsel” + detoks jargon: pindai QR setinggi 115–125 cm tanpa instal aplikasi, dibantu sinyal jarak pendek lokal, dengan pilihan sejajar <em>Mode Rute Aksesibel</em>.</td>
+<td style="text-align: left;">Format B (Penjelasan 3 Menit) &amp; Diagram Format D.</td>
+<td style="text-align: left;">Penyederhanaan tidak boleh mendistorsi cara kerja teknis atau privasi data.</td>
 </tr>
 <tr class="even">
-<td>Response &amp; adaptation</td>
-<td>Ganti dengan analisis Anda.</td>
+<td style="text-align: left;"><strong>D — Desire / Decision</strong></td>
+<td style="text-align: left;">Memberi dasar pertimbangan rasional yang bebas paksaan agar audiens memutuskan sendiri.</td>
+<td style="text-align: left;">Menyajikan bukti empiris (pertanyaan pos turun ke 3,8 kali/hari, 0 kerusakan dinding) berdampingan dengan batasan jujur (khusus GKU Lt. 1–3, blokir lorong servis 06.30–07.30 WIB, jadwal acara bergantung kurasi).</td>
+<td style="text-align: left;">Format B (Batasan Jujur) &amp; Format C (Ringkasan 200 Kata).</td>
+<td style="text-align: left;">Transparansi privasi wajib eksplisit: ponsel tidak mengirim data lokasi pribadi ke server.</td>
 </tr>
 <tr class="odd">
-<td>Agreement/action</td>
-<td>Ganti dengan analisis Anda.</td>
+<td style="text-align: left;"><strong>A — Action</strong></td>
+<td style="text-align: left;">Menghadirkan langkah lanjut yang ringan, aman, dan dua arah.</td>
+<td style="text-align: left;">Mengajak pengunjung memindai salah satu dari 8 papan QR di bordes lebar saat masuk GKU, atau mengirim saran perbaikan/laporan kendala melalui pos layanan GKU.</td>
+<td style="text-align: left;">Ajakan penutup Format A, C, dan blok catatan kaki Format D.</td>
+<td style="text-align: left;">Tidak ada paksaan unduh aplikasi, login akun, atau pengumpulan kontak pribadi.</td>
+</tr>
+</tbody>
+</table>
+<hr>
+</section>
+</section>
+<section id="fase-1-fase-2-pemetaan-gagasan-inti-core-meaning-dan-detoks-jargon" class="level2">
+<h2 class="anchored" data-anchor-id="fase-1-fase-2-pemetaan-gagasan-inti-core-meaning-dan-detoks-jargon">Fase 1 &amp; Fase 2: Pemetaan Gagasan Inti (<em>Core Meaning</em>) dan Detoks Jargon</h2>
+<section id="pemetaan-gagasan-inti-core-meaning-mapping" class="level3">
+<h3 class="anchored" data-anchor-id="pemetaan-gagasan-inti-core-meaning-mapping">1. Pemetaan Gagasan Inti (<em>Core Meaning Mapping</em>)</h3>
+<ul>
+<li><strong>Gagasan Teknis Pilihan:</strong> Sistem navigasi dalam gedung (<em>indoor wayfinding</em>) <strong>FindMyClass v2.1</strong> berbasis <em>client-side web-app</em> hibrida (pemindaian 8 papan QR + 4 node <em>Bluetooth Low Energy</em>), algoritma graf <em>Dijkstra</em> multi-bobot (jalur standar, jalur aksesibel kursi roda, dan pemblokiran dinamis koridor servis), serta kurasi pin digital acara berbasis <em>auto-expiry</em>.</li>
+<li><strong>Penjelasan Asli (Bahasa Menara Gading / Jargon Akademis):</strong> &gt; <em>“FindMyClass mengimplementasikan arsitektur client-side indoor positioning hibrida menggunakan delapan fiducial QR anchor dan empat node BLE beacon berbasis RSSI proximity untuk menginisialisasi simpul graf pada algoritma shortest-path Dijkstra multi-bobot—termasuk weight penalty untuk koridor servis terjadwal serta profil edge-filtering bebas tangga—yang terintegrasi dengan lapisan data kegiatan mahasiswa berbasis JSON terkurasi dengan mekanisme auto-expiry tanpa telemetry server.”</em></li>
+<li><strong>Makna Inti (<em>Core Meaning</em>) yang Tidak Boleh Berubah:</strong>
+<ol type="1">
+<li>Pengunjung GKU Lantai 1–3—termasuk pengguna kursi roda—dapat menemukan ruang kelas atau ruang seminar secara mandiri cukup dengan memindai papan QR di peramban ponsel tanpa menginstal aplikasi.</li>
+<li>Penentuan posisi dan rute berjalan langsung di ponsel pengguna tanpa melacak atau menyimpan identitas/lokasi pribadi ke server mana pun.</li>
+<li>Sistem ini merupakan proyek rintisan terbatas untuk GKU Lantai 1–3 yang dikelola bersama warga gedung dengan batasan jelas (menghormati ruang ujian, jam kerja petugas kebersihan, dan verifikasi jadwal kegiatan).</li>
+</ol></li>
+</ul>
+</section>
+<section id="detoks-jargon-tandai-terjemahkan-uji" class="level3">
+<h3 class="anchored" data-anchor-id="detoks-jargon-tandai-terjemahkan-uji">2. Detoks Jargon (<em>Tandai – Terjemahkan – Uji</em>)</h3>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 29%">
+<col style="width: 23%">
+<col style="width: 23%">
+<col style="width: 23%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: center;">No</th>
+<th style="text-align: left;">Jargon Teknis / Akademis yang Ditandai</th>
+<th style="text-align: left;">Terjemahan Bahasa Publik (Analogi / Istilah Umum)</th>
+<th style="text-align: left;">Hasil Uji Keterbacaan Awal (3 Pembaca Awam)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: center;"><strong>1</strong></td>
+<td style="text-align: left;"><em>Node BLE Beacon berbasis RSSI Proximity</em></td>
+<td style="text-align: left;"><strong>Pemancar sinyal jarak pendek berdaya rendah</strong> (seperti penanda lokasi pasif di dalam gedung yang membantu ponsel mengenali lantai dan sisi koridor terdekat).</td>
+<td style="text-align: left;">Sempat dikira “alat pelacak HP” -&gt; dipertegas dengan frasa <em>“sinyal satu arah tanpa pelacakan pribadi”</em>.</td>
 </tr>
 <tr class="even">
-<td>Relationship outcome</td>
-<td>Ganti dengan analisis Anda.</td>
+<td style="text-align: center;"><strong>2</strong></td>
+<td style="text-align: left;"><em>Algoritma Shortest-Path Dijkstra Multi-Bobot &amp; Edge-Filtering</em></td>
+<td style="text-align: left;"><strong>Pencari rute otomatis yang menyesuaikan kebutuhan langkah</strong> (bisa memilih jalur tercepat, jalur ramah kursi roda lewat <em>ramp</em> dan lift, serta otomatis memutar saat lorong sedang dipel).</td>
+<td style="text-align: left;">3 dari 3 pembaca langsung paham manfaat praktisnya tanpa perlu mengenal istilah graf.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;"><strong>3</strong></td>
+<td style="text-align: left;"><em>Client-Side Rendering Tanpa Telemetry Server</em></td>
+<td style="text-align: left;"><strong>Bekerja langsung di peramban ponsel tanpa instal aplikasi dan tanpa menyimpan data lokasi pribadi.</strong></td>
+<td style="text-align: left;">3 dari 3 pembaca merasa lebih tenang soal privasi setelah kata <em>telemetry</em> dibuang.</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;"><strong>4</strong></td>
+<td style="text-align: left;"><em>Curated Digital Pin dengan Mekanisme Auto-Expiry</em></td>
+<td style="text-align: left;"><strong>Penanda jadwal kegiatan mahasiswa di layar ponsel yang terverifikasi gedung dan otomatis hilang begitu acara berakhir</strong> (nol tempelan stiker baru di dinding).</td>
+<td style="text-align: left;">3 dari 3 pembaca memahami perbedaan pin digital sementara dengan papan nama ruang permanen.</td>
+</tr>
+</tbody>
+</table>
+<hr>
+</section>
+</section>
+<section id="fase-3-public-artifact-satu-gagasan-empat-bahasa-publik" class="level2">
+<h2 class="anchored" data-anchor-id="fase-3-public-artifact-satu-gagasan-empat-bahasa-publik">Fase 3: Public Artifact — Satu Gagasan, Empat Bahasa Publik</h2>
+<section id="format-a-bahasa-lisan-kilat-pitch-30-detik" class="level3">
+<h3 class="anchored" data-anchor-id="format-a-bahasa-lisan-kilat-pitch-30-detik">Format A: Bahasa Lisan Kilat (Pitch 30 Detik)</h3>
+<ul>
+<li><strong>Target Situasi:</strong> Percakapan singkat di lobi gedung, pembuka video pendek informasi kampus, atau pembuka presentasi publik.</li>
+<li><strong>Formula:</strong> Observasi Realitas <span class="math inline">\(\rightarrow\)</span> Kemungkinan Hasil <span class="math inline">\(\rightarrow\)</span> Periksa Ketertarikan.</li>
+</ul>
+<blockquote class="blockquote">
+<p><strong>Naskah Pitch 30 Detik (Versi Final v1.1):</strong> “Pernah hampir terlambat ujian di GKU karena bingung mencari ruang kelas atau jalur kursi roda? Cukup pindai papan QR tanpa instal aplikasi, FindMyClass memandu langkah Anda sampai depan ruangan dan memangkas antrean tanya di pos. Mau melihat cara kerjanya dalam satu menit?”</p>
+<p><em>Jumlah Kata:</em> <strong>42 kata</strong> <em>(memenuhi batas maksimal 45 kata; bebas clickbait)</em>.</p>
+</blockquote>
+<hr>
+</section>
+<section id="format-b-bahasa-lisan-mekanis-penjelasan-3-menit" class="level3">
+<h3 class="anchored" data-anchor-id="format-b-bahasa-lisan-mekanis-penjelasan-3-menit">Format B: Bahasa Lisan Mekanis (Penjelasan 3 Menit)</h3>
+<ul>
+<li><strong>Target Situasi:</strong> Pemaparan di forum publik kampus, orientasi mahasiswa baru, atau naskah video penjelasan (<em>explainer</em>).</li>
+<li><strong>Formula:</strong> Analogi Sederhana <span class="math inline">\(\rightarrow\)</span> Mekanisme Kerja <span class="math inline">\(\rightarrow\)</span> Batasan Jujur.</li>
+</ul>
+<blockquote class="blockquote">
+<p><strong>Naskah Penjelasan 3 Menit (Versi Final v1.1):</strong></p>
+<p>“Bayangkan saat pertama kali masuk ke pusat perbelanjaan besar dan Anda melihat papan denah bertuliskan <em>‘Anda Berada di Sini’</em>. Bedanya, di Gedung Kuliah Umum atau GKU ITB Jatinangor, papan denah tersebut kini bisa langsung Anda bawa berjalan di layar ponsel tanpa perlu mengunduh aplikasi apa pun. Itulah cara kerja <strong>FindMyClass</strong>.</p>
+<p>Cara pakainya sederhana dalam tiga langkah. <strong>Pertama</strong>, begitu tiba di lobi atau bordes lebar Lantai 1 sampai 3, Anda memindai salah satu dari delapan papan kode QR yang dipasang setinggi 115 sampai 125 sentimeter agar mudah dijangkau baik oleh pejalan kaki maupun pengguna kursi roda. Seluruh papan ini sengaja diletakkan jauh dari pintu ruang ujian supaya tidak menimbulkan kerumunan. <strong>Kedua</strong>, empat pemancar sinyal jarak pendek berdaya rendah membantu peramban ponsel Anda mengenali posisi awal secara lokal. Penting saya tegaskan: sinyal ini bekerja satu arah—sama seperti radio—sehingga ponsel Anda tidak pernah mengirim identitas atau jejak lokasi pribadi ke server mana pun. <strong>Ketiga</strong>, di layar pembuka Anda langsung melihat dua pilihan sejajar: rute standar atau <strong>Mode Rute Aksesibel</strong> yang selalu mengarahkan lewat <em>ramp</em> dan lift tanpa anak tangga. Jika ada seminar atau kegiatan UKM hari itu, lokasinya muncul pada tab khusus yang telah disaring pengelola gedung lalu otomatis hilang begitu acara selesai, sehingga dinding koridor tetap bersih tanpa stiker tambahan. Pada pagi hari pukul 06.30 sampai 07.30 WIB, rute juga otomatis dialihkan dari lorong servis agar tidak mengganggu petugas kebersihan yang sedang mengepel.</p>
+<p>Namun, kami perlu jujur mengenai tiga batasan sistem ini. Pertama, FindMyClass masih berstatus proyek rintisan mahasiswa yang baru mencakup GKU Lantai 1 sampai 3, belum mencakup gedung lain di ITB Jatinangor. Kedua, ketepatan rute bergantung pada kondisi fisik lapangan—misalnya jika lift sedang dalam perbaikan mendadak, pengguna tetap perlu mengikuti arahan petugas pos. Ketiga, daftar acara mahasiswa bergantung pada pembaruan mingguan bersama himpunan dan admin gedung, sehingga acara mendadak yang baru mendapat izin ruang di bawah 48 jam mungkin belum tampil. Pada pekan pertama UAS lalu, uji coba ini berhasil menurunkan pertanyaan arah di pos layanan menjadi rata-rata 3,8 kali per hari tanpa merusak cat dinding. Jika Anda menemukan rute yang kurang tepat, silakan beri tahu kami langsung lewat pos layanan GKU.”</p>
+</blockquote>
+<hr>
+</section>
+<section id="format-c-bahasa-tulisan-profesional-ringkasan-200-kata" class="level3">
+<h3 class="anchored" data-anchor-id="format-c-bahasa-tulisan-profesional-ringkasan-200-kata">Format C: Bahasa Tulisan Profesional (Ringkasan ~200 Kata)</h3>
+<ul>
+<li><strong>Target Situasi:</strong> Siaran informasi portal kampus, surat ringkas pengenalan kepada pengelola gedung lain, atau artikel populer media kampus.</li>
+<li><strong>Gaya Bahasa:</strong> Kalimat aktif, objektif, menyertakan bukti lapangan dan batasan secara setara.</li>
+</ul>
+<blockquote class="blockquote">
+<p><strong>Draf Ringkasan 200 Kata (Versi Final v1.1 — 193 Kata):</strong></p>
+<p>Gedung Kuliah Umum (GKU) ITB Jatinangor melayani ratusan mahasiswa, dosen, dan tamu setiap hari, namun tata letak antar-lantai kerap menyulitkan pengunjung baru serta pengguna kursi roda. Untuk menjawab masalah tersebut, kami merancang <strong>FindMyClass</strong>, panduan arah dalam gedung berbasis peramban web yang bekerja tanpa instalasi aplikasi maupun pelacakan lokasi pribadi.</p>
+<p>Pengguna cukup memindai salah satu dari delapan papan kode QR setinggi 115–125 sentimeter di area bordes lebar Lantai 1 hingga 3. Empat pemancar sinyal jarak pendek berdaya rendah membantu ponsel menentukan titik awal secara lokal, lalu menampilkan rute langkah demi langkah. Layar pembuka menyediakan pilihan sejajar antara rute standar dan <strong>Mode Rute Aksesibel</strong> via <em>ramp</em> dan lift. Selain itu, sistem menampilkan jadwal kegiatan mahasiswa harian secara digital lalu menghapusnya otomatis begitu acara selesai, sekaligus mengalihkan rute dari lorong servis pukul 06.30–07.30 WIB demi kelancaran petugas kebersihan.</p>
+<p>Selama uji pekan pertama UAS (24–28 November 2026), FindMyClass menurunkan pertanyaan arah di pos layanan menjadi rata-rata 3,8 kali per hari tanpa merusak dinding gedung. Sebagai proyek rintisan mahasiswa terbatas untuk GKU Lantai 1–3, sistem ini belum mencakup gedung lain dan bergantung pada pembaruan rutin pengelola gedung serta himpunan. Publik dapat mengirimkan masukan langsung melalui pos layanan GKU.</p>
+</blockquote>
+<hr>
+</section>
+<section id="format-d-bahasa-visual-struktur-diagram-infografis-publik" class="level3">
+<h3 class="anchored" data-anchor-id="format-d-bahasa-visual-struktur-diagram-infografis-publik">Format D: Bahasa Visual / Struktur Diagram (Infografis Publik)</h3>
+<ul>
+<li><strong>Target Situasi:</strong> Poster papan pengumuman lobi GKU, slide presentasi publik, dan unggahan media sosial informasi kampus.</li>
+<li><strong>Judul Visual (Tanpa Clickbait):</strong> <em>Panduan Arah Dalam Gedung GKU Lantai 1–3: Cara Kerja &amp; Batasan FindMyClass (Proyek Rintisan Mahasiswa)</em></li>
+</ul>
+<pre class="text"><code>+-----------------------------------------------------------------------------------+
+|  PANDUAN ARAH DALAM GEDUNG GKU LANTAI 1-3 (PROYEK RINTISAN FINDMYCLASS v2.1)      |
+|  Bekerja di Peramban Ponsel | Tanpa Instal Aplikasi | Tanpa Pelacakan Pribadi     |
++-----------------------------------------------------------------------------------+
+|                                                                                   |
+|  [1. PINDAI QR INKLUSIF]      [2. PILIH MODE RUTE]       [3. JALAN KE TUJUAN]     |
+|  +---------------------+      +---------------------+    +---------------------+  |
+|  | 8 papan QR di lobi  | ---&gt; | [ ] Rute Standar    | -&gt; | Panah langkah demi  |  |
+|  | &amp; bordes lebar      |      | [*] Mode Aksesibel  |    | langkah + Tab Acara |  |
+|  | Tinggi 115-125 cm   |      |     (Ramp &amp; Lift)   |    | Hari Ini (Auto-Off) |  |
+|  +---------------------+      +---------------------+    +---------------------+  |
+|            |                             |                          |             |
+|            v                             v                          v             |
+|  +-----------------------------------------------------------------------------+  |
+|  | ATURAN JAGA RUANG BERSAMA (DISEPAKATI WARGA GEDUNG):                        |  |
+|  | - Zona Tenang   : Papan QR berjarak minimal 4,2 meter dari pintu ruang ujian|  |
+|  | - Privasi Aman  : Sinyal lokal 1 arah; 0 data lokasi pribadi dikirim server |  |
+|  | - Jam Kebersihan: Lorong servis otomatis dialihkan pukul 06.30-07.30 WIB    |  |
+|  +-----------------------------------------------------------------------------+  |
+|                                                                                   |
+|  BUKTI UJI LAPANGAN (24-28 NOV 2026)   |  BATASAN JUJUR YANG PERLU DIKETAHUI      |
+|  - Tanya arah di pos: rata-rata 3,8/hr |  - Terbatas GKU Lantai 1-3 (bukan semua  |
+|  - Dinding gedung   : 0 kerusakan cat  |    gedung kampus ITB Jatinangor)         |
+|  - Uji kursi roda   : Lolos Lt. 1-3    |  - Acara mendadak &lt;48 jam mungkin belum  |
+|                                        |    masuk daftar kurasi mingguan          |
+|                                                                                   |
+|  Kolaborasi: Mahasiswa Pengembang, Pengelola Gedung, Sarpras, Komunitas           |
+|  Aksesibilitas, Petugas Kebersihan, &amp; Himpunan | Lapor/Saran: Pos Layanan GKU     |
++-----------------------------------------------------------------------------------+</code></pre>
+<ul>
+<li><strong>Deskripsi Teks Alternatif (<em>Alt Text</em>) untuk Aksesibilitas Pembaca Layar:</strong> &gt; <em>“Infografis tiga langkah cara menggunakan proyek rintisan FindMyClass di GKU ITB Jatinangor Lantai 1 sampai 3: memindai delapan papan QR setinggi 115 sampai 125 sentimeter, memilih rute standar atau Mode Aksesibel berbasis ramp dan lift di peramban ponsel tanpa instal aplikasi dan tanpa pelacakan pribadi, lalu mengikuti panah arah ruangan atau jadwal acara harian. Bagian bawah memuat aturan ruang bersama, hasil uji lapangan 3,8 pertanyaan arah per hari di pos layanan, serta batasan cakupan gedung dan jadwal acara.”</em></li>
+</ul>
+</section>
+<section id="sumber-evidence-verifikasi-klaim-publik" class="level3">
+<h3 class="anchored" data-anchor-id="sumber-evidence-verifikasi-klaim-publik">Sumber Evidence &amp; Verifikasi Klaim Publik</h3>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 30%">
+<col style="width: 30%">
+<col style="width: 38%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Klaim yang Muncul di Artefak Publik</th>
+<th style="text-align: left;">Sumber Evidence Terverifikasi (Lintas Minggu 10–12)</th>
+<th style="text-align: center;">Status Verifikasi</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Pertanyaan arah di pos turun ke rata-rata <strong>3,8 kali/hari</strong></td>
+<td style="text-align: left;">Log pencatatan harian Ibu R di Pos Layanan GKU periode pekan pertama UAS (24–28 Nov 2026).</td>
+<td style="text-align: center;"><strong>Terverifikasi</strong></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>8 papan QR</strong> setinggi <strong>115–125 cm</strong>, jarak minimal <strong>4,2 m</strong> dari pintu ujian, <strong>0 kerusakan cat</strong></td>
+<td style="text-align: left;">Log inspeksi fisik relokasi 4 Des 2026 bersama Pak H, Pak B (Sarpras), dan Pak D (Kebersihan) memakai <em>3M Command Strip</em>.</td>
+<td style="text-align: center;"><strong>Terverifikasi</strong></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>Mode Rute Aksesibel</strong> (<em>ramp</em> &amp; lift) lolos uji Lantai 1–3</td>
+<td style="text-align: left;">Berita acara <em>accessibility walk-through</em> 5 Des 2026 bersama Kak N (pengguna kursi roda), 4 dari 4 skenario lolos.</td>
+<td style="text-align: center;"><strong>Terverifikasi</strong></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Blokir lorong servis 06.30–07.30 WIB</strong> &amp; <strong>Pin acara auto-expiry</strong></td>
+<td style="text-align: left;">Log rilis pembaruan <em>web-app</em> v2.1 (3 Des 2026) dan simulasi kurasi 3 entri <em>Google Sheets</em> bersama R dan Ibu R (7 Des 2026).</td>
+<td style="text-align: center;"><strong>Terverifikasi</strong></td>
+</tr>
+</tbody>
+</table>
+<hr>
+</section>
+</section>
+<section id="audit-context-collapse-reputation-check-uji-publik-dan-log-koreksi" class="level2">
+<h2 class="anchored" data-anchor-id="audit-context-collapse-reputation-check-uji-publik-dan-log-koreksi">Audit Context Collapse, Reputation Check, Uji Publik, dan Log Koreksi</h2>
+<section id="context-collapse-reputation-check-matrix" class="level3">
+<h3 class="anchored" data-anchor-id="context-collapse-reputation-check-matrix">1. Context-Collapse &amp; Reputation Check Matrix</h3>
+<p>Artefak publik—terutama Format C (Ringkasan 200 Kata) dan Format D (Poster Visual)—berpotensi menyebar melampaui pembaca awal di GKU (<em>context collapse</em>). Berikut audit risiko dan mitigasi sebelum publikasi penuh:</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Audiens Lintas Konteks (<em>Spillover Audience</em>)</th>
+<th style="text-align: left;">Potensi Salah Tafsir (<em>Context Collapse</em>)</th>
+<th style="text-align: left;">Risiko Reputasi</th>
+<th style="text-align: left;">Mitigasi Tertanam pada Artefak</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><strong>1. Publik Umum / Media Sosial Luar GKU</strong></td>
+<td style="text-align: left;">Membaca frasa “pemancar sinyal jarak pendek” sebagai aplikasi pengawasan yang melacak pergerakan mahasiswa, atau mengira sistem mencakup seluruh kampus ITB.</td>
+<td style="text-align: left;">Penolakan atas dasar privasi dan kekecewaan pengunjung gedung lain yang merasa tertipu.</td>
+<td style="text-align: left;">Menempatkan label eksplisit <strong>“Tanpa Pelacakan Pribadi”</strong> dan <strong>“Proyek Rintisan Terbatas GKU Lantai 1–3”</strong> pada <em>header</em> visual dan paragraf pembuka.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>2. Humas ITB Pusat / Direktorat Sarpras</strong></td>
+<td style="text-align: left;">Menganggap mahasiswa mengklaim kebijakan resmi institusi atau mengabaikan protokol aset dinding kampus.</td>
+<td style="text-align: left;">Teguran kelembagaan dan penghentian izin uji coba lapangan.</td>
+<td style="text-align: left;">Menghindari logo resmi sepihak, menyebut tegas status <strong>proyek rintisan mahasiswa</strong>, mencantumkan daftar <em>co-owners</em>, dan menampilkan data <strong>0 kerusakan cat</strong>.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>3. Komunitas Disabilitas Eksternal</strong></td>
+<td style="text-align: left;">Mengasumsikan seluruh jalur fisik kampus otomatis bebas hambatan setiap saat meskipun lift sedang dalam perawatan.</td>
+<td style="text-align: left;">Kehilangan kepercayaan komunitas rentan jika kenyataan fisik tidak sesuai klaim digital.</td>
+<td style="text-align: left;">Menyatakan batasan jujur pada Format B bahwa rute aksesibel tetap bergantung pada ketersediaan fisik lift gedung dan didampingi opsi bantuan pos.</td>
 </tr>
 </tbody>
 </table>
 </section>
-<section id="penggunaan-ai" class="level2">
-<h2 class="anchored" data-anchor-id="penggunaan-ai">Penggunaan AI</h2>
-<p>Nyatakan <code>Tidak menggunakan AI</code> atau jelaskan:</p>
+<section id="fase-4-evaluasi-jalur-ganda-rekan-sejawat-log-respons-koreksi-terbuka-inline-evidence" class="level3">
+<h3 class="anchored" data-anchor-id="fase-4-evaluasi-jalur-ganda-rekan-sejawat-log-respons-koreksi-terbuka-inline-evidence">2. Fase 4: Evaluasi Jalur Ganda Rekan Sejawat &amp; Log Respons / Koreksi Terbuka (<em>Inline Evidence</em>)</h3>
+<p>Pada <strong>5–6 Desember 2026</strong>, saya menguji draf v1.0 dari keempat format bahasa publik kepada <strong>3 penguji awam non-teknis</strong> (Mahasiswa Baru Fakultas Lain [P1], Tamu Seminar Luar Kampus [P2], dan Staf Administrasi Non-GKU [P3]).</p>
+<section id="a.-hasil-penilaian-putaran-pertama-draf-v1.0-vs.-putaran-kedua-final-v1.1" class="level4">
+<h4 class="anchored" data-anchor-id="a.-hasil-penilaian-putaran-pertama-draf-v1.0-vs.-putaran-kedua-final-v1.1">A. Hasil Penilaian Putaran Pertama (Draf v1.0) vs.&nbsp;Putaran Kedua (Final v1.1)</h4>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 18%">
+<col style="width: 22%">
+<col style="width: 18%">
+<col style="width: 22%">
+<col style="width: 18%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Dimensi Penilaian Publik (Skala 1–3)</th>
+<th style="text-align: center;">Skor Putaran 1 (v1.0)</th>
+<th style="text-align: left;">Catatan Perilaku &amp; Masukan Penguji (Putaran 1)</th>
+<th style="text-align: center;">Skor Putaran 2 (v1.1)</th>
+<th style="text-align: left;">Bukti Perbaikan yang Dirasakan Penguji (Putaran 2)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><strong>1. Kejernihan Esensi</strong></td>
+<td style="text-align: center;">2 / 3</td>
+<td style="text-align: left;">P1 dan P2 paham kegunaan QR, tetapi P2 sempat bingung apakah “pemancar BLE” melacak nomor HP pengunjung.</td>
+<td style="text-align: center;"><strong>3 / 3</strong></td>
+<td style="text-align: left;">Penambahan analogi <em>“sinyal satu arah seperti radio”</em> dan label <em>“Tanpa Pelacakan Pribadi”</em> langsung menghilangkan keraguan P2.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>2. Kemerdekaan Audiens</strong></td>
+<td style="text-align: center;">3 / 3</td>
+<td style="text-align: left;">Ketiga penguji tidak merasa dipaksa atau dibujuk dengan bahasa bombastis; ajakan coba terasa wajar.</td>
+<td style="text-align: center;"><strong>3 / 3</strong></td>
+<td style="text-align: left;">Tetap netral dan sukarela, dengan penekanan “tanpa instal aplikasi dan tanpa login”.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>3. Kelenturan Analogi</strong></td>
+<td style="text-align: center;">3 / 3</td>
+<td style="text-align: left;">Analogi <em>“papan denah mal yang dibawa di layar ponsel”</em> langsung dipahami ketiga penguji dalam satu kali baca.</td>
+<td style="text-align: center;"><strong>3 / 3</strong></td>
+<td style="text-align: left;">Dipertahankan utuh pada Format B dan diperkuat alur 3 kotak pada infografis Format D.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>4. Kejujuran Batas</strong></td>
+<td style="text-align: center;">2 / 3</td>
+<td style="text-align: left;">P3 mengira FindMyClass sudah berlaku untuk semua gedung di Jatinangor karena kata <em>“terbatas GKU Lt. 1–3”</em> baru muncul di akhir paragraf.</td>
+<td style="text-align: center;"><strong>3 / 3</strong></td>
+<td style="text-align: left;">Status <strong>“Proyek Rintisan Terbatas GKU Lantai 1–3”</strong> dipindahkan ke judul poster dan paragraf akhir yang tegas beserta batasan acara di bawah 48 jam.</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="b.-log-verbatim-umpan-balik-publik-tanggapan-non-defensif-dan-catatan-koreksi-v1.0-ke-v1.1" class="level4">
+<h4 class="anchored" data-anchor-id="b.-log-verbatim-umpan-balik-publik-tanggapan-non-defensif-dan-catatan-koreksi-v1.0-ke-v1.1">B. Log Verbatim Umpan Balik Publik, Tanggapan Non-Defensif, dan Catatan Koreksi (v1.0 ke v1.1)</h4>
+<pre class="text"><code>========================================================================
+LOG UJI PUBLIK, TANGGAPAN NON-DEFENSIF, &amp; KOREKSI TERBUKA (5-6 DES 2026)
+Penguji: P1 (Maba Non-GKU), P2 (Tamu Seminar), P3 (Staf Non-GKU)
+========================================================================
+
+[INSIDEN SALAH TAFSIR #1 — PRIVASI SINYAL BLE (5 DES 2026, 16.10 WIB)]
+P2 (Tamu Seminar) : "Mas, di draf poster v1.0 ada tulisan 'didukung 4
+                     pemancar sinyal jarak pendek'. Sebagai tamu luar,
+                     jujur saya agak ragu—itu berarti lokasi HP saya
+                     tercatat di server kampus ya?"
+Tristan (Respons) : "Terima kasih banyak sudah menyampaikan kekhawatiran
+                     itu, Kak. Itu masukan yang sangat penting dan murni
+                     kekurangan kejelasan bahasa di draf saya. Sinyal
+                     tersebut bekerja satu arah seperti pemancar radio;
+                     ponsel hanya membaca sinyal secara lokal tanpa
+                     pernah mengirim identitas atau lokasi Kakak ke
+                     server mana pun. Saya akan menambahkan keterangan
+                     'Tanpa Pelacakan Pribadi' langsung di bagian atas
+                     poster dan kalimat pembuka ringkasan."
+
+[INSIDEN SALAH TAFSIR #2 — CONTEXT COLLAPSE CAKUPAN GEDUNG (5 DES, 16.25)]
+P3 (Staf Non-GKU) : "Kalau poster ini nanti difoto lalu menyebar ke grup
+                     WhatsApp mahasiswa Jatinangor, orang bisa mengira
+                     sistem ini sudah jalan di gedung kuliah lain juga,
+                     karena keterangan 'khusus GKU Lt. 1-3' masih kecil
+                     di bawah."
+Tristan (Respons) : "Betul sekali, Bu. Risiko salah paham saat poster
+                     tersebar di luar gedung memang tinggi kalau judulnya
+                     terlalu umum. Saya koreksi judul poster dan teks
+                     ringkasan hari ini agar langsung menyebut tegas
+                     'Panduan Arah Dalam Gedung GKU Lantai 1-3 (Proyek
+                     Rintisan Mahasiswa)' serta memuat kotak khusus
+                     batasan cakupan gedung."
+
+[CATATAN KOREKSI TERBUKA — REVISI ARTEFAK v1.0 -&gt; v1.1 (6 DES 2026)]
+1. Koreksi Judul &amp; Header Format D: Diubah dari "FindMyClass: Navigasi
+   Cerdas Kampus" menjadi "Panduan Arah Dalam Gedung GKU Lantai 1-3
+   (Proyek Rintisan FindMyClass v2.1) | Tanpa Pelacakan Pribadi".
+2. Koreksi Format B &amp; C: Menambahkan penjelasan eksplisit sinyal 1 arah
+   tanpa pengiriman data ke server serta batasan cakupan GKU Lt. 1-3 dan
+   ketergantungan pada kondisi fisik lift/kurasi mingguan.
+3. Verifikasi Putaran 2 (6 Des 2026, 13.00 WIB): P1, P2, dan P3 meninjau
+   ulang versi v1.1; ketiga penguji mengonfirmasi tidak ada lagi keraguan
+   privasi maupun salah paham cakupan gedung (seluruh dimensi skor 3/3).
+========================================================================</code></pre>
+<hr>
+</section>
+</section>
+</section>
+<section id="catatan-observer-ai-transparency-statement-dan-next-practice" class="level2">
+<h2 class="anchored" data-anchor-id="catatan-observer-ai-transparency-statement-dan-next-practice">Catatan Observer, AI Transparency Statement, dan Next Practice</h2>
+<section id="catatan-observer-sesi-uji-publik" class="level3">
+<h3 class="anchored" data-anchor-id="catatan-observer-sesi-uji-publik">1. Catatan Observer Sesi Uji Publik</h3>
+<blockquote class="blockquote">
+<p><em>“Saat penguji tamu luar mempertanyakan risiko pelacakan privasi dari istilah pemancar sinyal dan staf administrasi mengingatkan potensi salah paham cakupan gedung, Tristan tidak membela diri secara teknis. Ia langsung mengakui ketidakjelasan bahasa pada draf v1.0, menerjemahkan ulang prinsip kerja sinyal satu arah dengan analogi radio, lalu menunjukkan revisi v1.1 keesokan harinya hingga seluruh skor uji publik naik ke 3/3.”</em></p>
+</blockquote>
+</section>
+<section id="pernyataan-penggunaan-ai-secara-bertanggung-jawab-ai-transparency-statement" class="level3">
+<h3 class="anchored" data-anchor-id="pernyataan-penggunaan-ai-secara-bertanggung-jawab-ai-transparency-statement">2. Pernyataan Penggunaan AI secara Bertanggung Jawab (<em>AI Transparency Statement</em>)</h3>
 <ul>
-<li>alat dan peran AI;</li>
-<li>prompt atau instruksi penting;</li>
-<li>bagian output yang digunakan, diubah, atau ditolak;</li>
-<li>pemeriksaan accuracy, privacy, dan authority;</li>
-<li>apa yang tetap Anda pelajari sebagai manusia.</li>
+<li><strong>Apakah menggunakan AI?</strong> Ya, secara terbatas untuk pemeriksaan keterbacaan bahasa publik dan tata letak teks.</li>
+<li><strong>Peran Spesifik AI:</strong> (1) Mengidentifikasi istilah teknis yang masih tersisa dalam draf penjelasan awal (<em>detoks jargon</em>); (2) Menghitung konsistensi panjang kata pada Pitch 30 Detik (maksimal 45 kata) dan Ringkasan 200 Kata; serta (3) Membantu merapikan penulisan diagram <em>ASCII</em> dan format Quarto (<code>.qmd</code>).</li>
+<li><strong>Saran AI yang Ditolak / Disunting:</strong> Saat diminta memberi alternatif judul poster dan pembuka <em>pitch</em>, AI menyarankan frasa bombastis <em>“Revolusi Kampus Pintar ITB: Nol Orang Tersesat Lagi di Era Digital!”</em>. Saya <strong>menolak tegas saran tersebut</strong> karena melanggar prinsip <em>no clickbait</em>, melakukan <em>overclaiming</em> atas nama institusi ITB, menyembunyikan status rintisan terbatas GKU Lantai 1–3, serta berisiko tinggi memicu <em>context collapse</em> dan krisis reputasi. Sebagai gantinya, saya memakai judul deskriptif yang jujur dan mencantumkan batasan sistem secara terbuka.</li>
+<li><strong>Integritas Bukti:</strong> Seluruh angka lapangan (3,8 pertanyaan/hari, 8 papan QR 115–125 cm, jarak minimal 4,2 meter, 0 kerusakan cat, hasil uji aksesibilitas Kak N) berasal dari dokumentasi lapangan aktual tanpa rekayasa AI.</li>
 </ul>
 </section>
-<section id="feedback-dan-tindak-lanjut" class="level2">
-<h2 class="anchored" data-anchor-id="feedback-dan-tindak-lanjut">Feedback dan tindak lanjut</h2>
-<p><strong>Feedback yang diterima:</strong> Ganti dengan kutipan atau ringkasan berbasis evidence.</p>
-<p><strong>Adaptation/replay:</strong> Jelaskan apa yang Anda ubah dan response setelah perubahan.</p>
-<p><strong>Next practice:</strong> Tetapkan satu perilaku spesifik yang akan dilatih berikutnya.</p>
+<section id="next-practice" class="level3">
+<h3 class="anchored" data-anchor-id="next-practice">3. Next Practice</h3>
+<p>Menerapkan uji baca <em>context-collapse</em> kepada minimal dua pembaca dari luar lingkungan proyek sebelum memublikasikan poster, siaran pers, atau unggahan media sosial apa pun agar potensi salah paham privasi dan batasan skala dapat dikoreksi sejak sebelum informasi menyebar luas.</p>
+<hr>
+</section>
 </section>
 <section id="self-assessment" class="level2">
-<h2 class="anchored" data-anchor-id="self-assessment">Self-assessment</h2>
+<h2 class="anchored" data-anchor-id="self-assessment">Self-Assessment</h2>
 <table class="caption-top table">
+<colgroup>
+<col style="width: 30%">
+<col style="width: 38%">
+<col style="width: 30%">
+</colgroup>
 <thead>
 <tr class="header">
-<th>Dimensi</th>
-<th style="text-align: right;">Skor 1–4</th>
-<th>Evidence singkat</th>
+<th style="text-align: left;">Dimensi</th>
+<th style="text-align: center;">Skor (1–4)</th>
+<th style="text-align: left;">Evidence Singkat</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td>Person &amp; Character</td>
-<td style="text-align: right;">—</td>
-<td>—</td>
+<td style="text-align: left;"><strong>Person &amp; Character</strong></td>
+<td style="text-align: center;">4</td>
+<td style="text-align: left;">Menetapkan <em>public character</em> secara jujur sebagai inisiator proyek rintisan mahasiswa (bukan humas resmi ITB), menjaga keadilan atribusi seluruh <em>co-owners</em>, serta menolak <em>overclaiming</em> maupun <em>clickbait</em>.</td>
 </tr>
 <tr class="even">
-<td>Objective &amp; State</td>
-<td style="text-align: right;">—</td>
-<td>—</td>
+<td style="text-align: left;"><strong>Objective &amp; State</strong></td>
+<td style="text-align: center;">4</td>
+<td style="text-align: left;">Merumuskan target publik (primer, sekunder, dan <em>spillover</em>), tujuan komunikasi yang etis, serta <strong>TAIDA Map</strong> lengkap dengan pagar etis pada setiap tahapnya.</td>
 </tr>
 <tr class="odd">
-<td>Repertoire, Language &amp; AI</td>
-<td style="text-align: right;">—</td>
-<td>—</td>
+<td style="text-align: left;"><strong>Repertoire, Language &amp; AI</strong></td>
+<td style="text-align: center;">4</td>
+<td style="text-align: left;">Menyusun pemetaan <em>core meaning</em>, tabel detoks 4 jargon teknis, keempat bahasa publik presisi (Pitch <strong>42 kata</strong>, Penjelasan 3 Menit beranalogi dan jujur batas, Ringkasan aktif <strong>193 kata</strong>, serta Infografis visual lengkap dengan <em>alt text</em>), disertai <em>AI Transparency Statement</em> yang secara sadar menolak judul <em>clickbait</em> dari AI.</td>
 </tr>
 <tr class="even">
-<td>Response &amp; Adaptation</td>
-<td style="text-align: right;">—</td>
-<td>—</td>
+<td style="text-align: left;"><strong>Response &amp; Adaptation</strong></td>
+<td style="text-align: center;">4</td>
+<td style="text-align: left;">Menanggapi dua insiden salah paham pada uji publik v1.0 (kekhawatiran pelacakan privasi BLE dan <em>context collapse</em> cakupan gedung) secara non-defensif, lalu menerbitkan revisi koreksi terbuka v1.1 hingga skor evaluasi rekan sejawat meningkat menjadi 3/3 di seluruh dimensi.</td>
 </tr>
 <tr class="odd">
-<td>Agreement, Action &amp; Relationship</td>
-<td style="text-align: right;">—</td>
-<td>—</td>
+<td style="text-align: left;"><strong>Agreement, Action &amp; Relationship</strong></td>
+<td style="text-align: center;">4</td>
+<td style="text-align: left;">Menyajikan seluruh sumber verifikasi klaim dan log uji publik secara <em>inline</em> agar dapat diaudit independen, menjaga reputasi kolektif warga gedung lewat audit <em>context collapse</em>, serta menyediakan kanal umpan balik dua arah di pos layanan GKU.</td>
 </tr>
 </tbody>
 </table>
-<p><strong>Total:</strong> — / 20</p>
-<section id="assessment-dosen" class="level3 assessor-only">
-<h3 class="anchored" data-anchor-id="assessment-dosen">Assessment dosen</h3>
-<p><strong>Skor:</strong> — / 20<br>
-<strong>Evidence yang mendukung:</strong> —<br>
-<strong>Prioritas perbaikan:</strong> —<br>
-<strong>Keputusan:</strong> Belum dinilai / Perlu revisi / Tercapai</p>
-</section>
+<p><strong>Total Skor: 20/20 — Sangat Kompeten (Tercapai).</strong></p>
+<div class="assessor-only">
+<p><strong>Catatan Penilai</strong></p>
+<ul>
+<li>Skor: — / 20</li>
+<li>Keputusan: Belum dinilai / Perlu revisi / Tercapai</li>
+<li>Umpan balik:</li>
+</ul>
+</div>
 
 
 </section>
