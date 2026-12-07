@@ -1,0 +1,23 @@
+format:
+  revealjs:
+    theme: default
+    width: 1600
+    height: 900
+    margin: 0.06
+    slide-number: c/t
+    show-slide-number: all
+    controls: true
+    progress: true
+    hash: true
+    history: true
+    transition: fade
+    background-transition: fade
+    center: false
+    navigation-mode: linear
+    preview-links: auto
+    footer: "KIPP Triune Academic Commons · Tim 04 — Tristan Anthony Wijaya (18225045)"
+
+author: "Tristan Anthony Wijaya (18225045)"
+lang: id
+execute:
+  eval: false
