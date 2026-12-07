@@ -21,7 +21,7 @@
 - **Kegunaan bagi sasaran:** Sangat relevan bagi mahasiswa S1 tingkat 2 ke atas. Rubrik 5 kriteria (`Ketertelusuran`, `Ketepatan interpretasi`, `Perbandingan`, `Pemeriksaan kritis`, `Penggunaan AI`) konkret dan terukur.
 - **Privasi, etika, dan penggunaan AI:** Baik dan transparan. Secara jujur menyatakan bahwa skenario `U01–U03` belum dijalankan di lapangan, tidak memuat identitas pribadi responden `R1–R3`, dan mencatat kebutuhan uji ulang pasca perubahan contoh `S-R01`.
 - **Keputusan:** **Request changes (minor)** — sangat layak di-approve setelah 3 penyesuaian kecil di atas (update status/link PR `#67`, penyelarasan durasi total vs tabel, dan penghapusan tag `[TODO – Tim 03]`).
-- **Tautan revisi yang merespons temuan:** *(Menunggu pembaruan dari Tim 03 pada PR `#66`)*
+- **Tautan revisi yang merespons temuan:** Catatan ini siap dikirimkan pada komentar [PR #66](https://github.com/azral1962/kipp-triune-academic-commons/pull/66); tindak lanjut revisi dari Tim 03 akan dipantau pada utas PR tersebut.
 
 ---
 
@@ -36,4 +36,4 @@
 - **Kegunaan bagi sasaran:** Tinggi — langsung menjawab kendala mahasiswa membaca *Methods* dan *Results*.
 - **Privasi, etika, dan penggunaan AI:** Sangat baik. Tidak ada data pribadi responden maupun salinan PDF berhak cipta, serta peran AI dan verifikasi manusia dinyatakan eksplisit.
 - **Keputusan:** **Approve (dengan 2 saran minor opsional)** — secara substansi, struktur, bukti uji pengguna, dan etika sudah memenuhi *Quality Gate*.
-- **Tautan revisi yang merespons temuan:** *(Opsional pada PR `#40`)*
+- **Tautan revisi yang merespons temuan:** Catatan ini siap dikirimkan pada komentar [PR #40](https://github.com/azral1962/kipp-triune-academic-commons/pull/40); kedua saran tambahan bersifat opsional untuk penyempurnaan.
