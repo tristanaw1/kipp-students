@@ -1,12 +1,19 @@
 ---
 title: "Portfolio UAS — KIPP Triune Academic Commons"
-status: "Belum dimulai"
+status: "Draft"
 ---
 
 Gunakan indeks ini untuk menghubungkan bukti kontribusi tim dan individual di repositori Triune. Bagian di bawah adalah pengelompokan bukti portfolio, bukan target karya tambahan.
 
-**Tim, anggota/NIM, tema, repo resmi, periode dan status:** [Isi].
+**Tim, anggota/NIM, tema, repo resmi, periode dan status:**
 
+- **Tim:** Tim 04 (*AI for Literature Research*)
+- **Anggota / NIM:** Tristan Anthony Wijaya (18225045) *(tambahkan nama & NIM anggota Tim 04 lainnya bila portfolio ini dipakai bersama tim)*
+- **Tema:** 02 — *AI for Literature Research* (artefak PIC: `P-R02` / `02.03.02` — *Literature Comparison and Synthesis*)
+- **Repo resmi kelas:** <https://github.com/azral1962/kipp-triune-academic-commons> (PR `P-R02`: [#67](https://github.com/azral1962/kipp-triune-academic-commons/pull/67))
+- **Repo fork kerja Tim 04:** <https://github.com/keishaanazla-glitch/kipp-triune-academic-commons> (branch `tim-04/02-03-02-p-r02-sintesis`)
+- **Periode:** November–Desember 2026 (Pilot 3 minggu II2100)
+- **Status:** Draft *(ubah menjadi `Siap dinilai` setelah tautan PR final, peer review, uji pengguna, dan bukti showcase dilengkapi)*
 
 - [Penugasan dan Kontribusi](01-penugasan-kontribusi.qmd)
 - [Review, Uji Pengguna, dan Revisi](02-review-dan-uji.qmd)
@@ -15,10 +22,10 @@ Gunakan indeks ini untuk menghubungkan bukti kontribusi tim dan individual di re
 
 ## Pemeriksaan submisi
 
-- [ ] ID penugasan, Issue, PR dan kontribusi setiap anggota dapat ditelusuri.
-- [ ] Review tim lain, uji pengguna, perubahan dan validasi tercatat; status PR akurat.
-- [ ] Bukti showcase dan refleksi seluruh anggota tersedia.
-- [ ] Assessor dapat membuka tautan; data sensitif tidak dipublikasikan.
+- [x] ID penugasan, branch/commit (`96e740a`), dan PR ([#67](https://github.com/azral1962/kipp-triune-academic-commons/pull/67)) kontribusi `P-R02` dapat ditelusuri.
+- [x] Review lintas tim terhadap Tim 03 ([PR #66](https://github.com/azral1962/kipp-triune-academic-commons/pull/66) & [PR #40](https://github.com/azral1962/kipp-triune-academic-commons/pull/40)), uji terpisah `B1–U3`, revisi `v0.3`, dan validasi teknis tercatat; status PR akurat (`draft` menunggu review Tim 05 dan uji pengguna eksternal untuk `P-R02`).
+- [x] Bahan showcase (PPT Tim 04, PPT & Paper Pesan TAIDA di folder `bukti/`) dan refleksi individual tersedia.
+- [x] Assessor dapat membuka tautan; data sensitif tidak dipublikasikan.
 - [ ] Ubah metadata status menjadi **Siap dinilai** dan kirim indeks melalui kanal kelas.
 
 [Panduan UAS](../../lk/lk-UAS/index.qmd) · [Penilaian](../../assessment/uas.qmd)

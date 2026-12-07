@@ -4,12 +4,9 @@ title: "Refleksi Individual"
 
 [Indeks](index.qmd) · [Contoh](../../examples/UAS/04-refleksi-individual.qmd)
 
+## Tristan Anthony Wijaya — 18225045
 
-Ulangi untuk setiap anggota atau tautkan halaman refleksi masing-masing.
-
-## [Nama — NIM]
-
-- **Kontribusi:** [Peran, keputusan dan pekerjaan sendiri; tautkan Issue, PR, komentar atau bukti uji].
-- **Komunikasi dan kolaborasi:** [Satu percakapan, review, atau masukan pengguna yang mengubah keputusan Anda].
-- **Integritas AI:** [Bantuan yang dipakai atau ditolak, cara memeriksa, keterbatasan; nyatakan bila tidak digunakan].
-- **Pembelajaran:** [Apa yang berubah dan satu langkah perbaikan yang dapat diperiksa].
+- **Kontribusi:** Bertanggung jawab penuh atas artefak Prompt `P-R02` (`02.03.02 — Literature Comparison and Synthesis`) di Tim 04 (*AI for Literature Research*), meliputi penyusunan prompt hingga `v0.3` (10 Aturan Bukti dan prosedur A–F), penyelarasan korpus 5 paper ilmiah dengan draf studi kasus `C-R01` (`Yan dkk. 2024`, `Xie dkk. 2023`, `Luo dkk. 2025`, `Qiu dkk. 2026`, `Wang dkk. 2026`), perancangan rubrik `K1–K6`, pelaksanaan 6 pengujian terpisah (`B1–U3`) serta uji ulang `U2` pada `v0.3`, validasi teknis (`check_artifacts.py`, `build_catalog.py`, `check_portal.py`, `quarto render`), serta penyusunan materi pesan TAIDA (paper dan slide deck). Bukti kerja tercatat pada branch `tim-04/02-03-02-p-r02-sintesis` (commit `96e740a`), [PR #67](https://github.com/azral1962/kipp-triune-academic-commons/pull/67), serta *peer review* lintas tim terhadap artefak Tim 03 ([PR #66](https://github.com/azral1962/kipp-triune-academic-commons/pull/66) dan [PR #40](https://github.com/azral1962/kipp-triune-academic-commons/pull/40)) yang terdokumentasi di `bukti/peer-review-tim03-LP02-KR01.md`.
+- **Komunikasi dan kolaborasi:** Dalam penyelarasan tema 02 bersama Tim 03–04 serta saat melakukan *peer review* atas `learning-paths/02-literature-research.qmd` (PR `#66`) dan `K-R01` (PR `#40`) milik Tim 03 (`kazei0`), saya melihat langsung pentingnya sinkronisasi lintas tim: mulai dari kesesuaian korpus 5 paper, konsistensi estimasi durasi belajar di header vs tabel, hingga pembaruan status PR lintas tim agar pengguna di portal tidak bingung.
+- **Integritas AI:** Saya memakai ChatGPT untuk menyusun draf awal `v0.1–v0.2` dan contoh demonstratif, serta Gemini untuk mengeksekusi 6 pengujian terpisah (`B1–U3`) dan uji ulang `U2` di sesi terisolasi tanpa akses berkas/web, memeriksa metadata 5 DOI dan instrumen utama pada indeks terbuka, serta menjalankan validasi Quarto. Saya menolak keluaran `U2 v0.2` yang sempat menggeneralisasikan frasa *"persepsi kontrol perhatian"* dari studi E ke studi B, lalu memperketat Aturan Bukti #5 pada `v0.3` dan menguji ulang. Saya juga mempertahankan status artefak tetap `draft` tanpa memalsukan *peer review* maupun uji pengguna eksternal.
+- **Pembelajaran:** Pengalaman ini menegaskan bahwa kualitas sistem berbasis AI sangat bergantung pada desain aturan batas (*guardrails*), keterlacakan bukti, dan kejujuran dalam menyampaikan keterbatasan (baik di dalam artefak maupun pada pesan TAIDA). Satu langkah perbaikan konkret yang dapat diperiksa berikutnya adalah menyelesaikan *peer review* dengan Tim 05 dan uji pengguna eksternal (`U01`/`U02`), mendokumentasikan revisinya pada PR yang sama, lalu mengajukan perubahan status ke `reviewed`.

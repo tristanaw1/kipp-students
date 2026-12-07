@@ -4,11 +4,14 @@ title: "Penugasan dan Kontribusi"
 
 [Indeks](index.qmd) · [Contoh](../../examples/UAS/01-penugasan-kontribusi.qmd)
 
-
-**Tim, tema, periode dan tautan repo resmi:** [Isi].
+**Tim, tema, periode dan tautan repo resmi:** Tim 04 · Tema 02 (*AI for Literature Research*) · November–Desember 2026 · Repo resmi: <https://github.com/azral1962/kipp-triune-academic-commons> (fork kerja Tim 04: <https://github.com/keishaanazla-glitch/kipp-triune-academic-commons>).
 
 | ID artefak / alur belajar | Kebutuhan pengguna dan bukti discovery | Penulis/peran tiap anggota | Issue dan PR | Status |
 |---|---|---|---|---|
-| [Isi] | [Ringkas temuan minimal 3 calon pengguna per tim] | [Isi] | [Tautkan] | [Isi status dan kendala] |
+| `P-R02` (`02.03.02`) — *Literature Comparison and Synthesis* | Berdasarkan wawancara kebutuhan `R1–R3` (Tim 04, mahasiswa STI dan IF yang dicatat pada `C-R01`), mahasiswa mampu meringkas artikel satu per satu tetapi membutuhkan matriks perbandingan, kejelasan istilah teknis, dan pemeriksaan klaim/referensi AI tanpa kesimpulan kausal berlebihan. | Tristan Anthony Wijaya (18225045) — Penanggung jawab artefak `P-R02`: perancangan prompt `v0.1–v0.3`, penyelarasan 5 paper dengan `C-R01`, pengujian terpisah `B1–U3` + uji ulang `U2`, verifikasi 5 DOI/instrumen, validasi teknis, *peer review* Tim 03 (`#66`, `#40`), dan refleksi. | Branch: `tim-04/02-03-02-p-r02-sintesis` (commit `96e740a`) · PR ke `azral1962/main`: [#67](https://github.com/azral1962/kipp-triune-academic-commons/pull/67) | `draft` — PR `#67` terbuka; uji terpisah dan validasi teknis (`check_artifacts.py`, `check_portal.py`, `quarto render`) lulus; menunggu *peer review* Tim 05 dan uji pengguna eksternal. |
+| `K-R02` (`02.01.02`), `S-R02` (`02.02.02`), `C-R01` (`02.04.01`), `learning-paths/02-literature-research.qmd` | Penyelarasan alur belajar Tema 02 (penelusuran sumber → matriks → sintesis → studi kasus 5 paper video pendek & atensi). | Tim 04 (dan Tim 03 untuk `C-R01`); Tristan menyelaraskan korpus 5 paper `P-R02` dengan draf `C-R01`. | Branch terkait di fork Tim 04: `tim-04/02-01-02-k-r02-penelusuran-sumber`, `tim-04/02-02-02-s-r02-matriks-literatur`, `tim-04/02-04-01-c-r01-integrasi`, `tim-04/learning-path-02`. | `draft` — menunggu konfirmasi final lintas anggota Tim 03–04. |
 
-Cantumkan bagian yang Anda kerjakan dan tautkan perubahan yang dapat diperiksa. Status PR dan status review ditulis sesuai kenyataan.
+### Ringkasan kontribusi pribadi yang dapat diperiksa
+
+- **Berkas utama:** `topics/02-literature-research/03-ai-prompts/02-03-02-p-r02.qmd` pada branch `tim-04/02-03-02-p-r02-sintesis` (commit `96e740a`).
+- **Ruang lingkup pengerjaan:** menyusun prompt terstruktur `P-R02 v0.3` (10 Aturan Bukti, prosedur A–F, format keluaran), menyelaraskan 5 kartu paper studi kasus `C-R01` (`Yan dkk. 2024`, `Xie dkk. 2023`, `Luo dkk. 2025`, `Qiu dkk. 2026`, `Wang dkk. 2026`), menyusun rubrik `K1–K6`, menjalankan 6 pengujian terpisah (`B1–U3`) + uji ulang `U2` pada `v0.3`, serta memastikan seluruh skrip validasi dan `quarto render` lulus.

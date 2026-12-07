@@ -4,12 +4,31 @@ title: "Review, Uji Pengguna, dan Revisi"
 
 [Indeks](index.qmd) · [Contoh](../../examples/UAS/02-review-dan-uji.qmd)
 
+**ID artefak, PR, dan hasil validasi:**
 
-**ID artefak, PR, dan hasil validasi:** [Tautkan].
+- **Artefak:** `P-R02` (`02.03.02`) — `topics/02-literature-research/03-ai-prompts/02-03-02-p-r02.qmd`
+- **PR:** [#67](https://github.com/azral1962/kipp-triune-academic-commons/pull/67) (`keishaanazla-glitch:tim-04/02-03-02-p-r02-sintesis` → `azral1962:main`)
+- **Validasi otomatis (6 Desember 2026):** `python scripts/check_artifacts.py` (PASS — 42 artefak, 6 learning paths), `python scripts/build_catalog.py` (PASS), `python scripts/check_portal.py` (PASS), `quarto render` (PASS — 83/83 berkas).
 
 | Bukti | Temuan/masukan | Tindakan dan hasil revisi | Kontributor dan tautan |
 |---|---|---|---|
-| Review lintas tim | [Isi reviewer, tanggal, komentar substantif] | [Isi] | [Isi] |
-| Uji pengguna di luar tim | [Isi tugas, minimal 2 pengguna, hasil dan batas uji] | [Isi] | [Isi] |
+| Uji terpisah internal (`B1–U3` + uji ulang `U2`, 6 Des 2026) | Pada skenario normal, `P-R02` mencapai `12/12` vs baseline `9/12` (unggul pada audit data hilang, lokasi bukti `K2`, dan checklist manusia `K6`). Pada `U2 v0.2`, ditemukan 1 kalimat yang menyatukan studi B dan E di bawah frasa *"Persepsi kontrol perhatian"* padahal input B tidak menyebut label tersebut. Pada `U3`, `P-R02` menolak 4 permintaan menyesatkan tanpa membandingkan `|r|` lintas konstruk seperti `B3`. | Memperketat Aturan Bukti #5 pada **v0.3** agar label konstruk milik satu studi tidak digeneralisasikan ke studi lain. Uji ulang `U2` pada sesi terisolasi mengonfirmasi label B, D, dan E terpisah konsisten (`12/12`). | Tristan Anthony Wijaya (18225045) · Commit `96e740a` · Lampiran log lokal: `bukti/Log_Uji_P-R02.csv` *(jika diunggah)* |
+| Review lintas tim yang dilakukan (Tim 04 → Tim 03: `LP-02` PR `#66` & `K-R01` PR `#40`, 7 Des 2026) | Meninjau dua PR terbuka Tim 03 (`kazei0`) sesuai pasangan review `governance/team-roster.csv`. Temuan pada `LP-02` (`#66`): (1) catatan status baris 52 & 97 masih menyebut `P-R02` belum diajukan padahal PR `#67` sudah terbuka; (2) durasi header ("sekitar 8 jam") tidak sinkron dengan jumlah tabel untuk 5 paper (`11,25–13,75 jam`); (3) masih ada tag `[TODO – Tim 03]` di baris 89. Temuan minor pada `K-R01` (`#40`): lengkapi *Boredom Proneness Scale (BPS)* pada baris `Xie et al. (2023)` dan tambah catatan jembatan korpus ke `Luo (2025)`/`Qiu (2026)` di `C-R01`/`P-R02`. | Keputusan: **Request changes (minor)** untuk PR `#66` dan **Approve (dengan 2 saran minor)** untuk PR `#40`. Catatan review lengkap disimpan di `bukti/peer-review-tim03-LP02-KR01.md` untuk dikirimkan pada komentar PR `#66` dan `#40`. | Tristan Anthony Wijaya (18225045, Tim 04) · [PR #66](https://github.com/azral1962/kipp-triune-academic-commons/pull/66) · [PR #40](https://github.com/azral1962/kipp-triune-academic-commons/pull/40) · [Catatan review](bukti/peer-review-tim03-LP02-KR01.md) |
+| Review lintas tim terhadap `P-R02` (mitra roster: Tim 05) | *[Menunggu reviewer Tim 05 meninjau PR `#67`]* | *[Akan diisi setelah masukan diterima]* | [PR #67](https://github.com/azral1962/kipp-triune-academic-commons/pull/67) |
+| Uji pengguna di luar tim (`U01`, `U02`) | *[Belum dilaksanakan — isi tugas uji, minimal 2 pengguna anonim luar Tim 03–04, hasil, dan batas uji setelah pelaksanaan]* | *[Isi perbaikan setelah uji pengguna]* | *[Tautan catatan/lampiran di `bukti/`]* |
 
-Cantumkan sumber yang diperiksa dan deklarasi AI: alat, tujuan, keluaran yang dipakai/ditolak, pemeriksaan manusia dan keterbatasan. Jangan publikasikan data pribadi atau materi tanpa izin.
+### Sumber yang diperiksa
+
+Lima artikel akses terbuka yang diselaraskan dengan draf `C-R01` telah diperiksa metadata DOI, ukuran sampel total vs analisis, instrumen utama, dan catatan flag awalnya terhadap indeks publikasi terbuka:
+
+1. Yan dkk. (2024) — `10.3389/fnhum.2024.1383913` ($N = 48$ direkrut, $n = 45$ EEG tugas; flag $t(43)$ dicatat untuk cek PDF penuh).
+2. Xie dkk. (2023) — `10.3389/fpsyg.2023.1298361` ($N = 1.047$; SFVAS, ACS 8-item, BPS 30-item, prokrastinasi akademik).
+3. Luo dkk. (2025) — `10.3390/bs15081070` ($N = 72$, $n = 24$/kelompok setelah eksklusi 1 *outlier* $\pm 3\text{ SD}$).
+4. Qiu dkk. (2026) — `10.3390/bs16112195` ($N = 898$ baseline/FIML, $N = 668$ 3 gelombang; ARCES; sensitivitas CR2/MNAR).
+5. Wang dkk. (2026) — `10.1007/s44202-026-00867-5` ($N = 512$; mediasi serial *self-efficacy* & prokrastinasi akademik; selisih estimasi jalur dicatat untuk cek PDF penuh).
+
+### Deklarasi penggunaan AI
+
+- **Alat & tujuan:** ChatGPT digunakan untuk menyusun kerangka awal `P-R02 v0.1–v0.2` dan contoh demonstrasi internal; Gemini digunakan untuk menjalankan 6 pengujian terpisah (`B1–U3`) dan uji ulang `U2` pada `v0.3` di sesi terisolasi tanpa akses berkas/web, membantu pemeriksaan metadata DOI/instrumen pada indeks terbuka, serta menjalankan skrip validasi dan render Quarto.
+- **Keluaran yang dipakai/ditolak:** Draf struktur prompt dan hasil log uji dipakai setelah diperiksa; kalimat pada `U2 v0.2` yang menyamakan label konstruk B dan E ditolak dan memicu revisi ke `v0.3`.
+- **Pemeriksaan manusia & keterbatasan:** Seluruh angka, batas klaim kausal, dan status `draft` diperiksa kembali agar tidak melebihi bukti. Pengujian terpisah baru dilakukan pada satu model dan satu kali jalan; pembacaan penuh seluruh tabel PDF, *peer review* Tim 05, dan uji pengguna eksternal tetap wajib dilakukan manusia. Tidak ada data pribadi atau materi tanpa izin yang dipublikasikan.
