@@ -23,7 +23,7 @@ Folder ini menghimpun seluruh bukti pendukung yang terhubung ke halaman portofol
 | [grafik-skor-uji-pr02.png](visual/grafik-skor-uji-pr02.png) | Visual Data | Grafik skor `B1–U3` & `K1–K6` | 7 Des 2026 | Tristan Anthony Wijaya | Kualitas artefak (20%) & Showcase | Publik; dihasilkan dari CSV lokal |
 | [diagram-alur-pr02-taida-triune.png](visual/diagram-alur-pr02-taida-triune.png) | Visual Arsitektur | Diagram TAIDA, `P-R02`, II/CI/AI | 7 Des 2026 | Tristan Anthony Wijaya | Komunikasi & TAIDA (25%) | Publik |
 
-*(Berkas presentasi dan makalah tersimpan di folder terpisah yang sejajar dengan `bukti/`: [folder slide](../slide/README.md) berisi [slide-pesan-taida.qmd](../slide/slide-pesan-taida.qmd), [slide-tim04-pr02.qmd](../slide/slide-tim04-pr02.qmd), [Slide_Pesan_TAIDA_Masalah_Akademik.pptx](../slide/Slide_Pesan_TAIDA_Masalah_Akademik.pptx), dan [KIPP_Tim04_PR02_Presentasi.pptx](../slide/KIPP_Tim04_PR02_Presentasi.pptx); [folder paper](../paper/README.md) berisi [paper-pesan-taida.qmd](../paper/paper-pesan-taida.qmd) dan [Paper_Pesan_TAIDA_Masalah_Akademik.docx](../paper/Paper_Pesan_TAIDA_Masalah_Akademik.docx).)*
+*(Berkas presentasi dan makalah tersimpan pada subfolder khusus di dalam `bukti/`: [folder slide](slide/README.md) berisi [slide-pesan-taida.qmd](slide/slide-pesan-taida.qmd), [slide-tim04-pr02.qmd](slide/slide-tim04-pr02.qmd), [Slide_Pesan_TAIDA_Masalah_Akademik.pptx](slide/Slide_Pesan_TAIDA_Masalah_Akademik.pptx), dan [KIPP_Tim04_PR02_Presentasi.pptx](slide/KIPP_Tim04_PR02_Presentasi.pptx); [folder paper](paper/README.md) berisi [paper-pesan-taida.qmd](paper/paper-pesan-taida.qmd) dan [Paper_Pesan_TAIDA_Masalah_Akademik.docx](paper/Paper_Pesan_TAIDA_Masalah_Akademik.docx).)*
 
 ---
 

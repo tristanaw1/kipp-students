@@ -9,4 +9,4 @@ Folder ini menyimpan dua dek presentasi dalam format **Quarto RevealJS (`.qmd`)*
 | [Slide_Pesan_TAIDA_Masalah_Akademik.pptx](Slide_Pesan_TAIDA_Masalah_Akademik.pptx) | PowerPoint (`.pptx`) | Versi PowerPoint siap tayang / unduh untuk Pesan TAIDA. | 15 slide | Tristan Anthony Wijaya (18225045) |
 | [KIPP_Tim04_PR02_Presentasi.pptx](KIPP_Tim04_PR02_Presentasi.pptx) | PowerPoint (`.pptx`) | Versi PowerPoint siap tayang / unduh untuk Laporan Tim 04 & `P-R02`. | 15 slide | Tristan Anthony Wijaya (18225045) |
 
-Kembali ke [Indeks Portfolio UAS](../index.qmd) · [Halaman Showcase dan Hasil](../03-showcase.qmd)
+Kembali ke [Indeks Portfolio UAS](../../index.qmd) · [Halaman Showcase dan Hasil](../../03-showcase.qmd)

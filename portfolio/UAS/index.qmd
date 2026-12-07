@@ -24,16 +24,16 @@ Halaman ini merangkum seluruh bukti kontribusi saya pada proyek kelas **KIPP Tri
 - [Showcase dan Hasil](03-showcase.qmd)
 - [Refleksi Individual](04-refleksi-individual.qmd)
 
-## Lampiran di Folder Terpisah (`paper/`, `slide/`, `bukti/`)
+## Lampiran di Folder `bukti/` (`paper/`, `slide/`, `visual/`)
 
-Seluruh bahan presentasi, makalah, dan bukti pendukung saya pisahkan ke tiga subfolder terstruktur di dalam `portfolio/UAS/`:
+Seluruh makalah, slide presentasi, log uji, dan visualisasi tersimpan terstruktur di dalam folder [bukti/](bukti/README.md):
 
-- **Folder Makalah ([paper/README.md](paper/README.md)):**
-  - [paper-pesan-taida.qmd](paper/paper-pesan-taida.qmd) — Makalah konseptual **Pesan TAIDA untuk Masalah Akademik** (versi halaman web Quarto)
-  - [Paper_Pesan_TAIDA_Masalah_Akademik.docx](paper/Paper_Pesan_TAIDA_Masalah_Akademik.docx) — Makalah versi Word (`.docx`) siap unduh
-- **Folder Slide Presentasi ([slide/README.md](slide/README.md)):**
-  - [slide-pesan-taida.qmd](slide/slide-pesan-taida.qmd) — Slide Quarto RevealJS: Pesan TAIDA (Problem Penting, Problem Akademik, Problem Kontribusi) · ([unduh .pptx](slide/Slide_Pesan_TAIDA_Masalah_Akademik.pptx))
-  - [slide-tim04-pr02.qmd](slide/slide-tim04-pr02.qmd) — Slide Quarto RevealJS: Pengerjaan Tim 04 & artefak `P-R02` · ([unduh .pptx](slide/KIPP_Tim04_PR02_Presentasi.pptx))
+- **Subfolder Makalah ([bukti/paper/README.md](bukti/paper/README.md)):**
+  - [paper-pesan-taida.qmd](bukti/paper/paper-pesan-taida.qmd) — Makalah konseptual **Pesan TAIDA untuk Masalah Akademik** (versi halaman web Quarto)
+  - [Paper_Pesan_TAIDA_Masalah_Akademik.docx](bukti/paper/Paper_Pesan_TAIDA_Masalah_Akademik.docx) — Makalah versi Word (`.docx`) siap unduh
+- **Subfolder Slide Presentasi ([bukti/slide/README.md](bukti/slide/README.md)):**
+  - [slide-pesan-taida.qmd](bukti/slide/slide-pesan-taida.qmd) — Slide Quarto RevealJS: Pesan TAIDA (Problem Penting, Problem Akademik, Problem Kontribusi) · ([unduh .pptx](bukti/slide/Slide_Pesan_TAIDA_Masalah_Akademik.pptx))
+  - [slide-tim04-pr02.qmd](bukti/slide/slide-tim04-pr02.qmd) — Slide Quarto RevealJS: Pengerjaan Tim 04 & artefak `P-R02` · ([unduh .pptx](bukti/slide/KIPP_Tim04_PR02_Presentasi.pptx))
 - **Folder Bukti & Log Uji ([bukti/README.md](bukti/README.md)):**
   - [ringkasan-uji-dan-verifikasi-sumber.md](bukti/ringkasan-uji-dan-verifikasi-sumber.md) — Rekap 7 sesi uji terpisah (`B1–U3` + uji ulang `U2 v0.3`) dan matriks verifikasi 5 DOI sumber primer
   - [validasi-dan-jejak-git.md](bukti/validasi-dan-jejak-git.md) — Jejak branch, commit `96e740a`, `PR #67`, dan hasil validasi Quarto/skrip Triune

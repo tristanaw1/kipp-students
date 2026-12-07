@@ -10,7 +10,7 @@ date: "2026-12-07"
 
 - **Penyusun:** Tristan Anthony Wijaya (18225045) — Sistem dan Teknologi Informasi ITB
 - **Mata Kuliah:** II2100 Komunikasi Interpersonal dan Publik · Tim 04 (*KIPP Triune Academic Commons*)
-- **Tautan terkait:** [Indeks Portfolio UAS](../index.qmd) · [Versi Makalah (.qmd)](../paper/paper-pesan-taida.qmd) · [Unduh PPTX](Slide_Pesan_TAIDA_Masalah_Akademik.pptx)
+- **Tautan terkait:** [Indeks Portfolio UAS](../../index.qmd) · [Versi Makalah (.qmd)](../paper/paper-pesan-taida.qmd) · [Unduh PPTX](Slide_Pesan_TAIDA_Masalah_Akademik.pptx)
 
 ---
 
@@ -159,7 +159,7 @@ Menyebut sasaran, masalah yang dikenali, relevansi matriks, manfaat beserta bata
 
 ## Arsitektur TAIDA, `P-R02 v0.3`, dan Peran AI
 
-![](../bukti/visual/diagram-alur-pr02-taida-triune.png){fig-align="center" width="88%"}
+![](../visual/diagram-alur-pr02-taida-triune.png){fig-align="center" width="88%"}
 
 - **Boleh dibantu AI:** alternatif rumusan per unsur, penyederhanaan bahasa, menandai klaim tanpa sumber.
 - **Tetap tugas manusia:** memilih klaim, mengecek angka ke sumber asli, menyatakan batas bukti, dan keputusan etis.

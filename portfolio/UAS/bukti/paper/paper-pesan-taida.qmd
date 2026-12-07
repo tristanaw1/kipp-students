@@ -14,7 +14,7 @@ execute:
   eval: false
 ---
 
-[Indeks UAS](../index.qmd) · [Showcase](../03-showcase.qmd) · [Unduh versi Word (.docx)](Paper_Pesan_TAIDA_Masalah_Akademik.docx)
+[Indeks UAS](../../index.qmd) · [Showcase](../../03-showcase.qmd) · [Unduh versi Word (.docx)](Paper_Pesan_TAIDA_Masalah_Akademik.docx)
 
 **Penulis:** Tristan Anthony Wijaya (18225045)  
 **Program Studi:** Sistem dan Teknologi Informasi, Institut Teknologi Bandung  

@@ -1,7 +1,7 @@
 # Pesan TAIDA dan Naskah Showcase (`P-R02` — Tim 04)
 
 **Penanggung jawab:** Tristan Anthony Wijaya (18225045) — Tim 04 (*AI for Literature Research*)  
-**Materi terkait:** [paper-pesan-taida.qmd](../paper/paper-pesan-taida.qmd) ([.docx](../paper/Paper_Pesan_TAIDA_Masalah_Akademik.docx)) · [slide-pesan-taida.qmd](../slide/slide-pesan-taida.qmd) ([.pptx](../slide/Slide_Pesan_TAIDA_Masalah_Akademik.pptx)) · [slide-tim04-pr02.qmd](../slide/slide-tim04-pr02.qmd) ([.pptx](../slide/KIPP_Tim04_PR02_Presentasi.pptx))
+**Materi terkait:** [paper-pesan-taida.qmd](paper/paper-pesan-taida.qmd) ([.docx](paper/Paper_Pesan_TAIDA_Masalah_Akademik.docx)) · [slide-pesan-taida.qmd](slide/slide-pesan-taida.qmd) ([.pptx](slide/Slide_Pesan_TAIDA_Masalah_Akademik.pptx)) · [slide-tim04-pr02.qmd](slide/slide-tim04-pr02.qmd) ([.pptx](slide/KIPP_Tim04_PR02_Presentasi.pptx))
 
 ---
 
