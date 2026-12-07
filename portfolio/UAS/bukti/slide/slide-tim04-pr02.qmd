@@ -11,7 +11,7 @@ date: "2026-12-07"
 - **Fokus Artefak:** `P-R02` (`02.03.02`) — *Literature Comparison and Synthesis*
 - **Penanggung Jawab:** Tristan Anthony Wijaya (18225045) — Sistem dan Teknologi Informasi ITB
 - **Status Artefak:** `draft` (PR [#67](https://github.com/azral1962/kipp-triune-academic-commons/pull/67) terbuka; menunggu *peer review* Tim 05 & uji pengguna eksternal)
-- **Tautan:** [Indeks Portfolio UAS](../index.qmd) · [Unduh PPTX](KIPP_Tim04_PR02_Presentasi.pptx)
+- **Tautan:** [Indeks Portfolio UAS](../../index.qmd) · [Unduh PPTX](KIPP_Tim04_PR02_Presentasi.pptx)
 
 ---
 
@@ -127,7 +127,7 @@ date: "2026-12-07"
 
 ## Hasil Pengujian Terpisah
 
-![](../bukti/visual/grafik-skor-uji-pr02.png){fig-align="center" width="90%"}
+![](../visual/grafik-skor-uji-pr02.png){fig-align="center" width="90%"}
 
 - `P-R02` unggul pada audit data hilang, lokasi bukti di tiap klaim (`K2`), dan *checklist* verifikasi (`K6: 2 vs 0`).
 - Pada `U3`, `P-R02` menahan perbandingan besaran `|r|` lintas konstruk (sedangkan `B3` sempat membandingkan secara deskriptif).
@@ -193,6 +193,6 @@ date: "2026-12-07"
 
 - **Repositori Resmi:** <https://github.com/azral1962/kipp-triune-academic-commons>
 - **Pull Request `P-R02`:** [#67](https://github.com/azral1962/kipp-triune-academic-commons/pull/67)
-- **Portfolio UAS:** [Indeks Portfolio UAS](../index.qmd) · [Unduh PPTX](KIPP_Tim04_PR02_Presentasi.pptx)
+- **Portfolio UAS:** [Indeks Portfolio UAS](../../index.qmd) · [Unduh PPTX](KIPP_Tim04_PR02_Presentasi.pptx)
 
 **Tristan Anthony Wijaya (18225045) — Tim 04**

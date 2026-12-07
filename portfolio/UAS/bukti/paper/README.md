@@ -7,4 +7,4 @@ Folder ini menyimpan makalah konseptual **Pesan TAIDA untuk Masalah Akademik** d
 | [paper-pesan-taida.qmd](paper-pesan-taida.qmd) | Quarto (`.qmd` / HTML web) | Versi halaman web yang terintegrasi ke situs portfolio UAS. | 7 Des 2026 | Tristan Anthony Wijaya (18225045) |
 | [Paper_Pesan_TAIDA_Masalah_Akademik.docx](Paper_Pesan_TAIDA_Masalah_Akademik.docx) | Microsoft Word (`.docx`) | Versi dokumen cetak siap unduh dan kumpul. | 7 Des 2026 | Tristan Anthony Wijaya (18225045) |
 
-Kembali ke [Indeks Portfolio UAS](../index.qmd) · [Halaman Showcase dan Hasil](../03-showcase.qmd)
+Kembali ke [Indeks Portfolio UAS](../../index.qmd) · [Halaman Showcase dan Hasil](../../03-showcase.qmd)
