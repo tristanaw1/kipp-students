@@ -10,7 +10,7 @@ title: "Showcase dan Hasil"
 - **Slide deck pengerjaan Tim 04 & `P-R02`:** [KIPP_Tim04_PR02_Presentasi.pptx](bukti/KIPP_Tim04_PR02_Presentasi.pptx)
 - **Slide deck Pesan TAIDA (3 Problem):** [Slide_Pesan_TAIDA_Masalah_Akademik.pptx](bukti/Slide_Pesan_TAIDA_Masalah_Akademik.pptx)
 - **Makalah konseptual Pesan TAIDA:** [Paper_Pesan_TAIDA_Masalah_Akademik.docx](bukti/Paper_Pesan_TAIDA_Masalah_Akademik.docx)
-- **Bukti pendukung lain:** [peer-review-tim03-LP02-KR01.md](bukti/peer-review-tim03-LP02-KR01.md) dan [Log_Uji_P-R02.csv](bukti/Log_Uji_P-R02.csv)
+- **Bukti pendukung lain:** [pesan-taida-dan-naskah-showcase.md](bukti/pesan-taida-dan-naskah-showcase.md), [peer-review-tim03-LP02-KR01.md](bukti/peer-review-tim03-LP02-KR01.md), dan [Log_Uji_P-R02.csv](bukti/Log_Uji_P-R02.csv)
 
 ## Alur Penyajian Showcase
 
@@ -25,6 +25,10 @@ Penyajian showcase saya susun mengikuti alur panduan proyek sekaligus memetakan 
 4. **Dampak dan keterbatasan:** Artefak membantu mahasiswa memperoleh draf sintesis yang dapat diperiksa baris demi baris dan menjaga batas klaim kausalitas. Keterbatasannya, pengujian terpisah baru dilakukan pada satu model dan satu kali jalan; *peer review* masuk dari Tim 05 serta uji pengguna eksternal (`U01`/`U02`) masih diperlukan sebelum status dinaikkan dari `draft` ke `reviewed`.
 
 ## Strategi TAIDA dan Peran Triune Intelligence (II, CI, AI)
+
+![Arsitektur Alur P-R02, TAIDA, dan Triune Intelligence](bukti/visual/diagram-alur-pr02-taida-triune.png)
+
+Naskah pesan TAIDA siap kirim (ajakan *peer review* Tim 05 dan uji pengguna `U01`/`U02`), daftar periksa evaluasi pesan 6 kriteria, dan alur showcase 5 menit terdokumentasi di [pesan-taida-dan-naskah-showcase.md](bukti/pesan-taida-dan-naskah-showcase.md).
 
 Untuk mengajak mahasiswa di luar tim mencoba dan meninjau `P-R02` secara jujur terhadap bukti, pesan showcase saya rancang dengan kerangka TAIDA:
 
