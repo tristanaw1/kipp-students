@@ -1,0 +1,144 @@
+---
+title: "Pesan TAIDA untuk Masalah Akademik"
+subtitle: "Perancangan Komunikasi Persuasif yang Jujur terhadap Bukti dalam Penggunaan Artefak AI oleh Mahasiswa"
+author: "Tristan Anthony Wijaya (18225045)"
+date: "2026-12-07"
+lang: id
+sidebar: portfolio
+status: "Siap dinilai"
+format:
+  html:
+    toc: true
+    toc-depth: 3
+execute:
+  eval: false
+---
+
+[Indeks UAS](../index.qmd) · [Showcase](../03-showcase.qmd) · [Unduh versi Word (.docx)](Paper_Pesan_TAIDA_Masalah_Akademik.docx)
+
+**Penulis:** Tristan Anthony Wijaya (18225045)  
+**Program Studi:** Sistem dan Teknologi Informasi, Institut Teknologi Bandung  
+**Mata Kuliah:** II2100 Komunikasi Interpersonal dan Publik — Tim 04, *KIPP Triune Academic Commons*  
+**Tanggal:** Desember 2026
+
+---
+
+## Abstrak
+
+Mahasiswa menghadapi masalah akademik yang konkret, misalnya kesulitan menghubungkan temuan antarpaper dan menjaga atensi saat belajar, tetapi sumber daya yang dapat membantu (artefak, prompt, tutorial) sering tidak digunakan karena cara menyampaikannya tidak menggerakkan. Makalah ini bersifat konseptual-perancangan. Makalah memaparkan cara menyusun pesan berstrategi TAIDA (*Target, Attention, Interest, Desire, Action*) yang menghubungkan masalah akademik dengan tindakan yang dapat dicoba, serta menetapkan batas agar pesan persuasif tetap sesuai bukti. Pembahasan disusun dari tiga problem: yang penting (AI tanpa verifikasi), akademik (sintesis literatur, atensi), dan kontribusi (artefak belum ditinjau). Perancangan diterapkan pada satu kasus nyata: ajakan menggunakan prompt `P-R02` (*Literature Comparison and Synthesis*) di repositori *KIPP Triune Academic Commons*. Hasilnya berupa kerangka pemetaan masalah ke lima unsur TAIDA, contoh pesan, serta daftar periksa evaluasi pesan. Makalah tidak melaporkan uji pengguna; efektivitas pesan masih berupa hipotesis yang perlu diuji.
+
+*Kata kunci: TAIDA, komunikasi persuasif, masalah akademik, literasi literatur, penggunaan AI yang bertanggung jawab*
+
+---
+
+## 1. Pendahuluan
+
+Dalam proyek *KIPP Triune Academic Commons*, 60 lebih mahasiswa dalam 12 tim menyusun 42 artefak akademik: *knowledge*, *skill*, prompt AI, dan studi kasus. Artefak baru bernilai bila digunakan oleh mahasiswa lain. Penggunaan itu bergantung pada pesan yang menyertainya: siapa sasarannya, masalah apa yang diselesaikan, dan apa yang harus dilakukan sekarang. Panduan alur kerja proyek sendiri meminta anggota tim memakai TAIDA saat mengajak rekan menggunakan artefak.
+
+Tiga problem berikut digunakan sebagai dasar pembahasan: problem yang penting, problem akademik, dan problem kontribusi.
+
+- **A. Problem yang penting: penggunaan AI tanpa verifikasi sumber.** Keluaran AI dapat fasih dan meyakinkan tetapi mengandung sumber, angka, atau klaim sebab-akibat yang keliru. Artefak `P-R02` mencatat risiko seperti kesimpulan kausal berlebihan, *research gap* palsu, dan penyamaan konstruk antarstudi, dan *Quality Gate* proyek mewajibkan klaim dapat diverifikasi ke sumber yang benar-benar ada. Pada uji internal dua skenario normal, prompt sederhana tidak menyertakan *checklist* verifikasi manusia (`K6 = 0` dari `2`), sedangkan `P-R02` memperoleh `2`. Ini pola dari satu model dan satu kali jalan, bukan bukti umum.
+- **B. Problem akademik 1 — sintesis literatur.** Mahasiswa dapat meringkas satu per satu artikel, tetapi sulit menghubungkan temuan antarartikel. Perbedaan desain, sampel, variabel, dan instrumen membuat hasil yang tampak serupa belum tentu dapat dibandingkan langsung. Masalah ini menjadi dasar artefak `P-R02` pada tema *AI for Literature Research*.
+- **B. Problem akademik 2 — atensi dan prokrastinasi.** Lima studi primer yang dikaji dalam studi kasus `C-R01` membahas kaitan penggunaan video pendek dengan atensi. Misalnya, survei pada 1.047 mahasiswa (Xie dkk., 2023) melaporkan korelasi kecanduan video pendek dengan kontrol perhatian $r = -0{,}23$ dan dengan prokrastinasi $r = 0{,}17$, dan survei pada 512 mahasiswa Tiongkok (Wang dkk., 2026) melaporkan $r = -0{,}450$ untuk kecanduan dan persepsi kontrol perhatian. Keduanya berdesain potong lintang sehingga tidak menetapkan sebab-akibat. Angka dikutip dari catatan sumber pada artefak `P-R02` dan masih perlu diverifikasi terhadap teks penuh.
+- **C. Problem kontribusi:** Seluruh 42 entri katalog masih berstatus `draft`, *peer review* dan uji pengguna eksternal (termasuk untuk `P-R02`) belum dijalankan, dan ajakan yang beredar cenderung berupa daftar fitur dan tautan yang tidak menghubungkan kebutuhan pengguna dengan langkah kecil yang dapat dicoba. Akibatnya status artefak tidak dapat naik ke `reviewed`.
+
+Pertanyaan makalah ini ialah bagaimana menyusun pesan TAIDA yang menggerakkan mahasiswa berkontribusi ke portal *Academic Commons* (mencoba, mereview, memberi masukan) tanpa melebih-lebihkan manfaatnya.
+
+---
+
+## 2. Landasan Konseptual
+
+### 2.1 TAIDA dalam konteks proyek
+
+Pada portal proyek, TAIDA dirumuskan sebagai: **Target** (siapa pengguna, perubahan apa, dan ukuran keberhasilannya), **Attention** (bagaimana menunjukkan masalah akademik yang penting), **Interest** (bagaimana pengguna merasakan relevansi solusi), **Desire** (bagaimana nilai dan manfaat menumbuhkan motivasi), dan **Action** (apa yang dicoba, dipelajari, direvisi, dan dibuktikan). Sasaran akhir adalah kompetensi pengguna, bukan jumlah prompt yang dibuat.
+
+### 2.2 Akar teoretis
+
+Urutan perhatian, minat, keinginan, dan tindakan serupa dengan model AIDA yang berkembang dalam literatur penjualan dan periklanan awal abad ke-20 (Strong, 1925). Unsur Target menambahkan langkah menetapkan sasaran dan ukuran keberhasilan sebelum pesan ditulis, sehingga pesan bertolak dari kebutuhan penerima, sejalan dengan prinsip bahwa komunikasi dimulai dari manusia, bukan pesan. Model komunikasi klasik menekankan unsur pengirim, pesan, saluran, dan penerima (Lasswell, 1948; Shannon & Weaver, 1949). Teori probabilitas elaborasi menjelaskan bahwa penerima yang termotivasi dan mampu memproses pesan lebih dipengaruhi oleh kualitas argumen, sedangkan penerima yang tidak termotivasi lebih dipengaruhi isyarat periferal (Petty & Cacioppo, 1986). Implikasinya, untuk pesan akademik, argumen berbasis bukti perlu ditampilkan jelas dan ringkas.
+
+Dari sisi pemrosesan informasi, beban kognitif yang berlebih menghambat pembelajaran (Sweller, 1988), dan pesan multimedia yang menghilangkan hal tidak esensial membantu pemahaman (Mayer, 2009). Prinsip ini mendasari anjuran satu tindakan kecil pada unsur *Action*. Umpan balik yang spesifik terhadap tugas mendukung perbaikan kinerja (Hattie & Timperley, 2007); karena itu *Action* pada pesan ini mencakup permintaan umpan balik.
+
+---
+
+## 3. Metode Perancangan
+
+Pendekatan yang digunakan adalah perancangan konseptual dengan studi kasus tunggal. Langkahnya sebagai berikut:
+
+1. Memilih masalah akademik yang terdokumentasi di repositori dan sumber primernya.
+2. Memetakan setiap masalah ke lima unsur TAIDA dengan satu pertanyaan penuntun per unsur.
+3. Menyusun draf pesan dengan bantuan AI, kemudian memeriksa setiap klaim terhadap bukti yang tersedia (hasil uji internal `P-R02` dan catatan sumber).
+4. Menilai draf dengan daftar periksa pesan (Bagian 4.3) dan merevisinya.
+
+**Batasan metode:** Tidak ada responden, tidak ada pengukuran perubahan perilaku, dan tidak ada uji statistik. Kesimpulan dibatasi pada kelayakan rancangan, bukan efektivitas.
+
+---
+
+## 4. Hasil Perancangan
+
+### 4.1 Pemetaan masalah ke TAIDA
+
+| Unsur | Pertanyaan penuntun | Isi untuk kasus `P-R02` |
+|---|---|---|
+| **Target** | Siapa pengguna dan perubahan apa yang diharapkan? | Mahasiswa S1 penyusun tinjauan pustaka; menyusun sintesis dua paper dengan lokasi bukti tiap klaim dan memberi satu masukan ke portal (problem kontribusi). |
+| **Attention** | Masalah apa yang dirasakan penerima? | Lima paper sudah dibaca, tetapi draf masih berupa lima ringkasan terpisah yang belum menjawab pertanyaan penelitian. |
+| **Interest** | Mengapa solusi relevan bagi penerima? | Matriks perbandingan memperlihatkan apa yang sama, berbeda, dan tidak dapat dibandingkan (misalnya EEG dan survei). |
+| **Desire** | Manfaat realistis apa yang ditawarkan? | Draf sintesis yang dapat diperiksa baris demi baris. Manfaat ini baru diuji internal. |
+| **Action** | Satu langkah kecil apa yang dapat dicoba? | Memasukkan dua paper pilihan ke kartu masukan, menjalankan prompt, mencentang *checklist* verifikasi, dan memberi satu masukan. |
+
+### 4.2 Contoh pesan TAIDA
+
+*Pesan berikut disusun untuk mahasiswa di luar tim pembuat.*
+
+> "Sudah membaca lima paper tetapi draf tinjauan pustaka masih lima ringkasan terpisah? Itu tanda belum ada sintesis. Prompt `P-R02` membantu menyusun matriks perbandingan yang menunjukkan temuan yang sama, yang berbeda, dan yang tidak boleh dibandingkan langsung, misalnya hasil EEG dan hasil survei tentang video pendek. Pada pengujian internal kami, prompt ini memperoleh skor 12 dari 12 pada dua skenario normal, dibanding 9 dari 12 untuk prompt sederhana. Pengujian tersebut dilakukan pada satu model oleh tim sendiri, jadi mohon dinilai ulang. Coba 15 menit: tempel dua paper pilihanmu pada kartu masukan, jalankan prompt, periksa *checklist* verifikasinya, lalu tulis satu masukan di Issue repositori."
+
+Angka `12/12` dan `9/12` diambil dari log pengujian terpisah `P-R02` pada 6 Desember 2026. Kalimat tentang batas pengujian sengaja dipertahankan agar unsur *Desire* tidak berubah menjadi klaim berlebihan.
+
+### 4.3 Daftar periksa evaluasi pesan
+
+| Kriteria | Pertanyaan pemeriksa |
+|---|---|
+| Ketepatan sasaran | Apakah penerima dan hasil yang diharapkan disebut jelas? |
+| Relevansi masalah | Apakah masalah dapat dikenali penerima dan didukung sumber? |
+| Kejujuran klaim | Apakah setiap angka dan manfaat dapat ditelusuri, dan batas pengujian disebut? |
+| Beban kognitif | Apakah pesan memuat satu gagasan utama dan tidak lebih dari beberapa kalimat? |
+| Kejelasan tindakan | Apakah ada satu langkah kecil, waktu, dan cara memberi umpan balik? |
+| Etika | Apakah pesan menghindari tekanan, ketakutan berlebihan, dan klaim kausal yang tidak didukung? |
+
+---
+
+## 5. Pembahasan
+
+Pertama, TAIDA bermanfaat sebagai alat berpikir karena memaksa penulis menetapkan sasaran sebelum menulis dan menutup pesan dengan tindakan yang dapat dikerjakan. Kedua, unsur *Attention* paling rawan disalahgunakan. Data tentang video pendek dan atensi bersifat korelasional dan pada sampel tertentu, sehingga pesan tidak boleh menyatakan bahwa video pendek menyebabkan prokrastinasi. Masalah itu layak dijadikan konteks, bukan alat menakut-nakuti. Ketiga, *Desire* harus memuat batas bukti. Pengalaman pengujian `P-R02` menunjukkan bahwa kualitas keluaran dapat tampak baik pada skor total, tetapi tetap mengandung cacat halus, misalnya penyamaan label konstruk antarstudi pada versi `0.2` yang diperbaiki pada versi `0.3`. Pelajaran yang sama berlaku pada pesan: bagian yang paling persuasif perlu diperiksa paling ketat.
+
+Peran AI dalam penyusunan pesan sebaiknya sebatas menghasilkan alternatif rumusan, sedangkan pemilihan klaim, verifikasi angka, dan keputusan etis tetap pada penulis. Hal ini sejalan dengan ketentuan proyek bahwa keluaran AI tidak dijadikan rujukan ilmiah.
+
+---
+
+## 6. Keterbatasan
+
+- Makalah bersifat konseptual dengan satu studi kasus; tidak ada uji pada pengguna.
+- Hasil uji `P-R02` berasal dari satu model dan satu kali jalan, sehingga tidak dapat digeneralisasi.
+- Angka dari lima sumber primer dikutip dari catatan artefak dan perlu diperiksa pada teks penuh.
+- Rumusan TAIDA mengikuti definisi dalam materi proyek; variasi definisi di sumber lain tidak ditelaah.
+- Daftar pustaka disusun dari karya klasik yang dikenal luas; tautan dan halaman perlu dicek sebelum dikumpulkan.
+
+---
+
+## 7. Kesimpulan dan Langkah Lanjut
+
+TAIDA dapat dipakai untuk menjembatani masalah akademik dengan tindakan kecil yang dapat dicoba, asalkan setiap unsur dibatasi oleh bukti. Rancangan yang dihasilkan berupa tabel pemetaan, contoh pesan, dan daftar periksa enam kriteria. Langkah lanjut: (1) membandingkan dua versi pesan, dengan dan tanpa TAIDA, pada minimal dua penguji di luar tim, (2) mencatat tindakan nyata yang muncul (misalnya jumlah yang mencoba prompt dan memberi masukan), dan (3) merevisi pesan berdasarkan umpan balik tersebut.
+
+---
+
+## Daftar Pustaka
+
+1. Hattie, J., & Timperley, H. (2007). The power of feedback. *Review of Educational Research*, 77(1), 81–112.
+2. Lasswell, H. D. (1948). The structure and function of communication in society. Dalam L. Bryson (Ed.), *The Communication of Ideas* (hlm. 37–51). Harper & Brothers.
+3. Mayer, R. E. (2009). *Multimedia Learning* (2nd ed.). Cambridge University Press.
+4. Petty, R. E., & Cacioppo, J. T. (1986). The elaboration likelihood model of persuasion. *Advances in Experimental Social Psychology*, 19, 123–205.
+5. Shannon, C. E., & Weaver, W. (1949). *The Mathematical Theory of Communication*. University of Illinois Press.
+6. Strong, E. K. (1925). *The Psychology of Selling and Advertising*. McGraw-Hill.
+7. Sweller, J. (1988). Cognitive load during problem solving: Effects on learning. *Cognitive Science*, 12(2), 257–285.
+8. Wang, Z., Wang, M., & Song, X. (2026). A self regulatory model of short form video addiction and perceived attention control among Chinese undergraduates. *Discover Psychology*, 6, 328. <https://doi.org/10.1007/s44202-026-00867-5>
+9. Xie, J., Xu, X., Zhang, Y., Tan, Y., Wu, D., Shi, M., & Huang, H. (2023). The effect of short-form video addiction on undergraduates' academic procrastination: a moderated mediation model. *Frontiers in Psychology*, 14, 1298361. <https://doi.org/10.3389/fpsyg.2023.1298361>
+10. KIPP Triune Academic Commons. (2026). Dokumen alur kerja mahasiswa, portal proyek, dan artefak `P-R02` (*Literature Comparison and Synthesis*). Repositori GitHub `keishaanazla-glitch/kipp-triune-academic-commons`.

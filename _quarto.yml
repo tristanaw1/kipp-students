@@ -4,6 +4,8 @@ project:
   resources:
     - "assets/**"
     - "portfolio/UAS/bukti/**"
+    - "portfolio/UAS/slide/**"
+    - "portfolio/UAS/paper/**"
     - "lk/lk-UTS/peserta/**/*.zip"
     - "assessment/llm-assessment-prompts.md"
     - "slides-pdf/*.pdf"
@@ -13,6 +15,8 @@ project:
     - "portfolio/*.qmd"
     - "portfolio/UTS/*.qmd"
     - "portfolio/UAS/*.qmd"
+    - "portfolio/UAS/paper/*.qmd"
+    - "portfolio/UAS/slide/*.qmd"
     - "examples/*.qmd"
     - "examples/UTS/*.qmd"
     - "examples/UAS/*.qmd"

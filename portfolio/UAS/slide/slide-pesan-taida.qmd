@@ -1,0 +1,210 @@
+---
+title: "Pesan TAIDA untuk Masalah Akademik"
+subtitle: "Dari masalah mahasiswa ke tindakan kecil yang jujur terhadap bukti"
+date: "2026-12-07"
+---
+
+## Pesan TAIDA untuk Masalah Akademik {.center}
+
+**Dari masalah mahasiswa ke tindakan kecil yang jujur terhadap bukti**
+
+- **Penyusun:** Tristan Anthony Wijaya (18225045) — Sistem dan Teknologi Informasi ITB
+- **Mata Kuliah:** II2100 Komunikasi Interpersonal dan Publik · Tim 04 (*KIPP Triune Academic Commons*)
+- **Tautan terkait:** [Indeks Portfolio UAS](../index.qmd) · [Versi Makalah (.qmd)](../paper/paper-pesan-taida.qmd) · [Unduh PPTX](Slide_Pesan_TAIDA_Masalah_Akademik.pptx)
+
+---
+
+## Gambaran Besar: Tiga Problem, Satu Strategi Pesan
+
+::: {.columns}
+::: {.column width="33%"}
+### A. Problem Penting
+AI dipakai tanpa verifikasi sumber: keluaran fasih tetapi berisiko menyisipkan klaim, angka, atau sebab-akibat keliru.
+:::
+::: {.column width="33%"}
+### B. Problem Akademik
+Sulit mensintesis literatur lintas desain, serta isu atensi dan prokrastinasi mahasiswa terkait video pendek.
+:::
+::: {.column width="34%"}
+### C. Problem Kontribusi
+Artefak portal masih `draft`; ajakan hanya berupa daftar tautan sehingga belum banyak yang mencoba atau mereview.
+:::
+:::
+
+> **Pertanyaan perancangan:** Bagaimana menyusun pesan TAIDA yang menggerakkan mahasiswa berkontribusi ke portal *Academic Commons* tanpa melebih-lebihkan manfaatnya?
+
+---
+
+## A. Problem yang Penting: AI Tanpa Verifikasi
+
+::: {.columns}
+::: {.column width="55%"}
+- Keluaran AI terdengar meyakinkan, tetapi berisiko mengarang sumber, angka, atau menarik sebab-akibat.
+- Risiko yang dicatat pada `P-R02`: kesimpulan kausal berlebihan, *research gap* palsu, dan penyamaan konstruk antarstudi.
+- *Quality Gate* proyek mewajibkan klaim dapat ditelusuri ke sumber yang benar-benar ada.
+:::
+::: {.column width="45%"}
+::: {.callout-note title="Bukti dari uji internal (6 Des 2026)"}
+Pada dua skenario normal, prompt sederhana tidak menyertakan *checklist* verifikasi manusia (`K6 = 0/2`), sedangkan `P-R02` memperoleh `2/2`.
+:::
+
+*Catatan batas: pola dari satu model dan satu kali jalan, bukan bukti umum.*
+:::
+:::
+
+---
+
+## B. Problem Akademik: Sintesis, Atensi, Prokrastinasi
+
+- **Sintesis literatur:** Mahasiswa bisa meringkas tiap paper, tetapi sulit menghubungkan temuan karena desain, sampel, dan instrumen berbeda.
+- **Atensi & prokrastinasi (studi primer di `C-R01`):**
+
+| Studi | Desain & Sampel | Hasil yang Dilaporkan |
+|---|---|---|
+| Xie dkk. (2023) | Survei potong lintang, 1.047 mahasiswa | Kecanduan video pendek vs kontrol perhatian $r = -0{,}23$; vs prokrastinasi $r = 0{,}17$ ($p < 0{,}001$) |
+| Wang dkk. (2026) | Survei, mediasi serial, 512 mahasiswa | Kecanduan vs persepsi kontrol perhatian $r = -0{,}450$ ($p < 0{,}001$) |
+
+- Keduanya **korelasional potong lintang** (tidak menetapkan sebab-akibat) dan memakai instrumen berbeda sehingga angkanya tidak boleh dirangking.
+
+---
+
+## C. Problem Kontribusi: Artefak Ada, Keterlibatan Belum
+
+| Kondisi di Portal & Alur Peninjauan | Dampak |
+|---|---|
+| Seluruh 42 entri katalog awalnya berstatus `draft` | Belum bisa dinyatakan siap pakai |
+| *Peer review* masuk (Tim 05) dan uji pengguna eksternal (`P-R02`) belum dijalankan | Status artefak tidak dapat naik ke `reviewed` |
+| Ajakan berbentuk daftar fitur dan tautan saja | Penerima tidak melihat relevansi dan langkah pertamanya |
+| Manfaat dilebih-lebihkan agar menarik | Merusak kepercayaan dan melanggar etika akademik |
+| Tidak ada langkah kecil dan saluran umpan balik | Tidak ada yang mencoba, tidak ada perbaikan |
+
+---
+
+## Apa Itu TAIDA?
+
+| Unsur | Pertanyaan Penuntun (Portal KIPP) |
+|---|---|
+| **T — Target** | Siapa pengguna? Apa perubahan dan ukuran keberhasilannya? |
+| **A — Attention** | Bagaimana menunjukkan masalah akademik yang penting? |
+| **I — Interest** | Bagaimana pengguna merasakan relevansi solusi? |
+| **D — Desire** | Bagaimana nilai dan manfaat menumbuhkan motivasi? |
+| **A — Action** | Apa yang dicoba, dipelajari, direvisi, dan dibuktikan? |
+
+> Sasaran akhirnya adalah **kompetensi pengguna**, bukan jumlah prompt atau artefak yang dibuat.
+
+---
+
+## Dari Masalah ke Pesan: Pemetaan `P-R02`
+
+| Unsur | Penerapan untuk Kasus `P-R02` (`PR #67`) |
+|---|---|
+| **Target** | Mahasiswa S1 penyusun tinjauan pustaka; mampu menyusun sintesis dua paper dengan lokasi bukti dan memberi 1 masukan di portal. |
+| **Attention** | Lima paper sudah dibaca, tetapi draf masih lima ringkasan terpisah yang belum menjawab pertanyaan riset. |
+| **Interest** | Matriks perbandingan memperlihatkan temuan yang sama, berbeda, dan tidak sebanding (mis. EEG vs survei). |
+| **Desire** | Draf sintesis yang bisa diperiksa baris demi baris; skor uji internal `12/12` vs `9/12` (jujur batas uji). |
+| **Action** | Coba 15 menit: tempel 2 paper ke kartu masukan, jalankan prompt, centang *checklist*, lalu tulis 1 masukan di Issue/PR. |
+
+---
+
+## Contoh Pesan TAIDA (Luar Tim Pembuat)
+
+> *"Sudah membaca lima paper tetapi draf tinjauan pustaka masih lima ringkasan terpisah? Itu tanda belum ada sintesis. Prompt `P-R02` membantu menyusun matriks yang menunjukkan temuan yang sama, berbeda, dan tidak boleh dibandingkan langsung, misalnya hasil EEG dan survei tentang video pendek. Pada uji internal kami, skornya 12 dari 12 di dua skenario normal (prompt sederhana: 9 dari 12). Uji dilakukan satu model oleh tim sendiri, jadi mohon dinilai ulang. Coba 15 menit: tempel dua paper pilihanmu ke kartu masukan, jalankan prompt, periksa checklist-nya, lalu tulis satu masukan di Issue repositori."*
+
+- Kalimat batas pengujian pada unsur **Desire** sengaja dipertahankan agar ajakan tetap jujur terhadap bukti.
+
+---
+
+## Pesan Informatif vs Pesan TAIDA
+
+::: {.columns}
+::: {.column width="50%"}
+### Sebelum (Informatif Saja)
+> "Kami punya prompt `P-R02` untuk sintesis literatur. Silakan dipakai. Tautan di repositori."
+
+- Tidak menyebut masalah spesifik penerima
+- Tidak ada ukuran keberhasilan atau langkah awal
+:::
+::: {.column width="50%"}
+### Sesudah (Berbasis TAIDA)
+Menyebut sasaran, masalah yang dikenali, relevansi matriks, manfaat beserta batas uji internal, dan satu langkah 15 menit plus saluran umpan balik (`PR #67`).
+
+- Efektivitas masih berupa hipotesis yang perlu diuji pada pengguna nyata.
+:::
+:::
+
+---
+
+## Landasan Konseptual
+
+| Rujukan | Gagasan Utama | Implikasi untuk Pesan TAIDA |
+|---|---|---|
+| Strong (1925) | Urutan perhatian → minat → keinginan → tindakan (basis AIDA) | TAIDA mewarisi alur ini dan menambah *Target* |
+| Lasswell (1948); Shannon & Weaver (1949) | Unsur pengirim, pesan, saluran, penerima | Pesan dirancang bertolak dari sudut penerima |
+| Petty & Cacioppo (1986) | *Elaboration Likelihood Model* | Penerima akademik perlu argumen berbasis bukti yang jelas |
+| Sweller (1988); Mayer (2009) | Beban kognitif & pembelajaran multimedia | Satu gagasan utama, satu langkah kecil yang ringkas |
+| Hattie & Timperley (2007) | Umpan balik spesifik mendukung perbaikan | Unsur *Action* menyertakan permintaan umpan balik |
+
+---
+
+## Daftar Periksa Evaluasi Pesan (6 Kriteria)
+
+1. **Ketepatan sasaran:** Penerima dan hasil yang diharapkan disebut jelas?
+2. **Relevansi masalah:** Masalah dikenali penerima dan didukung sumber?
+3. **Kejujuran klaim:** Angka dan manfaat tertelusur; batas pengujian disebut?
+4. **Beban kognitif:** Satu gagasan utama, ringkas, tidak menumpuk jargon?
+5. **Kejelasan tindakan:** Ada satu langkah kecil, durasi (~15 menit), dan cara umpan balik?
+6. **Etika:** Bebas tekanan, ketakutan berlebihan, dan klaim kausal tanpa dasar?
+
+---
+
+## Arsitektur TAIDA, `P-R02 v0.3`, dan Peran AI
+
+![](../bukti/visual/diagram-alur-pr02-taida-triune.png){fig-align="center" width="88%"}
+
+- **Boleh dibantu AI:** alternatif rumusan per unsur, penyederhanaan bahasa, menandai klaim tanpa sumber.
+- **Tetap tugas manusia:** memilih klaim, mengecek angka ke sumber asli, menyatakan batas bukti, dan keputusan etis.
+
+---
+
+## Keterbatasan dan Langkah Lanjut
+
+::: {.columns}
+::: {.column width="50%"}
+### Keterbatasan
+- Rancangan konseptual dengan satu studi kasus (`P-R02`), belum diuji ke pengguna luar.
+- Hasil uji `P-R02` berasal dari satu model dan satu kali jalan.
+- Angka sumber primer dikutip dari catatan artefak dan perlu cek ulang PDF penuh.
+- Daftar pustaka klasik perlu verifikasi edisi/halaman sebelum pengumpulan formal.
+:::
+::: {.column width="50%"}
+### Langkah Lanjut
+1. Bandingkan pesan dengan dan tanpa TAIDA pada minimal 2 penguji di luar Tim 03–04.
+2. Catat tindakan nyata yang muncul (jumlah yang mencoba prompt dan menulis masukan di `PR #67`).
+3. Revisi rumusan pesan dan artefak berdasarkan umpan balik tersebut.
+:::
+:::
+
+---
+
+## Kesimpulan
+
+- **TAIDA** menjembatani tiga problem (AI tanpa verifikasi, sintesis/atensi, dan minimnya kontribusi) menuju satu langkah kecil yang dapat dicoba.
+- Setiap unsur harus dibatasi bukti; **Attention** tidak boleh menakut-nakuti dengan klaim kausal palsu, dan **Desire** harus memuat batas pengujian.
+- Hasil rancangan berupa pemetaan TAIDA, contoh pesan siap kirim, dan daftar periksa enam kriteria.
+
+> **Pesan yang baik menggerakkan tindakan tanpa melebihi bukti.**
+
+---
+
+## Referensi
+
+- Hattie, J., & Timperley, H. (2007). The power of feedback. *Review of Educational Research*, 77(1), 81–112.
+- Lasswell, H. D. (1948). The structure and function of communication in society. Dalam L. Bryson (Ed.), *The Communication of Ideas* (hlm. 37–51). Harper & Brothers.
+- Mayer, R. E. (2009). *Multimedia Learning* (2nd ed.). Cambridge University Press.
+- Petty, R. E., & Cacioppo, J. T. (1986). The elaboration likelihood model of persuasion. *Advances in Experimental Social Psychology*, 19, 123–205.
+- Shannon, C. E., & Weaver, W. (1949). *The Mathematical Theory of Communication*. University of Illinois Press.
+- Strong, E. K. (1925). *The Psychology of Selling and Advertising*. McGraw-Hill.
+- Sweller, J. (1988). Cognitive load during problem solving: Effects on learning. *Cognitive Science*, 12(2), 257–285.
+- Wang, Z., Wang, M., & Song, X. (2026). *Discover Psychology*, 6, 328. <https://doi.org/10.1007/s44202-026-00867-5>
+- Xie, J., dkk. (2023). *Frontiers in Psychology*, 14, 1298361. <https://doi.org/10.3389/fpsyg.2023.1298361>
+- KIPP Triune Academic Commons (2026). Panduan alur kerja mahasiswa, portal proyek, dan artefak `P-R02`.

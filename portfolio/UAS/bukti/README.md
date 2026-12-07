@@ -22,9 +22,8 @@ Folder ini menghimpun seluruh bukti pendukung yang terhubung ke halaman portofol
 | [Log_Uji_P-R02.csv](Log_Uji_P-R02.csv) | Data Log Uji | `B1–U3` + `U2 v0.3` | 6 Des 2026 | Tristan Anthony Wijaya | Kualitas artefak (20%) | Publik; tanpa PII |
 | [grafik-skor-uji-pr02.png](visual/grafik-skor-uji-pr02.png) | Visual Data | Grafik skor `B1–U3` & `K1–K6` | 7 Des 2026 | Tristan Anthony Wijaya | Kualitas artefak (20%) & Showcase | Publik; dihasilkan dari CSV lokal |
 | [diagram-alur-pr02-taida-triune.png](visual/diagram-alur-pr02-taida-triune.png) | Visual Arsitektur | Diagram TAIDA, `P-R02`, II/CI/AI | 7 Des 2026 | Tristan Anthony Wijaya | Komunikasi & TAIDA (25%) | Publik |
-| [KIPP_Tim04_PR02_Presentasi.pptx](KIPP_Tim04_PR02_Presentasi.pptx) | Slide Showcase | Pengerjaan Tim 04 & `P-R02` | 7 Des 2026 | Tristan Anthony Wijaya | Komunikasi & TAIDA (25%) | Publik |
-| [Slide_Pesan_TAIDA_Masalah_Akademik.pptx](Slide_Pesan_TAIDA_Masalah_Akademik.pptx) | Slide TAIDA | 3 problem & strategi TAIDA | 7 Des 2026 | Tristan Anthony Wijaya | Komunikasi & TAIDA (25%) | Publik |
-| [Paper_Pesan_TAIDA_Masalah_Akademik.docx](Paper_Pesan_TAIDA_Masalah_Akademik.docx) | Makalah TAIDA | Perancangan pesan TAIDA | 7 Des 2026 | Tristan Anthony Wijaya | Komunikasi & TAIDA (25%) | Publik |
+
+*(Berkas presentasi dan makalah tersimpan di folder terpisah yang sejajar dengan `bukti/`: [folder slide](../slide/README.md) berisi [slide-pesan-taida.qmd](../slide/slide-pesan-taida.qmd), [slide-tim04-pr02.qmd](../slide/slide-tim04-pr02.qmd), [Slide_Pesan_TAIDA_Masalah_Akademik.pptx](../slide/Slide_Pesan_TAIDA_Masalah_Akademik.pptx), dan [KIPP_Tim04_PR02_Presentasi.pptx](../slide/KIPP_Tim04_PR02_Presentasi.pptx); [folder paper](../paper/README.md) berisi [paper-pesan-taida.qmd](../paper/paper-pesan-taida.qmd) dan [Paper_Pesan_TAIDA_Masalah_Akademik.docx](../paper/Paper_Pesan_TAIDA_Masalah_Akademik.docx).)*
 
 ---
 

@@ -7,10 +7,13 @@ title: "Showcase dan Hasil"
 **Tautan artefak dan bahan showcase:**
 
 - **Artefak utama:** `topics/02-literature-research/03-ai-prompts/02-03-02-p-r02.qmd` — [PR #67](https://github.com/azral1962/kipp-triune-academic-commons/pull/67)
-- **Slide deck pengerjaan Tim 04 & `P-R02`:** [KIPP_Tim04_PR02_Presentasi.pptx](bukti/KIPP_Tim04_PR02_Presentasi.pptx)
-- **Slide deck Pesan TAIDA (3 Problem):** [Slide_Pesan_TAIDA_Masalah_Akademik.pptx](bukti/Slide_Pesan_TAIDA_Masalah_Akademik.pptx)
-- **Makalah konseptual Pesan TAIDA:** [Paper_Pesan_TAIDA_Masalah_Akademik.docx](bukti/Paper_Pesan_TAIDA_Masalah_Akademik.docx)
-- **Bukti pendukung lain:** [pesan-taida-dan-naskah-showcase.md](bukti/pesan-taida-dan-naskah-showcase.md), [peer-review-tim03-LP02-KR01.md](bukti/peer-review-tim03-LP02-KR01.md), dan [Log_Uji_P-R02.csv](bukti/Log_Uji_P-R02.csv)
+- **Folder Slide Presentasi ([slide/README.md](slide/README.md)):**
+  - [slide-tim04-pr02.qmd](slide/slide-tim04-pr02.qmd) — Slide Quarto RevealJS pengerjaan Tim 04 & `P-R02` ([unduh .pptx](slide/KIPP_Tim04_PR02_Presentasi.pptx))
+  - [slide-pesan-taida.qmd](slide/slide-pesan-taida.qmd) — Slide Quarto RevealJS Pesan TAIDA (Problem Penting, Problem Akademik, Problem Kontribusi) ([unduh .pptx](slide/Slide_Pesan_TAIDA_Masalah_Akademik.pptx))
+- **Folder Makalah ([paper/README.md](paper/README.md)):**
+  - [paper-pesan-taida.qmd](paper/paper-pesan-taida.qmd) — Makalah konseptual Pesan TAIDA (versi halaman web Quarto)
+  - [Paper_Pesan_TAIDA_Masalah_Akademik.docx](paper/Paper_Pesan_TAIDA_Masalah_Akademik.docx) — Makalah konseptual Pesan TAIDA (versi `.docx`)
+- **Bukti pendukung lain (`bukti/`):** [pesan-taida-dan-naskah-showcase.md](bukti/pesan-taida-dan-naskah-showcase.md), [peer-review-tim03-LP02-KR01.md](bukti/peer-review-tim03-LP02-KR01.md), dan [Log_Uji_P-R02.csv](bukti/Log_Uji_P-R02.csv)
 
 ## Alur Penyajian Showcase
 
