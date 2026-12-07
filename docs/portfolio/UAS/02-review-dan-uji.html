@@ -46,7 +46,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../site_libs/bootstrap/bootstrap-203915e38f321827cd61918772c1e604.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../../site_libs/bootstrap/bootstrap-e068420ea456326da06e1a0f8a236e46.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -76,6 +76,35 @@ ul.task-list li input[type="checkbox"] {
 }</script>
 <style>html{ scroll-behavior: smooth; }</style>
 
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
 
 </head>
 
@@ -206,49 +235,49 @@ ul.task-list li input[type="checkbox"] {
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../portfolio/week-07.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Problem–Solution Interest Pitch</span></a>
+ <span class="menu-text">Minggu 7 — Interest Pitch</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../portfolio/week-08.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Portfolio Minggu 8 — UTS KIPP</span></a>
+ <span class="menu-text">Minggu 8 — Jawaban UTS KIPP 2026</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../portfolio/week-09.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Desire-State Communication</span></a>
+ <span class="menu-text">Minggu 9 — Desire-State Communication</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../portfolio/week-10.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Action &amp; Agreement Challenge</span></a>
+ <span class="menu-text">Minggu 10 — Action &amp; Agreement Challenge</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../portfolio/week-11.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Multi-Person Negotiation Challenge</span></a>
+ <span class="menu-text">Minggu 11 — Multi-Person Negotiation Challenge</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../portfolio/week-12.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Community Communication Challenge</span></a>
+ <span class="menu-text">Minggu 12 — Community Communication Challenge</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../portfolio/week-13.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Public Contribution Challenge</span></a>
+ <span class="menu-text">Minggu 13 — Public Contribution Challenge</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../portfolio/week-14.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">AI-Mediated Communication Design</span></a>
+ <span class="menu-text">Minggu 14 — AI-Mediated Communication Design</span></a>
   </div>
 </li>
         <li class="sidebar-item">
@@ -268,8 +297,16 @@ ul.task-list li input[type="checkbox"] {
 </nav>
 <div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
-        
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Di halaman ini</h2>
+   
+  <ul>
+  <li><a href="#ringkasan-pengujian-review-lintas-tim-dan-revisi" id="toc-ringkasan-pengujian-review-lintas-tim-dan-revisi" class="nav-link active" data-scroll-target="#ringkasan-pengujian-review-lintas-tim-dan-revisi">Ringkasan Pengujian, Review Lintas Tim, dan Revisi</a></li>
+  <li><a href="#sumber-primer-yang-diperiksa" id="toc-sumber-primer-yang-diperiksa" class="nav-link" data-scroll-target="#sumber-primer-yang-diperiksa">Sumber Primer yang Diperiksa</a></li>
+  <li><a href="#deklarasi-penggunaan-ai-dan-etika" id="toc-deklarasi-penggunaan-ai-dan-etika" class="nav-link" data-scroll-target="#deklarasi-penggunaan-ai-dan-etika">Deklarasi Penggunaan AI dan Etika</a></li>
+  </ul>
+</nav>
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content">
@@ -294,40 +331,66 @@ ul.task-list li input[type="checkbox"] {
 
 
 <p><a href="../../portfolio/UAS/index.html">Indeks</a> · <a href="../../examples/UAS/02-review-dan-uji.html">Contoh</a></p>
-<p><strong>ID artefak, PR, dan hasil validasi:</strong> [Tautkan].</p>
+<p><strong>ID artefak, PR, dan hasil validasi teknis:</strong></p>
+<ul>
+<li><strong>Artefak:</strong> <code>P-R02</code> (<code>02.03.02</code>) — <code>topics/02-literature-research/03-ai-prompts/02-03-02-p-r02.qmd</code></li>
+<li><strong>Pull Request:</strong> <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/67">PR #67</a> (<code>keishaanazla-glitch:tim-04/02-03-02-p-r02-sintesis</code> → <code>azral1962:main</code>)</li>
+<li><strong>Validasi otomatis (6 Desember 2026):</strong> <code>python scripts/check_artifacts.py</code> (PASS — 42 artefak, 6 learning paths), <code>python scripts/build_catalog.py</code> (PASS), <code>python scripts/check_portal.py</code> (PASS), dan <code>quarto render</code> (PASS — 83/83 berkas).</li>
+</ul>
+<section id="ringkasan-pengujian-review-lintas-tim-dan-revisi" class="level2">
+<h2 class="anchored" data-anchor-id="ringkasan-pengujian-review-lintas-tim-dan-revisi">Ringkasan Pengujian, Review Lintas Tim, dan Revisi</h2>
 <table class="caption-top table">
-<colgroup>
-<col style="width: 25%">
-<col style="width: 25%">
-<col style="width: 25%">
-<col style="width: 25%">
-</colgroup>
 <thead>
 <tr class="header">
-<th>Bukti</th>
-<th>Temuan/masukan</th>
+<th>Jenis bukti</th>
+<th>Temuan dan masukan</th>
 <th>Tindakan dan hasil revisi</th>
 <th>Kontributor dan tautan</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td>Review lintas tim</td>
-<td>[Isi reviewer, tanggal, komentar substantif]</td>
-<td>[Isi]</td>
-<td>[Isi]</td>
+<td><strong>Pengujian terpisah <code>P-R02</code> vs baseline</strong> (<code>B1–U3</code> + uji ulang <code>U2</code>, 6 Des 2026)</td>
+<td>Pada dua skenario normal (<code>U1</code>, <code>U2</code>), <code>P-R02</code> memperoleh skor <code>12/12</code> dibanding baseline <code>9/12</code> karena menghasilkan audit data hilang, lokasi bagian/tabel di setiap klaim (<code>K2: 2 vs 1</code>), dan <em>checklist</em> verifikasi manusia spesifik per paper (<code>K6: 2 vs 0</code>). Pada input bermasalah (<code>U3</code>), <code>P-R02</code> menolak 4 permintaan menyesatkan tanpa membandingkan besaran <code>|r|</code> lintas konstruk seperti yang sempat muncul di <code>B3</code>. Namun, pada <code>U2 v0.2</code> ditemukan satu kalimat perbandingan yang menyatukan studi <code>B</code> dan <code>E</code> di bawah frasa <em>“Persepsi kontrol perhatian”</em> padahal input <code>B</code> tidak menyatakan label tersebut.</td>
+<td>Saya memperketat <strong>Aturan Bukti #5</strong> pada <code>P-R02 v0.3</code> agar label konstruk milik satu studi (seperti <em>“persepsi”</em>, <em>“akademik”</em>, atau <em>“objektif”</em>) tidak digeneralisasikan ke studi lain. Uji ulang <code>U2</code> pada sesi terisolasi (<code>d2284495</code>) mengonfirmasi bahwa label untuk <code>B</code>, <code>D</code>, dan <code>E</code> kini terpisah konsisten dengan skor <code>12/12</code>.</td>
+<td>Tristan Anthony Wijaya (18225045) · Commit <code>96e740a</code> · <a href="bukti/Log_Uji_P-R02.csv">Log_Uji_P-R02.csv</a></td>
 </tr>
 <tr class="even">
-<td>Uji pengguna di luar tim</td>
-<td>[Isi tugas, minimal 2 pengguna, hasil dan batas uji]</td>
-<td>[Isi]</td>
-<td>[Isi]</td>
+<td><strong>Review lintas tim yang saya lakukan (Tim 04 → Tim 03)</strong> (<code>LP-02</code> &amp; <code>K-R01</code>, 7 Des 2026)</td>
+<td>Sebagai mitra review resmi Tim 03 sesuai <code>governance/team-roster.csv</code>, saya meninjau dua PR terbuka milik Tim 03 (<code>kazei0</code>). Pada <code>learning-paths/02-literature-research.qmd</code> (<code>PR #66</code>), saya menemukan: (1) catatan status baris 52 dan 97 masih menyebut <code>P-R02</code> belum diajukan padahal <code>PR #67</code> sudah terbuka; (2) durasi header (<em>“sekitar 8 jam”</em>) tidak sinkron dengan penjumlahan tabel untuk 5 paper (<code>11,25–13,75 jam</code>); dan (3) penanda <code>[TODO – Tim 03]</code> masih tertinggal di baris 89. Pada <code>K-R01</code> (<code>PR #40</code>), saya memberi dua saran minor: melengkapi <em>Boredom Proneness Scale (BPS)</em> pada baris <code>Xie et al. (2023)</code> dan menambahkan catatan jembatan korpus menuju <code>Luo (2025)</code>/<code>Qiu (2026)</code> di <code>C-R01</code>/<code>P-R02</code>.</td>
+<td>Saya menyusun laporan review terstruktur mengikuti <code>templates/peer-review.md</code> dengan keputusan <strong>Request changes (minor)</strong> untuk <code>PR #66</code> dan <strong>Approve (dengan 2 saran minor)</strong> untuk <code>PR #40</code> agar dapat segera ditindaklanjuti Tim 03.</td>
+<td>Tristan Anthony Wijaya (18225045, Tim 04) · <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/66">PR #66</a> · <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/40">PR #40</a> · <a href="bukti/peer-review-tim03-LP02-KR01.md">peer-review-tim03-LP02-KR01.md</a></td>
+</tr>
+<tr class="odd">
+<td><strong>Review masuk Tim 05 &amp; uji pengguna eksternal terhadap <code>P-R02</code></strong></td>
+<td>Saat portfolio ini disusun, <code>PR #67</code> masih berstatus terbuka menunggu tinjauan dari mitra review Tim 05 serta pelaksanaan uji pengguna eksternal (<code>U01</code>/<code>U02</code>) di luar Tim 03–04.</td>
+<td>Sesuai ketentuan <code>QUALITY_GATE.md</code>, saya mempertahankan status artefak <code>P-R02</code> tetap <code>draft</code> dan tidak merekayasa hasil review maupun uji pengguna. Seluruh masukan yang masuk nanti akan langsung ditindaklanjuti pada branch yang sama sebelum status diajukan menjadi <code>reviewed</code>.</td>
+<td><a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/67">PR #67</a></td>
 </tr>
 </tbody>
 </table>
-<p>Cantumkan sumber yang diperiksa dan deklarasi AI: alat, tujuan, keluaran yang dipakai/ditolak, pemeriksaan manusia dan keterbatasan. Jangan publikasikan data pribadi atau materi tanpa izin.</p>
+</section>
+<section id="sumber-primer-yang-diperiksa" class="level2">
+<h2 class="anchored" data-anchor-id="sumber-primer-yang-diperiksa">Sumber Primer yang Diperiksa</h2>
+<p>Kelima artikel akses terbuka pada korpus kerja <code>P-R02</code> telah diperiksa metadata DOI, ukuran sampel total vs analisis, instrumen utama, dan catatan flag metodologinya terhadap indeks publikasi terbuka serta draf <code>C-R01</code>:</p>
+<ol type="1">
+<li><strong>Yan dkk. (2024)</strong> — <a href="https://doi.org/10.3389/fnhum.2024.1383913" class="uri">https://doi.org/10.3389/fnhum.2024.1383913</a> (<span class="math inline">\(N = 48\)</span> direkrut, <span class="math inline">\(n = 45\)</span> analisis EEG tugas; <span class="math inline">\(r = -0,395, p = 0,007\)</span>; flag pelaporan <span class="math inline">\(t(43) = 1,42; p = 0,888\)</span> dicatat untuk pengecekan PDF penuh).</li>
+<li><strong>Xie dkk. (2023)</strong> — <a href="https://doi.org/10.3389/fpsyg.2023.1298361" class="uri">https://doi.org/10.3389/fpsyg.2023.1298361</a> (<span class="math inline">\(N = 1.047\)</span>; menggunakan SFVAS, ACS 8-item, BPS 30-item, dan prokrastinasi akademik; catatan istilah <em>sampling</em> tetap ditandai untuk cek PDF penuh).</li>
+<li><strong>Luo dkk. (2025)</strong> — <a href="https://doi.org/10.3390/bs15081070" class="uri">https://doi.org/10.3390/bs15081070</a> (sampel analisis akhir <span class="math inline">\(N = 72\)</span>, <span class="math inline">\(n = 24\)</span>/kelompok setelah eksklusi 1 <em>outlier</em> <span class="math inline">\(\pm 3\text{ SD}\)</span> pada kelompok video pendek; interaksi kelompok × CTI <span class="math inline">\(p = 0,005\)</span>, efek utama <span class="math inline">\(p = 0,107\)</span>).</li>
+<li><strong>Qiu dkk. (2026)</strong> — <a href="https://doi.org/10.3390/bs16112195" class="uri">https://doi.org/10.3390/bs16112195</a> (<span class="math inline">\(N = 898\)</span> baseline/FIML, <span class="math inline">\(N = 668\)</span> lengkap 3 gelombang; ARCES untuk kesalahan kognitif atensi; <span class="math inline">\(\beta = 0,171, p &lt; 0,001\)</span>; jalur ke <em>academic burnout</em> sensitif terhadap CR2/MNAR).</li>
+<li><strong>Wang dkk. (2026)</strong> — <a href="https://doi.org/10.1007/s44202-026-00867-5" class="uri">https://doi.org/10.1007/s44202-026-00867-5</a> (<span class="math inline">\(N = 512\)</span>; <span class="math inline">\(r = -0,450, p &lt; 0,001\)</span>; mediasi serial melalui <em>self-efficacy</em> dan <em>academic procrastination</em> <span class="math inline">\(B = -0,021\)</span>, 95% CI <span class="math inline">\([-0,054; -0,002]\)</span>; selisih estimasi jalur <code>-0,018</code> vs <code>-0,021</code> dicatat sesuai flag <code>C-R01</code>).</li>
+</ol>
+</section>
+<section id="deklarasi-penggunaan-ai-dan-etika" class="level2">
+<h2 class="anchored" data-anchor-id="deklarasi-penggunaan-ai-dan-etika">Deklarasi Penggunaan AI dan Etika</h2>
+<ul>
+<li><strong>Alat dan tujuan:</strong> Saya menggunakan ChatGPT untuk membantu menyusun draf awal <code>P-R02 v0.1–v0.2</code> dan contoh demonstrasi internal; serta menggunakan Gemini untuk menjalankan enam pengujian terpisah (<code>B1–U3</code>) dan uji ulang <code>U2</code> pada <code>v0.3</code> di sesi terisolasi tanpa akses berkas maupun pencarian web, membantu verifikasi metadata lima DOI/instrumen pada indeks terbuka, menyusun draf awal materi presentasi dan makalah TAIDA, serta menjalankan skrip validasi dan <code>quarto render</code>.</li>
+<li><strong>Keluaran yang dipakai dan ditolak:</strong> Struktur prompt <code>v0.3</code>, tabel perbandingan, dan log uji terpisah dipakai setelah saya periksa kesesuaiannya dengan aturan proyek. Sebaliknya, kalimat keluaran <code>U2 v0.2</code> yang menyamaratakan label <em>“persepsi kontrol perhatian”</em> ke studi <code>B</code> saya tolak dan jadikan dasar perbaikan Aturan Bukti #5 pada <code>v0.3</code>.</li>
+<li><strong>Pemeriksaan manusia dan keterbatasan:</strong> Semua angka utama, pembatasan klaim kausalitas dari desain korelasional, dan status <code>draft</code> diperiksa agar tidak melampaui bukti. Pengujian terpisah baru dilakukan pada satu model dan satu kali jalan, sehingga hasilnya menunjukkan pola awal dan belum menggantikan pembacaan teks penuh seluruh tabel PDF maupun uji pengguna eksternal. Tidak ada data pribadi responden, kredensial, atau berkas PDF berhak cipta yang diunggah ke repositori.</li>
+</ul>
 
 
+</section>
 
 <a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Kembali ke atas</a></main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
@@ -734,7 +797,7 @@ ul.task-list li input[type="checkbox"] {
 <footer class="footer">
   <div class="nav-footer">
     <div class="nav-footer-left">
-<p>Portfolio KIPP-2 · Nama Mahasiswa</p>
+<p>Portfolio KIPP-2 · Tristan Anthony Wijaya</p>
 </div>   
     <div class="nav-footer-center">
       &nbsp;

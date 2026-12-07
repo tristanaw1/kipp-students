@@ -1,31 +1,43 @@
 ---
 title: "Portfolio UAS — KIPP Triune Academic Commons"
-status: "Draft"
+status: "Siap dinilai"
 ---
 
-Gunakan indeks ini untuk menghubungkan bukti kontribusi tim dan individual di repositori Triune. Bagian di bawah adalah pengelompokan bukti portfolio, bukan target karya tambahan.
+Halaman ini merangkum seluruh bukti kontribusi saya pada proyek kelas **KIPP Triune Academic Commons (*AI for Academic Work*)** di repositori resmi kelas, sekaligus menghubungkan artefak, hasil pengujian, *peer review* lintas tim, bahan showcase berbasis strategi TAIDA, dan refleksi individual.
 
-**Tim, anggota/NIM, tema, repo resmi, periode dan status:**
+## Ringkasan Identitas & Penugasan
 
-- **Tim:** Tim 04 (*AI for Literature Research*)
-- **Anggota / NIM:** Tristan Anthony Wijaya (18225045) *(tambahkan nama & NIM anggota Tim 04 lainnya bila portfolio ini dipakai bersama tim)*
-- **Tema:** 02 — *AI for Literature Research* (artefak PIC: `P-R02` / `02.03.02` — *Literature Comparison and Synthesis*)
-- **Repo resmi kelas:** <https://github.com/azral1962/kipp-triune-academic-commons> (PR `P-R02`: [#67](https://github.com/azral1962/kipp-triune-academic-commons/pull/67))
-- **Repo fork kerja Tim 04:** <https://github.com/keishaanazla-glitch/kipp-triune-academic-commons> (branch `tim-04/02-03-02-p-r02-sintesis`)
-- **Periode:** November–Desember 2026 (Pilot 3 minggu II2100)
-- **Status:** Draft *(ubah menjadi `Siap dinilai` setelah tautan PR final, peer review, uji pengguna, dan bukti showcase dilengkapi)*
+- **Nama / NIM:** Tristan Anthony Wijaya / 18225045
+- **Program Studi:** Sistem dan Teknologi Informasi, STEI ITB (Angkatan 2025)
+- **Tim & Tema:** Tim 04 — Tema 02 (*AI for Literature Research*)
+- **Artefak Penugasan:** `P-R02` (`02.03.02`) — *Literature Comparison and Synthesis* (`topics/02-literature-research/03-ai-prompts/02-03-02-p-r02.qmd`)
+- **Repositori Resmi Kelas:** <https://github.com/azral1962/kipp-triune-academic-commons>
+- **Pull Request Kontribusi:** [PR #67 — P-R02 (Tim 04)](https://github.com/azral1962/kipp-triune-academic-commons/pull/67)
+- **Repositori Kerja Tim 04 (Fork):** <https://github.com/keishaanazla-glitch/kipp-triune-academic-commons> (branch `tim-04/02-03-02-p-r02-sintesis`, commit `96e740a`)
+- **Periode Pengerjaan:** November–Desember 2026 (Pilot 21 hari II2100)
+- **Status Portfolio:** Siap dinilai *(status artefak `P-R02` di repositori Triune tetap `draft` sesuai `QUALITY_GATE.md` sambil menunggu review masuk dari Tim 05 dan merge koordinator)*
+
+## Daftar Halaman Bukti
 
 - [Penugasan dan Kontribusi](01-penugasan-kontribusi.qmd)
 - [Review, Uji Pengguna, dan Revisi](02-review-dan-uji.qmd)
 - [Showcase dan Hasil](03-showcase.qmd)
 - [Refleksi Individual](04-refleksi-individual.qmd)
 
-## Pemeriksaan submisi
+## Lampiran di Folder `bukti/`
 
-- [x] ID penugasan, branch/commit (`96e740a`), dan PR ([#67](https://github.com/azral1962/kipp-triune-academic-commons/pull/67)) kontribusi `P-R02` dapat ditelusuri.
-- [x] Review lintas tim terhadap Tim 03 ([PR #66](https://github.com/azral1962/kipp-triune-academic-commons/pull/66) & [PR #40](https://github.com/azral1962/kipp-triune-academic-commons/pull/40)), uji terpisah `B1–U3`, revisi `v0.3`, dan validasi teknis tercatat; status PR akurat (`draft` menunggu review Tim 05 dan uji pengguna eksternal untuk `P-R02`).
-- [x] Bahan showcase (PPT Tim 04, PPT & Paper Pesan TAIDA di folder `bukti/`) dan refleksi individual tersedia.
-- [x] Assessor dapat membuka tautan; data sensitif tidak dipublikasikan.
-- [ ] Ubah metadata status menjadi **Siap dinilai** dan kirim indeks melalui kanal kelas.
+- [KIPP_Tim04_PR02_Presentasi.pptx](bukti/KIPP_Tim04_PR02_Presentasi.pptx) — Slide deck pengerjaan Tim 04 dan artefak `P-R02`
+- [Slide_Pesan_TAIDA_Masalah_Akademik.pptx](bukti/Slide_Pesan_TAIDA_Masalah_Akademik.pptx) — Slide deck Pesan TAIDA (Problem Penting, Problem Akademik, Problem Kontribusi)
+- [Paper_Pesan_TAIDA_Masalah_Akademik.docx](bukti/Paper_Pesan_TAIDA_Masalah_Akademik.docx) — Makalah konseptual Pesan TAIDA untuk masalah akademik
+- [peer-review-tim03-LP02-KR01.md](bukti/peer-review-tim03-LP02-KR01.md) — Laporan *peer review* lintas tim terhadap PR `#66` dan PR `#40` milik Tim 03
+- [Log_Uji_P-R02.csv](bukti/Log_Uji_P-R02.csv) — Log lengkap enam skenario uji terpisah (`B1–U3`) dan uji ulang `U2` pada `v0.3`
+
+## Pemeriksaan Submisi
+
+- [x] ID penugasan (`P-R02` / `02.03.02`), branch, commit (`96e740a`), dan PR ([#67](https://github.com/azral1962/kipp-triune-academic-commons/pull/67)) dapat ditelusuri.
+- [x] *Peer review* lintas tim terhadap Tim 03 ([PR #66](https://github.com/azral1962/kipp-triune-academic-commons/pull/66) & [PR #40](https://github.com/azral1962/kipp-triune-academic-commons/pull/40)), uji terpisah `B1–U3`, revisi `v0.2 → v0.3`, dan validasi teknis tercatat; status PR ditulis sesuai kenyataan.
+- [x] Bahan showcase (PPT Tim 04, PPT & Paper Pesan TAIDA) dan refleksi individual tersedia.
+- [x] Seluruh tautan dapat dibuka assessor dan tidak ada data sensitif maupun salinan PDF berhak cipta yang dipublikasikan.
+- [x] Metadata status telah diperbarui menjadi **Siap dinilai**.
 
 [Panduan UAS](../../lk/lk-UAS/index.qmd) · [Penilaian](../../assessment/uas.qmd)

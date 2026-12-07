@@ -4,36 +4,42 @@ title: "Showcase dan Hasil"
 
 [Indeks](index.qmd) · [Contoh](../../examples/UAS/03-showcase.qmd)
 
-**Tautan artefak/katalog dan bahan atau bukti showcase:**
+**Tautan artefak dan bahan showcase:**
 
 - **Artefak utama:** `topics/02-literature-research/03-ai-prompts/02-03-02-p-r02.qmd` — [PR #67](https://github.com/azral1962/kipp-triune-academic-commons/pull/67)
-- **Bahan presentasi & paper TAIDA (tersedia di folder `bukti/`):**
-  - [KIPP_Tim04_PR02_Presentasi.pptx](bukti/KIPP_Tim04_PR02_Presentasi.pptx) — Slide deck pengerjaan Tim 04 & `P-R02`
-  - [Slide_Pesan_TAIDA_Masalah_Akademik.pptx](bukti/Slide_Pesan_TAIDA_Masalah_Akademik.pptx) — Slide deck Pesan TAIDA (Problem Penting, Problem Akademik, Problem Kontribusi)
-  - [Paper_Pesan_TAIDA_Masalah_Akademik.docx](bukti/Paper_Pesan_TAIDA_Masalah_Akademik.docx) — Makalah konseptual Pesan TAIDA
-  - [peer-review-tim03-LP02-KR01.md](bukti/peer-review-tim03-LP02-KR01.md) — Bukti *peer review* lintas tim terhadap Tim 03 (`#66` & `#40`)
-  - [Log_Uji_P-R02.csv](bukti/Log_Uji_P-R02.csv) — Log 6 pengujian terpisah (`B1–U3`) dan uji ulang `U2` v0.3
+- **Slide deck pengerjaan Tim 04 & `P-R02`:** [KIPP_Tim04_PR02_Presentasi.pptx](bukti/KIPP_Tim04_PR02_Presentasi.pptx)
+- **Slide deck Pesan TAIDA (3 Problem):** [Slide_Pesan_TAIDA_Masalah_Akademik.pptx](bukti/Slide_Pesan_TAIDA_Masalah_Akademik.pptx)
+- **Makalah konseptual Pesan TAIDA:** [Paper_Pesan_TAIDA_Masalah_Akademik.docx](bukti/Paper_Pesan_TAIDA_Masalah_Akademik.docx)
+- **Bukti pendukung lain:** [peer-review-tim03-LP02-KR01.md](bukti/peer-review-tim03-LP02-KR01.md) dan [Log_Uji_P-R02.csv](bukti/Log_Uji_P-R02.csv)
 
-### Alur penyajian showcase
+## Alur Penyajian Showcase
 
-1. **Kebutuhan pengguna & 3 problem utama:** (a) *Problem penting* — penggunaan AI tanpa verifikasi sumber rawan halusinasi dan klaim kausal berlebihan; (b) *Problem akademik* — mahasiswa mampu meringkas tiap artikel tetapi kesulitan mensintesis lintas desain/instrumen (ditambah konteks atensi & prokrastinasi pada 5 paper `C-R01`); (c) *Problem kontribusi* — artefak portal masih `draft` dan butuh ajakan yang menggerakkan orang untuk mencoba serta mereview.
-2. **Peragaan penggunaan artefak:** Memasukkan kartu sumber ber-ID (`B` dan `E`, atau `A–E`) ke prompt `P-R02 v0.3` untuk menghasilkan 6 bagian keluaran: audit input, matriks perbandingan, perbandingan lintas paper, sintesis berjejak sumber, calon *research gap*, dan checklist verifikasi manusia.
-3. **Hasil uji & perubahan:** Pada 6 uji terpisah (6 Des 2026), `P-R02` mencetak `12/12` vs baseline `9/12` pada skenario normal (`U1`/`U2`) dan menahan perbandingan `|r|` lintas konstruk pada input bermasalah (`U3`). Temuan generalisasi label konstruk pada `U2 v0.2` diperbaiki pada `v0.3` (Aturan Bukti #5) dan lolos uji ulang (`12/12`).
-4. **Dampak dan keterbatasan:** Memberi draf sintesis yang dapat diperiksa baris demi baris dan menolak klaim kausal dari data korelasional. Keterbatasan: pengujian baru dilakukan pada satu model oleh tim sendiri; *peer review* Tim 05 dan uji pengguna eksternal (`U01`/`U02`) belum selesai sehingga status tetap `draft`.
+Penyajian showcase saya susun mengikuti alur panduan proyek sekaligus memetakan tiga jenis masalah yang dibahas pada perkuliahan:
 
-### Strategi TAIDA dan peran Triune Intelligence (II, CI, AI)
+1. **Kebutuhan pengguna dan tiga problem utama:**
+   - **Problem yang penting:** Penggunaan AI tanpa verifikasi sumber menghasilkan keluaran yang fasih tetapi berisiko mengarang referensi, menyamakan konstruk antarstudi, atau menarik kesimpulan sebab-akibat dari data korelasional.
+   - **Problem akademik:** Mahasiswa mampu meringkas artikel satu per satu, tetapi kesulitan mensintesis temuan lintas desain dan instrumen (tercermin pada kasus lima paper tentang video pendek, atensi, dan prokrastinasi di `C-R01`).
+   - **Problem kontribusi:** Artefak di portal sudah banyak yang berbentuk draf, tetapi tanpa pesan yang menggerakkan dan langkah uji yang kecil, keterlibatan review lintas tim serta uji pengguna berjalan lambat.
+2. **Peragaan artefak `P-R02 v0.3`:** Saya memperagakan cara memasukkan kartu sumber ber-ID (`B` dan `E`, atau `A–E`) ke prompt `P-R02 v0.3` untuk menghasilkan enam bagian keluaran terstruktur: audit input, matriks perbandingan, perbandingan lintas paper, sintesis berjejak lokasi bukti, calon *research gap*, dan *checklist* verifikasi manusia.
+3. **Hasil pengujian dan revisi:** Pada enam pengujian terpisah (6 Desember 2026), `P-R02` meraih `12/12` dibanding baseline `9/12` pada dua skenario normal (`U1` dan `U2`), serta menolak empat instruksi menyesatkan tanpa membandingkan besaran `|r|` lintas konstruk pada input bermasalah (`U3`). Cacat halus pada `U2 v0.2` (generalisasi frasa *"persepsi kontrol perhatian"* ke studi `B`) diperbaiki pada `v0.3` (Aturan Bukti #5) dan lolos uji ulang (`12/12`).
+4. **Dampak dan keterbatasan:** Artefak membantu mahasiswa memperoleh draf sintesis yang dapat diperiksa baris demi baris dan menjaga batas klaim kausalitas. Keterbatasannya, pengujian terpisah baru dilakukan pada satu model dan satu kali jalan; *peer review* masuk dari Tim 05 serta uji pengguna eksternal (`U01`/`U02`) masih diperlukan sebelum status dinaikkan dari `draft` ke `reviewed`.
 
-- **Target:** Mahasiswa S1 penyusun tinjauan pustaka; mampu menyusun sintesis minimal 2 paper dengan lokasi bukti dan memberi 1 masukan di portal.
-- **Attention:** Lima paper sudah dibaca, tetapi draf masih lima ringkasan terpisah yang belum menjawab pertanyaan penelitian.
-- **Interest:** Matriks perbandingan memperlihatkan temuan yang sama, berbeda, dan tidak sebanding (misalnya EEG vs survei potong lintang).
-- **Desire:** Draf sintesis yang terstruktur dan bisa diverifikasi baris demi baris (dengan menyatakan jujur bahwa hasil uji baru internal).
-- **Action:** Mencoba 15 menit dengan 2 paper pilihan, mencentang checklist verifikasi, lalu menuliskan 1 masukan di Issue/PR repositori.
-- **Peran II / CI / AI:**
-  - **Individual Intelligence (II):** Menetapkan pertanyaan penelitian, mengecek angka/DOI ke sumber asli, dan mengambil keputusan ilmiah.
-  - **Collective Intelligence (CI):** Penyelarasan korpus 5 paper bersama Tim 03–04 (`C-R01`), *peer review* lintas tim (Tim 05), dan uji pengguna eksternal.
-  - **Artificial Intelligence (AI):** Membantu menyusun draf awal, mengorganisasi matriks, dan menjadi subjek pengujian terpisah (bukan sumber rujukan ilmiah).
+## Strategi TAIDA dan Peran Triune Intelligence (II, CI, AI)
 
-### Pertanyaan, saran tim lain, dan tindak lanjut
+Untuk mengajak mahasiswa di luar tim mencoba dan meninjau `P-R02` secara jujur terhadap bukti, pesan showcase saya rancang dengan kerangka TAIDA:
 
-- **Pertanyaan / saran saat showcase:** *[Isi setelah sesi showcase berlangsung]*
-- **Jawaban dan tindak lanjut:** *[Isi rencana perbaikan yang ditindaklanjuti setelah showcase]*
+- **Target:** Mahasiswa S1 penyusun tinjauan pustaka; mampu menyusun sintesis minimal dua paper dengan lokasi bukti pada tiap klaim serta menuliskan satu masukan konkret di portal.
+- **Attention:** Lima paper sudah selesai dibaca, tetapi draf tinjauan pustaka masih berupa lima ringkasan terpisah yang belum menjawab pertanyaan penelitian.
+- **Interest:** Matriks perbandingan pada `P-R02` langsung memperlihatkan temuan yang sejalan, yang berbeda, dan yang tidak boleh dibandingkan mentah (misalnya studi EEG vs survei potong lintang).
+- **Desire:** Mahasiswa memperoleh draf sintesis yang terstruktur dan bisa diverifikasi baris demi baris, dengan pengakuan jujur bahwa skor `12/12` vs `9/12` berasal dari pengujian internal satu model sehingga tetap perlu dinilai ulang.
+- **Action:** Mencoba selama 15 menit memakai dua paper pilihan pada kartu masukan, mencentang *checklist* verifikasi manusia, lalu menuliskan satu masukan perbaikan pada Issue atau PR repositori.
+
+Pembagian peran **Triune Intelligence** dalam showcase ini adalah:
+
+- **Individual Intelligence (II):** Menentukan pertanyaan penelitian, merancang aturan batas (*guardrails*), memverifikasi angka/DOI terhadap sumber primer, dan memegang keputusan ilmiah akhir.
+- **Collective Intelligence (CI):** Menyelaraskan korpus lima paper bersama Tim 03–04 (`C-R01`), melakukan *peer review* lintas tim terhadap `LP-02` (`PR #66`) dan `K-R01` (`PR #40`) milik Tim 03, serta membuka ruang masukan dari Tim 05 dan pengguna eksternal.
+- **Artificial Intelligence (AI):** Membantu menyusun draf awal, mengorganisasi matriks perbandingan, dan menjadi objek uji terpisah—bukan sumber fakta atau rujukan ilmiah.
+
+## Catatan Tanggapan Panel dan Rencana Tindak Lanjut
+
+Sesi tanya-jawab showcase antartim dilaksanakan pada jadwal showcase kelas. Fokus yang saya siapkan untuk diskusi panel mencakup keterbatasan transferabilitas prompt ke bidang di luar psikologi/pendidikan, cara menjaga agar uji pengguna eksternal (`U01`/`U02`) benar-benar mengukur kemampuan verifikasi (bukan sekadar kelancaran teks AI), serta penyelarasan kolom matriks akhir antara `S-R02`, `P-R02`, dan `C-R01`. Seluruh pertanyaan dan saran yang muncul pada sesi kelas akan dicatat dan ditindaklanjuti pada `PR #67`.

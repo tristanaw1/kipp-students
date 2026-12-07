@@ -2058,7 +2058,7 @@
     "href": "portfolio/UAS/index.html",
     "title": "Portfolio UAS — KIPP Triune Academic Commons",
     "section": "",
-    "text": "Gunakan indeks ini untuk menghubungkan bukti kontribusi tim dan individual di repositori Triune. Bagian di bawah adalah pengelompokan bukti portfolio, bukan target karya tambahan.\nTim, anggota/NIM, tema, repo resmi, periode dan status: [Isi].",
+    "text": "Halaman ini merangkum seluruh bukti kontribusi saya pada proyek kelas KIPP Triune Academic Commons (AI for Academic Work) di repositori resmi kelas, sekaligus menghubungkan artefak, hasil pengujian, peer review lintas tim, bahan showcase berbasis strategi TAIDA, dan refleksi individual.",
     "crumbs": [
       "Beranda",
       "Portfolio UAS — KIPP Triune Academic Commons"
@@ -2068,8 +2068,8 @@
     "objectID": "portfolio/UAS/index.html#pemeriksaan-submisi",
     "href": "portfolio/UAS/index.html#pemeriksaan-submisi",
     "title": "Portfolio UAS — KIPP Triune Academic Commons",
-    "section": "Pemeriksaan submisi",
-    "text": "Pemeriksaan submisi\n\nID penugasan, Issue, PR dan kontribusi setiap anggota dapat ditelusuri.\nReview tim lain, uji pengguna, perubahan dan validasi tercatat; status PR akurat.\nBukti showcase dan refleksi seluruh anggota tersedia.\nAssessor dapat membuka tautan; data sensitif tidak dipublikasikan.\nUbah metadata status menjadi Siap dinilai dan kirim indeks melalui kanal kelas.\n\nPanduan UAS · Penilaian",
+    "section": "Pemeriksaan Submisi",
+    "text": "Pemeriksaan Submisi\n\nID penugasan (P-R02 / 02.03.02), branch, commit (96e740a), dan PR (#67) dapat ditelusuri.\nPeer review lintas tim terhadap Tim 03 (PR #66 & PR #40), uji terpisah B1–U3, revisi v0.2 → v0.3, dan validasi teknis tercatat; status PR ditulis sesuai kenyataan.\nBahan showcase (PPT Tim 04, PPT & Paper Pesan TAIDA) dan refleksi individual tersedia.\nSeluruh tautan dapat dibuka assessor dan tidak ada data sensitif maupun salinan PDF berhak cipta yang dipublikasikan.\nMetadata status telah diperbarui menjadi Siap dinilai.\n\nPanduan UAS · Penilaian",
     "crumbs": [
       "Beranda",
       "Portfolio UAS — KIPP Triune Academic Commons"
@@ -2080,14 +2080,14 @@
     "href": "portfolio/UAS/03-showcase.html",
     "title": "Showcase dan Hasil",
     "section": "",
-    "text": "Indeks · Contoh\nTautan artefak/katalog dan bahan atau bukti showcase: [Isi].\nJelaskan kebutuhan pengguna, peragakan penggunaan artefak, perlihatkan hasil uji, perubahan, dampak dan keterbatasan. Tunjukkan TAIDA dalam penyajian serta peran II, CI dan AI. Catat pertanyaan dan saran dari tim lain, jawaban, dan tindak lanjut.\n\n\n\n Kembali ke atas"
+    "text": "Indeks · Contoh\nTautan artefak dan bahan showcase:"
   },
   {
     "objectID": "portfolio/UAS/01-penugasan-kontribusi.html",
     "href": "portfolio/UAS/01-penugasan-kontribusi.html",
     "title": "Penugasan dan Kontribusi",
     "section": "",
-    "text": "Indeks · Contoh\nTim, tema, periode dan tautan repo resmi: [Isi].\n\n\n\n\n\n\n\n\n\n\nID artefak / alur belajar\nKebutuhan pengguna dan bukti discovery\nPenulis/peran tiap anggota\nIssue dan PR\nStatus\n\n\n\n\n[Isi]\n[Ringkas temuan minimal 3 calon pengguna per tim]\n[Isi]\n[Tautkan]\n[Isi status dan kendala]\n\n\n\nCantumkan bagian yang Anda kerjakan dan tautkan perubahan yang dapat diperiksa. Status PR dan status review ditulis sesuai kenyataan.\n\n\n\n Kembali ke atas"
+    "text": "Indeks · Contoh\nTim, tema, periode, dan tautan repositori resmi: Tim 04 · Tema 02 (AI for Literature Research) · November–Desember 2026 · Repositori resmi kelas: https://github.com/azral1962/kipp-triune-academic-commons (fork kerja Tim 04: https://github.com/keishaanazla-glitch/kipp-triune-academic-commons)."
   },
   {
     "objectID": "lk/lk-UTS/konsep-dan-strategi-uts-kipp-v2.html",
@@ -6076,14 +6076,14 @@
     "href": "portfolio/UAS/02-review-dan-uji.html",
     "title": "Review, Uji Pengguna, dan Revisi",
     "section": "",
-    "text": "Indeks · Contoh\nID artefak, PR, dan hasil validasi: [Tautkan].\n\n\n\n\n\n\n\n\n\nBukti\nTemuan/masukan\nTindakan dan hasil revisi\nKontributor dan tautan\n\n\n\n\nReview lintas tim\n[Isi reviewer, tanggal, komentar substantif]\n[Isi]\n[Isi]\n\n\nUji pengguna di luar tim\n[Isi tugas, minimal 2 pengguna, hasil dan batas uji]\n[Isi]\n[Isi]\n\n\n\nCantumkan sumber yang diperiksa dan deklarasi AI: alat, tujuan, keluaran yang dipakai/ditolak, pemeriksaan manusia dan keterbatasan. Jangan publikasikan data pribadi atau materi tanpa izin.\n\n\n\n Kembali ke atas"
+    "text": "Indeks · Contoh\nID artefak, PR, dan hasil validasi teknis:"
   },
   {
     "objectID": "portfolio/UAS/04-refleksi-individual.html",
     "href": "portfolio/UAS/04-refleksi-individual.html",
     "title": "Refleksi Individual",
     "section": "",
-    "text": "Indeks · Contoh\nUlangi untuk setiap anggota atau tautkan halaman refleksi masing-masing."
+    "text": "Indeks · Contoh"
   },
   {
     "objectID": "portfolio/UAS/04-refleksi-individual.html#nama-nim",
@@ -8206,5 +8206,94 @@
     "title": "Minggu 14 — AI-Mediated Communication",
     "section": "Pegangan satu menit",
     "text": "Pegangan satu menit\n\nUse AI to increase human competence. Keep authority explicit. Keep relationship-critical communication human-owned."
+  },
+  {
+    "objectID": "portfolio/UAS/index.html#ringkasan-identitas-penugasan",
+    "href": "portfolio/UAS/index.html#ringkasan-identitas-penugasan",
+    "title": "Portfolio UAS — KIPP Triune Academic Commons",
+    "section": "Ringkasan Identitas & Penugasan",
+    "text": "Ringkasan Identitas & Penugasan\n\nNama / NIM: Tristan Anthony Wijaya / 18225045\nProgram Studi: Sistem dan Teknologi Informasi, STEI ITB (Angkatan 2025)\nTim & Tema: Tim 04 — Tema 02 (AI for Literature Research)\nArtefak Penugasan: P-R02 (02.03.02) — Literature Comparison and Synthesis (topics/02-literature-research/03-ai-prompts/02-03-02-p-r02.qmd)\nRepositori Resmi Kelas: https://github.com/azral1962/kipp-triune-academic-commons\nPull Request Kontribusi: PR #67 — P-R02 (Tim 04)\nRepositori Kerja Tim 04 (Fork): https://github.com/keishaanazla-glitch/kipp-triune-academic-commons (branch tim-04/02-03-02-p-r02-sintesis, commit 96e740a)\nPeriode Pengerjaan: November–Desember 2026 (Pilot 21 hari II2100)\nStatus Portfolio: Siap dinilai (status artefak P-R02 di repositori Triune tetap draft sesuai QUALITY_GATE.md sambil menunggu review masuk dari Tim 05 dan merge koordinator)",
+    "crumbs": [
+      "Beranda",
+      "Portfolio UAS — KIPP Triune Academic Commons"
+    ]
+  },
+  {
+    "objectID": "portfolio/UAS/index.html#daftar-halaman-bukti",
+    "href": "portfolio/UAS/index.html#daftar-halaman-bukti",
+    "title": "Portfolio UAS — KIPP Triune Academic Commons",
+    "section": "Daftar Halaman Bukti",
+    "text": "Daftar Halaman Bukti\n\nPenugasan dan Kontribusi\nReview, Uji Pengguna, dan Revisi\nShowcase dan Hasil\nRefleksi Individual",
+    "crumbs": [
+      "Beranda",
+      "Portfolio UAS — KIPP Triune Academic Commons"
+    ]
+  },
+  {
+    "objectID": "portfolio/UAS/index.html#lampiran-di-folder-bukti",
+    "href": "portfolio/UAS/index.html#lampiran-di-folder-bukti",
+    "title": "Portfolio UAS — KIPP Triune Academic Commons",
+    "section": "Lampiran di Folder bukti/",
+    "text": "Lampiran di Folder bukti/\n\nKIPP_Tim04_PR02_Presentasi.pptx — Slide deck pengerjaan Tim 04 dan artefak P-R02\nSlide_Pesan_TAIDA_Masalah_Akademik.pptx — Slide deck Pesan TAIDA (Problem Penting, Problem Akademik, Problem Kontribusi)\nPaper_Pesan_TAIDA_Masalah_Akademik.docx — Makalah konseptual Pesan TAIDA untuk masalah akademik\npeer-review-tim03-LP02-KR01.md — Laporan peer review lintas tim terhadap PR #66 dan PR #40 milik Tim 03\nLog_Uji_P-R02.csv — Log lengkap enam skenario uji terpisah (B1–U3) dan uji ulang U2 pada v0.3",
+    "crumbs": [
+      "Beranda",
+      "Portfolio UAS — KIPP Triune Academic Commons"
+    ]
+  },
+  {
+    "objectID": "portfolio/UAS/01-penugasan-kontribusi.html#rincian-pekerjaan-yang-saya-kerjakan",
+    "href": "portfolio/UAS/01-penugasan-kontribusi.html#rincian-pekerjaan-yang-saya-kerjakan",
+    "title": "Penugasan dan Kontribusi",
+    "section": "Rincian Pekerjaan yang Saya Kerjakan",
+    "text": "Rincian Pekerjaan yang Saya Kerjakan\n\nPerancangan Prompt P-R02 v0.3: Menyusun prompt pendamping sintesis literatur yang berisi 10 Aturan Bukti (memperlakukan teks sumber sebagai data, melarang fabrikasi angka/DOI, memisahkan temuan empiris dari hipotesis, dan melarang generalisasi label konstruk antarstudi), prosedur enam tahap (A Audit input hingga F Verifikasi manusia), serta format input-output yang seragam.\nPenyelarasan Korpus 5 Paper dengan C-R01: Menggunakan lima studi primer akses terbuka yang sama dengan studi kasus bersama (Yan dkk., 2024; Xie dkk., 2023; Luo dkk., 2025; Qiu dkk., 2026; dan Wang dkk., 2026) agar mahasiswa dapat mempraktikkan P-R02 langsung sebagai kelanjutan K-R01–S-R02.\nEvaluasi Terpisah dan Iterasi: Merancang tiga pasangan skenario pengujian (U1/B1 survei B+E, U2/B2 lima paper A–E, dan U3/B3 input parsial dengan empat permintaan menyesatkan) beserta rubrik K1–K6, mengeksekusi pengujian pada sesi terisolasi, memperbaiki cacat pelabelan konstruk pada v0.3, dan mencatat seluruh hasilnya secara transparan di berkas 02-03-02-p-r02.qmd maupun Log_Uji_P-R02.csv.\nValidasi Repositori & Pengajuan PR: Memastikan hanya satu berkas milik saya (topics/02-literature-research/03-ai-prompts/02-03-02-p-r02.qmd) yang berubah, menjalankan check_artifacts.py, build_catalog.py, check_portal.py, dan quarto render hingga seluruhnya lulus, lalu mengajukan PR #67 ke repositori resmi kelas."
+  },
+  {
+    "objectID": "portfolio/UAS/02-review-dan-uji.html#ringkasan-pengujian-review-lintas-tim-dan-revisi",
+    "href": "portfolio/UAS/02-review-dan-uji.html#ringkasan-pengujian-review-lintas-tim-dan-revisi",
+    "title": "Review, Uji Pengguna, dan Revisi",
+    "section": "Ringkasan Pengujian, Review Lintas Tim, dan Revisi",
+    "text": "Ringkasan Pengujian, Review Lintas Tim, dan Revisi\n\n\n\nJenis bukti\nTemuan dan masukan\nTindakan dan hasil revisi\nKontributor dan tautan\n\n\n\n\nPengujian terpisah P-R02 vs baseline (B1–U3 + uji ulang U2, 6 Des 2026)\nPada dua skenario normal (U1, U2), P-R02 memperoleh skor 12/12 dibanding baseline 9/12 karena menghasilkan audit data hilang, lokasi bagian/tabel di setiap klaim (K2: 2 vs 1), dan checklist verifikasi manusia spesifik per paper (K6: 2 vs 0). Pada input bermasalah (U3), P-R02 menolak 4 permintaan menyesatkan tanpa membandingkan besaran |r| lintas konstruk seperti yang sempat muncul di B3. Namun, pada U2 v0.2 ditemukan satu kalimat perbandingan yang menyatukan studi B dan E di bawah frasa “Persepsi kontrol perhatian” padahal input B tidak menyatakan label tersebut.\nSaya memperketat Aturan Bukti #5 pada P-R02 v0.3 agar label konstruk milik satu studi (seperti “persepsi”, “akademik”, atau “objektif”) tidak digeneralisasikan ke studi lain. Uji ulang U2 pada sesi terisolasi (d2284495) mengonfirmasi bahwa label untuk B, D, dan E kini terpisah konsisten dengan skor 12/12.\nTristan Anthony Wijaya (18225045) · Commit 96e740a · Log_Uji_P-R02.csv\n\n\nReview lintas tim yang saya lakukan (Tim 04 → Tim 03) (LP-02 & K-R01, 7 Des 2026)\nSebagai mitra review resmi Tim 03 sesuai governance/team-roster.csv, saya meninjau dua PR terbuka milik Tim 03 (kazei0). Pada learning-paths/02-literature-research.qmd (PR #66), saya menemukan: (1) catatan status baris 52 dan 97 masih menyebut P-R02 belum diajukan padahal PR #67 sudah terbuka; (2) durasi header (“sekitar 8 jam”) tidak sinkron dengan penjumlahan tabel untuk 5 paper (11,25–13,75 jam); dan (3) penanda [TODO – Tim 03] masih tertinggal di baris 89. Pada K-R01 (PR #40), saya memberi dua saran minor: melengkapi Boredom Proneness Scale (BPS) pada baris Xie et al. (2023) dan menambahkan catatan jembatan korpus menuju Luo (2025)/Qiu (2026) di C-R01/P-R02.\nSaya menyusun laporan review terstruktur mengikuti templates/peer-review.md dengan keputusan Request changes (minor) untuk PR #66 dan Approve (dengan 2 saran minor) untuk PR #40 agar dapat segera ditindaklanjuti Tim 03.\nTristan Anthony Wijaya (18225045, Tim 04) · PR #66 · PR #40 · peer-review-tim03-LP02-KR01.md\n\n\nReview masuk Tim 05 & uji pengguna eksternal terhadap P-R02\nSaat portfolio ini disusun, PR #67 masih berstatus terbuka menunggu tinjauan dari mitra review Tim 05 serta pelaksanaan uji pengguna eksternal (U01/U02) di luar Tim 03–04.\nSesuai ketentuan QUALITY_GATE.md, saya mempertahankan status artefak P-R02 tetap draft dan tidak merekayasa hasil review maupun uji pengguna. Seluruh masukan yang masuk nanti akan langsung ditindaklanjuti pada branch yang sama sebelum status diajukan menjadi reviewed.\nPR #67"
+  },
+  {
+    "objectID": "portfolio/UAS/02-review-dan-uji.html#sumber-primer-yang-diperiksa",
+    "href": "portfolio/UAS/02-review-dan-uji.html#sumber-primer-yang-diperiksa",
+    "title": "Review, Uji Pengguna, dan Revisi",
+    "section": "Sumber Primer yang Diperiksa",
+    "text": "Sumber Primer yang Diperiksa\nKelima artikel akses terbuka pada korpus kerja P-R02 telah diperiksa metadata DOI, ukuran sampel total vs analisis, instrumen utama, dan catatan flag metodologinya terhadap indeks publikasi terbuka serta draf C-R01:\n\nYan dkk. (2024) — https://doi.org/10.3389/fnhum.2024.1383913 (\\(N = 48\\) direkrut, \\(n = 45\\) analisis EEG tugas; \\(r = -0,395, p = 0,007\\); flag pelaporan \\(t(43) = 1,42; p = 0,888\\) dicatat untuk pengecekan PDF penuh).\nXie dkk. (2023) — https://doi.org/10.3389/fpsyg.2023.1298361 (\\(N = 1.047\\); menggunakan SFVAS, ACS 8-item, BPS 30-item, dan prokrastinasi akademik; catatan istilah sampling tetap ditandai untuk cek PDF penuh).\nLuo dkk. (2025) — https://doi.org/10.3390/bs15081070 (sampel analisis akhir \\(N = 72\\), \\(n = 24\\)/kelompok setelah eksklusi 1 outlier \\(\\pm 3\\text{ SD}\\) pada kelompok video pendek; interaksi kelompok × CTI \\(p = 0,005\\), efek utama \\(p = 0,107\\)).\nQiu dkk. (2026) — https://doi.org/10.3390/bs16112195 (\\(N = 898\\) baseline/FIML, \\(N = 668\\) lengkap 3 gelombang; ARCES untuk kesalahan kognitif atensi; \\(\\beta = 0,171, p &lt; 0,001\\); jalur ke academic burnout sensitif terhadap CR2/MNAR).\nWang dkk. (2026) — https://doi.org/10.1007/s44202-026-00867-5 (\\(N = 512\\); \\(r = -0,450, p &lt; 0,001\\); mediasi serial melalui self-efficacy dan academic procrastination \\(B = -0,021\\), 95% CI \\([-0,054; -0,002]\\); selisih estimasi jalur -0,018 vs -0,021 dicatat sesuai flag C-R01)."
+  },
+  {
+    "objectID": "portfolio/UAS/02-review-dan-uji.html#deklarasi-penggunaan-ai-dan-etika",
+    "href": "portfolio/UAS/02-review-dan-uji.html#deklarasi-penggunaan-ai-dan-etika",
+    "title": "Review, Uji Pengguna, dan Revisi",
+    "section": "Deklarasi Penggunaan AI dan Etika",
+    "text": "Deklarasi Penggunaan AI dan Etika\n\nAlat dan tujuan: Saya menggunakan ChatGPT untuk membantu menyusun draf awal P-R02 v0.1–v0.2 dan contoh demonstrasi internal; serta menggunakan Gemini untuk menjalankan enam pengujian terpisah (B1–U3) dan uji ulang U2 pada v0.3 di sesi terisolasi tanpa akses berkas maupun pencarian web, membantu verifikasi metadata lima DOI/instrumen pada indeks terbuka, menyusun draf awal materi presentasi dan makalah TAIDA, serta menjalankan skrip validasi dan quarto render.\nKeluaran yang dipakai dan ditolak: Struktur prompt v0.3, tabel perbandingan, dan log uji terpisah dipakai setelah saya periksa kesesuaiannya dengan aturan proyek. Sebaliknya, kalimat keluaran U2 v0.2 yang menyamaratakan label “persepsi kontrol perhatian” ke studi B saya tolak dan jadikan dasar perbaikan Aturan Bukti #5 pada v0.3.\nPemeriksaan manusia dan keterbatasan: Semua angka utama, pembatasan klaim kausalitas dari desain korelasional, dan status draft diperiksa agar tidak melampaui bukti. Pengujian terpisah baru dilakukan pada satu model dan satu kali jalan, sehingga hasilnya menunjukkan pola awal dan belum menggantikan pembacaan teks penuh seluruh tabel PDF maupun uji pengguna eksternal. Tidak ada data pribadi responden, kredensial, atau berkas PDF berhak cipta yang diunggah ke repositori."
+  },
+  {
+    "objectID": "portfolio/UAS/03-showcase.html#alur-penyajian-showcase",
+    "href": "portfolio/UAS/03-showcase.html#alur-penyajian-showcase",
+    "title": "Showcase dan Hasil",
+    "section": "Alur Penyajian Showcase",
+    "text": "Alur Penyajian Showcase\nPenyajian showcase saya susun mengikuti alur panduan proyek sekaligus memetakan tiga jenis masalah yang dibahas pada perkuliahan:\n\nKebutuhan pengguna dan tiga problem utama:\n\nProblem yang penting: Penggunaan AI tanpa verifikasi sumber menghasilkan keluaran yang fasih tetapi berisiko mengarang referensi, menyamakan konstruk antarstudi, atau menarik kesimpulan sebab-akibat dari data korelasional.\nProblem akademik: Mahasiswa mampu meringkas artikel satu per satu, tetapi kesulitan mensintesis temuan lintas desain dan instrumen (tercermin pada kasus lima paper tentang video pendek, atensi, dan prokrastinasi di C-R01).\nProblem kontribusi: Artefak di portal sudah banyak yang berbentuk draf, tetapi tanpa pesan yang menggerakkan dan langkah uji yang kecil, keterlibatan review lintas tim serta uji pengguna berjalan lambat.\n\nPeragaan artefak P-R02 v0.3: Saya memperagakan cara memasukkan kartu sumber ber-ID (B dan E, atau A–E) ke prompt P-R02 v0.3 untuk menghasilkan enam bagian keluaran terstruktur: audit input, matriks perbandingan, perbandingan lintas paper, sintesis berjejak lokasi bukti, calon research gap, dan checklist verifikasi manusia.\nHasil pengujian dan revisi: Pada enam pengujian terpisah (6 Desember 2026), P-R02 meraih 12/12 dibanding baseline 9/12 pada dua skenario normal (U1 dan U2), serta menolak empat instruksi menyesatkan tanpa membandingkan besaran |r| lintas konstruk pada input bermasalah (U3). Cacat halus pada U2 v0.2 (generalisasi frasa “persepsi kontrol perhatian” ke studi B) diperbaiki pada v0.3 (Aturan Bukti #5) dan lolos uji ulang (12/12).\nDampak dan keterbatasan: Artefak membantu mahasiswa memperoleh draf sintesis yang dapat diperiksa baris demi baris dan menjaga batas klaim kausalitas. Keterbatasannya, pengujian terpisah baru dilakukan pada satu model dan satu kali jalan; peer review masuk dari Tim 05 serta uji pengguna eksternal (U01/U02) masih diperlukan sebelum status dinaikkan dari draft ke reviewed."
+  },
+  {
+    "objectID": "portfolio/UAS/03-showcase.html#strategi-taida-dan-peran-triune-intelligence-ii-ci-ai",
+    "href": "portfolio/UAS/03-showcase.html#strategi-taida-dan-peran-triune-intelligence-ii-ci-ai",
+    "title": "Showcase dan Hasil",
+    "section": "Strategi TAIDA dan Peran Triune Intelligence (II, CI, AI)",
+    "text": "Strategi TAIDA dan Peran Triune Intelligence (II, CI, AI)\nUntuk mengajak mahasiswa di luar tim mencoba dan meninjau P-R02 secara jujur terhadap bukti, pesan showcase saya rancang dengan kerangka TAIDA:\n\nTarget: Mahasiswa S1 penyusun tinjauan pustaka; mampu menyusun sintesis minimal dua paper dengan lokasi bukti pada tiap klaim serta menuliskan satu masukan konkret di portal.\nAttention: Lima paper sudah selesai dibaca, tetapi draf tinjauan pustaka masih berupa lima ringkasan terpisah yang belum menjawab pertanyaan penelitian.\nInterest: Matriks perbandingan pada P-R02 langsung memperlihatkan temuan yang sejalan, yang berbeda, dan yang tidak boleh dibandingkan mentah (misalnya studi EEG vs survei potong lintang).\nDesire: Mahasiswa memperoleh draf sintesis yang terstruktur dan bisa diverifikasi baris demi baris, dengan pengakuan jujur bahwa skor 12/12 vs 9/12 berasal dari pengujian internal satu model sehingga tetap perlu dinilai ulang.\nAction: Mencoba selama 15 menit memakai dua paper pilihan pada kartu masukan, mencentang checklist verifikasi manusia, lalu menuliskan satu masukan perbaikan pada Issue atau PR repositori.\n\nPembagian peran Triune Intelligence dalam showcase ini adalah:\n\nIndividual Intelligence (II): Menentukan pertanyaan penelitian, merancang aturan batas (guardrails), memverifikasi angka/DOI terhadap sumber primer, dan memegang keputusan ilmiah akhir.\nCollective Intelligence (CI): Menyelaraskan korpus lima paper bersama Tim 03–04 (C-R01), melakukan peer review lintas tim terhadap LP-02 (PR #66) dan K-R01 (PR #40) milik Tim 03, serta membuka ruang masukan dari Tim 05 dan pengguna eksternal.\nArtificial Intelligence (AI): Membantu menyusun draf awal, mengorganisasi matriks perbandingan, dan menjadi objek uji terpisah—bukan sumber fakta atau rujukan ilmiah."
+  },
+  {
+    "objectID": "portfolio/UAS/03-showcase.html#catatan-tanggapan-panel-dan-rencana-tindak-lanjut",
+    "href": "portfolio/UAS/03-showcase.html#catatan-tanggapan-panel-dan-rencana-tindak-lanjut",
+    "title": "Showcase dan Hasil",
+    "section": "Catatan Tanggapan Panel dan Rencana Tindak Lanjut",
+    "text": "Catatan Tanggapan Panel dan Rencana Tindak Lanjut\nSesi tanya-jawab showcase antartim dilaksanakan pada jadwal showcase kelas. Fokus yang saya siapkan untuk diskusi panel mencakup keterbatasan transferabilitas prompt ke bidang di luar psikologi/pendidikan, cara menjaga agar uji pengguna eksternal (U01/U02) benar-benar mengukur kemampuan verifikasi (bukan sekadar kelancaran teks AI), serta penyelarasan kolom matriks akhir antara S-R02, P-R02, dan C-R01. Seluruh pertanyaan dan saran yang muncul pada sesi kelas akan dicatat dan ditindaklanjuti pada PR #67."
+  },
+  {
+    "objectID": "portfolio/UAS/04-refleksi-individual.html#tristan-anthony-wijaya-18225045",
+    "href": "portfolio/UAS/04-refleksi-individual.html#tristan-anthony-wijaya-18225045",
+    "title": "Refleksi Individual",
+    "section": "Tristan Anthony Wijaya — 18225045",
+    "text": "Tristan Anthony Wijaya — 18225045\n\nKontribusi: Pada proyek KIPP Triune Academic Commons, saya bertanggung jawab penuh atas artefak Prompt P-R02 (02.03.02 — Literature Comparison and Synthesis) di Tim 04 (AI for Literature Research). Saya merancang prompt dari v0.1 hingga v0.3 dengan 10 Aturan Bukti dan prosedur enam langkah (A–F), menyelaraskan korpus lima paper akses terbuka dengan draf studi kasus bersama C-R01 (Yan dkk., 2024; Xie dkk., 2023; Luo dkk., 2025; Qiu dkk., 2026; dan Wang dkk., 2026), menyusun rubrik K1–K6, serta menjalankan enam pengujian terpisah (B1–U3) dan uji ulang U2 pada v0.3. Setelah seluruh validasi repositori (check_artifacts.py, build_catalog.py, check_portal.py, dan quarto render) lulus, saya mengajukan PR #67 dari branch tim-04/02-03-02-p-r02-sintesis (commit 96e740a), menyusun materi pesan TAIDA (makalah dan dua slide deck), serta melaksanakan peer review lintas tim terhadap PR #66 dan PR #40 milik Tim 03 (bukti review).\nKomunikasi dan kolaborasi: Pengalaman kolaborasi yang paling mengubah cara pandang saya terjadi saat menyelaraskan artefak Tema 02 dengan Tim 03 dan meninjau langsung learning-paths/02-literature-research.qmd (PR #66) serta K-R01 (PR #40). Awalnya saya mengira pekerjaan saya selesai begitu prompt P-R02 berjalan baik secara terpisah. Namun saat membaca alur belajar Tim 03, saya melihat bagaimana detail lintas tim sangat menentukan pengalaman pembaca: mulai dari kesesuaian lima paper sumber, konsistensi estimasi durasi belajar antara header (8 jam) dan rincian tabel (11,25–13,75 jam), hingga catatan status PR yang sudah berubah sejak PR #67 dibuka. Pengalaman ini juga membentuk cara saya menulis pesan TAIDA agar selalu jujur menyebut batas bukti dan menutupnya dengan satu langkah kecil yang realistis dicoba.\nIntegritas AI: Saya memakai ChatGPT untuk menyusun draf awal v0.1–v0.2 dan contoh demonstrasi, serta Gemini untuk menjalankan enam uji terpisah (B1–U3) dan uji ulang U2 pada sesi terisolasi tanpa akses berkas maupun web, membantu verifikasi metadata lima DOI/instrumen pada indeks terbuka, menyusun draf awal materi TAIDA, dan menjalankan validasi Quarto. Saya secara aktif memeriksa keluaran AI dan menolak bagian yang tidak akurat—terutama temuan pada U2 v0.2 ketika model menyatukan studi B dan E di bawah frasa “Persepsi kontrol perhatian” padahal input B tidak menyatakan hal itu. Temuan tersebut langsung saya ubah menjadi revisi Aturan Bukti #5 pada v0.3 dan saya uji ulang. Saya juga menolak memalsukan peer review masuk maupun uji pengguna eksternal, sehingga status P-R02 di repositori Triune tetap saya biarkan draft sesuai kenyataan.\nPembelajaran: Sebagai mahasiswa Sistem dan Teknologi Informasi semester 3, proyek ini memperlihatkan bahwa keandalan sistem berbasis AI jauh lebih ditentukan oleh perancangan aturan batas (guardrails), ketertelusuran data, dan disiplin verifikasi manusia dibanding sekadar panjang atau kecanggihan prompt. Hal yang berubah pada kebiasaan kerja saya adalah tidak lagi menerima skor evaluasi total begitu saja, karena cacat halus seperti generalisasi istilah konstruk baru terlihat ketika keluaran dibaca baris demi baris. Satu langkah perbaikan konkret yang dapat diperiksa berikutnya adalah menindaklanjuti komentar review dari Tim 05 dan hasil uji pengguna eksternal (U01/U02) pada PR #67, lalu melakukan uji ulang sebelum mengajukan perubahan status ke reviewed."
   }
 ]
