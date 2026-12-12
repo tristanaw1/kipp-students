@@ -58,9 +58,9 @@ Berdasarkan arahan perkuliahan dan kondisi repositori saat ini, pesan TAIDA dira
 
 ---
 
-## 5. Rencana Alur Penyajian Showcase 5 Menit
+## 5. Rencana Alur Penyajian Showcase 5 Menit (Sinkron 9 Slide Ringkas)
 
-1. **Menit 0:00–1:00 (Problem & Target):** Buka dengan 3 problem (AI tanpa verifikasi, sintesis literatur/atensi, artefak masih `draft`).
-2. **Menit 1:00–2:30 (Demo `P-R02 v0.3`):** Tunjukkan kartu input `B` & `E` → 6 bagian keluaran → titik wajib verifikasi manusia.
-3. **Menit 2:30–3:45 (Hasil Uji & Revisi):** Tampilkan `grafik-skor-uji-pr02.png` (`12/12` vs `9/12`) dan contoh cacat `U2 v0.2` yang memicu revisi Aturan Bukti #5 pada `v0.3`.
-4. **Menit 3:45–5:00 (II/CI/AI, Batas & Action):** Jelaskan pembagian peran II–CI–AI, nyatakan status jujur `draft` (menunggu review Tim 05 & `U01`/`U02`), lalu tutup dengan ajakan *Action* 15 menit.
+1. **Menit 0:00–0:55 (Slide 1–2 · Pembuka & Tiga Problem):** Nyatakan tesis inti (*menggerakkan kontribusi tanpa melebihi bukti*) dan petakan 3 problem dalam satu layar.
+2. **Menit 0:55–2:15 (Slide 3–4 · Kerangka TAIDA, Target & Attention):** Tunjukkan dua segmen target (`Tim 05` & mahasiswa luar Tim 03–04), tiga indikator berhasil, serta *hook* masalah lima ringkasan terpisah.
+3. **Menit 2:15–3:45 (Slide 5–6 · Interest, Desire & Pesan TAIDA):** Perlihatkan matriks `P-R02 v0.3` (`12/12` vs `9/12`), sebut batas 1 model + status `draft`, lalu bandingkan pesan pasif vs pesan TAIDA ~20 detik.
+4. **Menit 3:45–5:00 (Slide 7–9 · Arsitektur Triune, Action 15 Menit & Penutup):** Tampilkan batas peran II–CI–AI (`diagram-alur-pr02-taida-triune.png`), 6 cek kriteria pesan, dan tutup dengan aksi 15 menit menuju komentar di [PR #67](https://github.com/azral1962/kipp-triune-academic-commons/pull/67).

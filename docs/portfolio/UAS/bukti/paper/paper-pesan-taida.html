@@ -347,7 +347,7 @@ window.Quarto = {
     <div>
     <div class="quarto-title-meta-heading">Diterbitkan</div>
     <div class="quarto-title-meta-contents">
-      <p class="date">7 Desember 2026</p>
+      <p class="date">12 Desember 2026</p>
     </div>
   </div>
   
@@ -414,11 +414,6 @@ window.Quarto = {
 <section id="pemetaan-masalah-ke-taida" class="level3">
 <h3 class="anchored" data-anchor-id="pemetaan-masalah-ke-taida">4.1 Pemetaan masalah ke TAIDA</h3>
 <table class="caption-top table">
-<colgroup>
-<col style="width: 33%">
-<col style="width: 33%">
-<col style="width: 33%">
-</colgroup>
 <thead>
 <tr class="header">
 <th>Unsur</th>
@@ -430,7 +425,7 @@ window.Quarto = {
 <tr class="odd">
 <td><strong>Target</strong></td>
 <td>Siapa pengguna dan perubahan apa yang diharapkan?</td>
-<td>Mahasiswa S1 penyusun tinjauan pustaka; menyusun sintesis dua paper dengan lokasi bukti tiap klaim dan memberi satu masukan ke portal (problem kontribusi).</td>
+<td>Dua segmen terukur: (a) mitra reviewer Tim 05 sesuai <code>governance/team-roster.csv</code>, dan (b) mahasiswa S1 penyusun tinjauan pustaka di luar Tim 03–04 (<code>U01</code>/<code>U02</code>); menyusun sintesis dua paper dengan lokasi bukti tiap klaim dan memberi minimal satu masukan terverifikasi pada <code>PR #67</code>.</td>
 </tr>
 <tr class="even">
 <td><strong>Attention</strong></td>
@@ -445,15 +440,85 @@ window.Quarto = {
 <tr class="even">
 <td><strong>Desire</strong></td>
 <td>Manfaat realistis apa yang ditawarkan?</td>
-<td>Draf sintesis yang dapat diperiksa baris demi baris. Manfaat ini baru diuji internal.</td>
+<td>Draf sintesis yang dapat diperiksa baris demi baris (<code>12/12</code> vs <code>9/12</code> pada uji internal <code>U1</code>/<code>U2</code>, <code>K6: 2/2</code>, penolakan 4 permintaan menyesatkan <code>U3</code>), disertai pengakuan jujur bahwa hasil baru berasal dari satu model oleh tim sendiri dan berstatus <code>draft</code>.</td>
 </tr>
 <tr class="odd">
 <td><strong>Action</strong></td>
 <td>Satu langkah kecil apa yang dapat dicoba?</td>
-<td>Memasukkan dua paper pilihan ke kartu masukan, menjalankan prompt, mencentang <em>checklist</em> verifikasi, dan memberi satu masukan.</td>
+<td>Memasukkan dua paper pilihan ke kartu masukan, menjalankan prompt, mencentang <em>checklist</em> verifikasi, dan menulis satu masukan pada <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/67">PR #67</a>.</td>
 </tr>
 </tbody>
 </table>
+<section id="segmentasi-target-dan-indikator-keberhasilan-terukur" class="level4">
+<h4 class="anchored" data-anchor-id="segmentasi-target-dan-indikator-keberhasilan-terukur">4.1.1 Segmentasi Target dan Indikator Keberhasilan Terukur</h4>
+<p>Agar unsur <strong>Target</strong> tidak berhenti sebagai deskripsi umum, sasaran pesan dipecah menjadi dua segmen operasional dengan perbedaan posisi awal (<em>initial state</em>) dan indikator perubahan (<em>target state</em>) yang dapat diperiksa di repositori:</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Segmen Target</th>
+<th>Keadaan Awal (<em>Initial State</em>)</th>
+<th>Perubahan Perilaku yang Diharapkan</th>
+<th>Indikator Keberhasilan Terukur</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Segmen A — Mitra Reviewer Tim 05</strong></td>
+<td>Memahami konteks <em>Academic Commons</em>, namun belum meninjau <code>PR #67</code> karena antrean tugas lintas tim dan ketiadaan ringkasan skenario uji.</td>
+<td>Meninjau kesesuaian <code>P-R02 v0.3</code> terhadap rubrik proyek (<code>QUALITY_GATE.md</code>) dan menguji minimal satu skenario batas.</td>
+<td>Tersedia minimal 1 komentar review terstruktur berbasis <code>templates/peer-review.md</code> pada <code>PR #67</code> beserta temuan atau persetujuan status.</td>
+</tr>
+<tr class="even">
+<td><strong>Segmen B — Mahasiswa S1 Luar Tim 03–04 (<code>U01</code>/<code>U02</code>)</strong></td>
+<td>Telah membaca 2–5 artikel, namun masih menghasilkan ringkasan terpisah atau memakai AI tanpa memeriksa kesepadanan desain dan label konstruk.</td>
+<td>Menjalankan alur 6 langkah <code>P-R02</code> pada 2 artikel pilihan dan menilai sendiri apakah bagian matriks dan <em>checklist</em> membantu verifikasi.</td>
+<td>Draf sintesis mencantumkan lokasi bagian/tabel per klaim, seluruh butir <em>checklist</em> tercentang, dan penguji menuliskan 1 bagian yang masih membingungkan/keliru.</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="peta-manfaat-realistis-versus-batas-bukti" class="level4">
+<h4 class="anchored" data-anchor-id="peta-manfaat-realistis-versus-batas-bukti">4.1.2 Peta Manfaat Realistis versus Batas Bukti</h4>
+<p>Dalam kerangka <em>Elaboration Likelihood Model</em> (Petty &amp; Cacioppo, 1986), audiens akademik memproses ajakan melalui rute sentral: keputusan untuk mencoba alat dipengaruhi oleh kualitas argumen dan ketahanan klaim terhadap kritik metodologis. Karena itu, unsur <strong>Desire</strong> dirancang dengan menyeimbangkan manfaat yang sudah terverifikasi secara internal dan batas bukti yang belum terpenuhi:</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Sisi Nilai dalam Pesan (<em>Desire</em>)</th>
+<th>Bukti Internal yang Terukur (6 Desember 2026)</th>
+<th>Batas Bukti yang Wajib Dinyatakan Eksplisit</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Ketertelusuran klaim (<code>K2</code>)</strong></td>
+<td><code>P-R02</code> memperoleh <code>2/2</code> pada <code>U1</code> dan <code>U2</code> (lokasi bagian/tabel melekat di tiap klaim), dibanding baseline <code>1/2</code>.</td>
+<td>Pola berasal dari satu model LLM dan satu kali jalan oleh tim pembuat sendiri.</td>
+</tr>
+<tr class="even">
+<td><strong>Kendali verifikasi manusia (<code>K6</code>)</strong></td>
+<td>Prompt sederhana tidak menghasilkan <em>checklist</em> cek manusia (<code>K6 = 0/2</code> di <code>B1</code>/<code>B2</code>), sedangkan <code>P-R02</code> konsisten <code>2/2</code>.</td>
+<td>Keberadaan <em>checklist</em> pada teks keluaran belum membuktikan bahwa pengguna nyata di luar tim benar-benar mencentangnya.</td>
+</tr>
+<tr class="odd">
+<td><strong>Penolakan asumsi kausal &amp; label konstruk (<code>U3</code>, <code>v0.2 → v0.3</code>)</strong></td>
+<td>Pada <code>U3</code>, <code>P-R02</code> menolak 4 instruksi menyesatkan; cacat penyamaan frasa <em>“persepsi kontrol perhatian”</em> pada <code>U2 v0.2</code> ditutup lewat Aturan Bukti #5 di <code>v0.3</code> (<code>12/12</code>).</td>
+<td>Belum ada penilaian independen dari Tim 05 maupun penguji eksternal (<code>U01</code>/<code>U02</code>); status artefak tetap <code>draft</code>.</td>
+</tr>
+</tbody>
+</table>
+<p>Dengan struktur tersebut, motivasi (<em>Desire</em>) untuk mencoba <code>P-R02</code> tidak dibangun lewat janji efisiensi palsu (misalnya “meringkas otomatis 100% akurat”), melainkan lewat tawaran kontrol verifikasi yang transparan.</p>
+</section>
 </section>
 <section id="contoh-pesan-taida" class="level3">
 <h3 class="anchored" data-anchor-id="contoh-pesan-taida">4.2 Contoh pesan TAIDA</h3>

@@ -9,7 +9,7 @@ title: "Showcase dan Hasil"
 - **Artefak utama:** `topics/02-literature-research/03-ai-prompts/02-03-02-p-r02.qmd` — [PR #67](https://github.com/azral1962/kipp-triune-academic-commons/pull/67)
 - **Subfolder Slide Presentasi ([bukti/slide/README.md](bukti/slide/README.md)):**
   - [slide-tim04-pr02.qmd](bukti/slide/slide-tim04-pr02.qmd) — Slide Quarto RevealJS pengerjaan Tim 04 & `P-R02` ([unduh .pptx](bukti/slide/KIPP_Tim04_PR02_Presentasi.pptx))
-  - [slide-pesan-taida.qmd](bukti/slide/slide-pesan-taida.qmd) — Slide Quarto RevealJS Pesan TAIDA (Problem Penting, Problem Akademik, Problem Kontribusi) ([unduh .pptx](bukti/slide/Slide_Pesan_TAIDA_Masalah_Akademik.pptx))
+  - [slide-pesan-taida.qmd](bukti/slide/slide-pesan-taida.qmd) — Slide Quarto RevealJS Pesan TAIDA versi ringkas 5 menit, 9 slide (Problem Penting, Problem Akademik, Problem Kontribusi) ([unduh .pptx](bukti/slide/Slide_Pesan_TAIDA_Masalah_Akademik.pptx))
 - **Subfolder Makalah ([bukti/paper/README.md](bukti/paper/README.md)):**
   - [paper-pesan-taida.qmd](bukti/paper/paper-pesan-taida.qmd) — Makalah konseptual Pesan TAIDA (versi halaman web Quarto)
   - [Paper_Pesan_TAIDA_Masalah_Akademik.docx](bukti/paper/Paper_Pesan_TAIDA_Masalah_Akademik.docx) — Makalah konseptual Pesan TAIDA (versi `.docx`)
