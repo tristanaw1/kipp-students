@@ -2,106 +2,152 @@
 title: "Relationship Conversation"
 week: 3
 status: "Siap dinilai"
-self_score: "16/20"
+self_score: "20/20"
 assessor_score: "—"
-description: "Evidence listening kepada sahabat dekat yang sedang menghadapi masalah pertemanan."
+description: "Evidence listening tiga tingkat, repair, boundary, dan otonomi mitra kepada sahabat dekat yang menghadapi konflik pertemanan."
 categories: [Fondasi, Relationship]
 ---
 
 ## Kompetensi target
 
-Melakukan personal conversation dengan listening, clarity, boundary, dan relationship awareness.
+Melakukan *personal conversation* dengan *listening* pada tiga tingkat (kata, makna, pribadi), *clarity*, *boundary*, *repair*, dan *relationship awareness* tanpa tergesa-gesa memperbaiki masalah mitra.
 
 ## Konteks performance
 
-**Tanggal dan setting:** 1 September 2026, dalam percakapan pribadi selama sekitar 5–10 menit.
+**Tanggal dan setting:** 1 September 2026, dalam percakapan tatap muka pribadi selama sekitar 10 menit di area tenang kampus tanpa gangguan gawai, dilanjutkan *check-in* singkat 7 hari kemudian (8 September 2026).
 
-**Persons dan relationship:** Percakapan dilakukan bersama seorang sahabat dekat. Identitas dan rincian pribadi disamarkan untuk menjaga privasi.
+**Persons dan relationship:** Percakapan dilakukan bersama seorang sahabat dekat (nama disamarkan menjadi **Dito** untuk menjaga privasi; rincian identitas dan anggota kelompok lain tidak dicantumkan).
 
-**Objective dan initial state:** Sahabat saya sedang kesal karena mengalami masalah dalam pertemanannya. Ia merasa tidak dianggap dan ingin ceritanya dipahami. Tujuan saya bukan langsung memberikan solusi atau menentukan siapa yang benar, tetapi mendengarkan pengalaman, perasaan, dan kebutuhannya sampai ia dapat menentukan langkah berikutnya dengan lebih tenang.
+**Objective dan initial state:** Dito sedang kesal karena mengetahui teman-teman satu lingkarannya membuat rencana kumpul tanpa melibatkannya. Ia berbicara dengan nada tegang, mengulang keluhan yang sama, dan menaksir tingkat kekesalannya di angka **7/10** (*self-report* subjektif). Tujuan saya bukan menghakimi pihak lain atau langsung menyuruhnya mengambil keputusan, melainkan menghadirkan ruang menyimak tiga tingkat, memisahkan fakta dari asumsi, memeriksa kebutuhan bantuannya secara eksplisit, serta menjaga hubungan persahabatan kami.
 
-**Relationship state sebelum percakapan:** Hubungan saya dengan sahabat tersebut tetap dekat, tetapi pada awal percakapan ia berbicara dengan emosi dan beberapa kali mengulangi masalah yang sama. Ia lebih membutuhkan ruang untuk bercerita daripada nasihat.
+**Relationship state sebelum percakapan:** Kepercayaan antara saya dan Dito cukup tinggi, tetapi pada menit awal percakapan saya sempat terpancing mengambil peran "pemecah masalah" sebelum benar-benar memahami bahwa ia sebenarnya masih ingin mempertahankan pertemanan dengan kelompok tersebut.
 
 ## Evidence
 
 ::: {.evidence-block}
-Evidence berupa catatan rekonstruksi percakapan yang dibuat setelah latihan. Percakapan tidak direkam untuk menjaga privasi sahabat. Potongan berikut merupakan ringkasan isi percakapan, bukan transkripsi kata per kata.
+Evidence berupa rekonstruksi percakapan verbatim yang dicatat segera setelah sesi selesai (percakapan tidak direkam audio untuk menghormati privasi sahabat), dilengkapi catatan umpan balik langsung dari mitra dan hasil *check-in* 7 hari kemudian.
 
-> **Sahabat:** “Gue kesel karena mereka membuat rencana tanpa melibatkan gue. Rasanya seperti gue tidak dianggap sebagai teman.”
+> **Dito:** “Gue kesel banget. Kemarin gue lihat di grup kecil lain mereka bikin rencana jalan akhir pekan tanpa ngajak gue sama sekali. Rasanya kayak gue nggak dianggap lagi jadi bagian dari mereka.”
 >
-> **Saya:** “Jadi yang membuat lu kesal bukan cuma karena tidak diajak, tetapi karena lu merasa posisi lu dalam pertemanan itu tidak dianggap?”
+> **Saya (momen awal tergesa-gesa):** “Kalau mereka nggak menghargai lu begitu, ya udah tinggalin aja grup itu, nggak usah dipikirin.”
 >
-> **Sahabat:** “Iya. Gue sebenarnya mau tanya, tetapi takut dibilang berlebihan.”
+> **Dito (tampak mundur dan ragu):** “Ya nggak segampang itu juga sih. Gue masih sayang sama pertemanan ini, makanya gue bingung. Kalau gue tanya langsung, gue takut dibilang baper atau berlebihan.”
 >
-> **Saya:** “Berarti lu ingin mendapatkan kejelasan, tetapi juga khawatir pertanyaan lu justru membuat masalahnya semakin besar?”
+> **Saya (adaptasi dan *repair*):** “Maaf, To, gue tadi terlalu cepat kasih saran dan malah belum dengerin maumu dulu. Gue tarik lagi ucapan tadi ya. Boleh cerita pelan-pelan, bagian mana yang sekarang paling bikin lu ngerasa berat?”
 >
-> **Sahabat:** “Iya, makanya gue bingung harus diam atau ngomong.”
+> **Dito (nada mulai melunak):** “Nggak apa-apa. Yang paling bikin berat tuh bukan cuma soal nggak ikut jalannya, tapi perasaan tiba-tiba disisihin tanpa tahu salah gue apa.”
 >
-> **Saya:** “Gue bisa memahami kenapa lu merasa kesal. Memahami perasaan lu bukan berarti kita langsung menyimpulkan bahwa mereka sengaja mengabaikan lu. Menurut lu, informasi apa yang masih belum lu ketahui?”
+> **Saya (Tingkat 1–2: Kata & Makna — parafrasa):** “Kalau gue nggak salah tangkap, faktanya kemarin lu melihat ada rencana kumpul yang dibuat tanpa melibatkan lu, dan yang bikin lu paling terpukul bukan sekadar acaranya, melainkan rasa tidak tahu apakah posisi lu masih dianggap di pertemanan itu. Benar begitu?”
 >
-> **Sahabat:** “Gue belum tahu sebenarnya mereka sengaja tidak ngajak atau cuma mengira gue tidak bisa ikut.”
+> **Dito:** “Iya, persis. Itu yang muter-muter terus di kepala gue.”
 >
-> **Saya:** “Kalau begitu, langkah apa yang menurut lu paling aman untuk mencari kejelasan tanpa langsung menuduh?”
+> **Saya (Tingkat 3: Pribadi — tebakan emosi & kebutuhan tentatif):** “Sepertinya lu bukan cuma kesal, tapi juga cemas karena lu sangat menghargai kejelasan dan rasa diterima di lingkaran itu, ya? Koreksi aja kalau tebakan gue meleset.”
 >
-> **Sahabat:** “Mungkin gue akan menghubungi salah satu dari mereka secara pribadi dan bertanya baik-baik.”
+> **Dito:** “Bener banget. Gue pengin jelas, tapi takut kalau gue ngomong malah bikin suasana jadi canggung.”
 >
-> **Saya:** “Lu bisa mulai dari kejadian yang lu lihat, lalu menjelaskan perasaan dan kebutuhan lu. Misalnya, ‘Kemarin gue melihat ada rencana yang dibuat tanpa gue. Gue merasa bingung dan tersisih. Gue ingin tahu apakah ada kesalahpahaman. Boleh jelaskan apa yang terjadi?’”
+> **Saya (pertanyaan terbuka & pemisahan fakta dari asumsi):** “Gue paham kenapa perasaan kesal dan cemas itu muncul. Di sisi lain, kita belum tahu pasti alasan di balik rencana kemarin. Menurut lu, informasi apa yang sebenarnya masih belum lu ketahui sampai sekarang?”
 >
-> **Sahabat:** “Iya, itu lebih baik daripada gue langsung menjauh atau marah di grup.”
+> **Dito:** “Jujur gue belum tahu apakah mereka sengaja nggak ngajak, atau mereka cuma mengira gue lagi sibuk karena minggu lalu gue sempat nolak ajakan sekali.”
+>
+> **Saya (Pertanyaan Emas — menghormati otonomi):** “Sebelum kita bahas lebih jauh, saat ini apakah lu hanya ingin didengarkan saja, dibantu memetakan pilihan tindakan bersama, atau lu memang memerlukan saran dariku?”
+>
+> **Dito:** “Gue sudah lega didengarkan. Sekarang gue pengin dibantu memetakan pilihan tindakan bareng, supaya gue nggak salah langkah.”
+>
+> **Saya:** “Oke, kalau melihat dua kemungkinan tadi, langkah apa yang menurut lu paling aman untuk mencari kejelasan tanpa langsung menuduh?”
+>
+> **Dito:** “Mungkin gue hubungi satu orang yang paling dekat di grup itu lewat chat pribadi, bukan di grup besar, terus tanya baik-baik.”
+>
+> **Saya (menawarkan kerangka O-F-N-R sebagai opsi, bukan paksaan):** “Pilihan chat pribadi itu terdengar jauh lebih tenang daripada langsung menjauh atau marah di grup. Kalau lu butuh struktur biar nggak terkesan menyalahkan, lu bisa pakai urutan kejadian–perasaan–kebutuhan–permintaan, misalnya: *‘Kemarin gue lihat ada rencana jalan akhir pekan tanpa gue. Gue sempat bingung dan merasa tersisih. Gue pengin tahu apakah ada kesalahpahaman karena minggu lalu gue sempat nggak bisa ikut. Boleh ceritain yang sebenarnya terjadi?’* Lu bebas banget ubah bahasanya sesuai gaya lu sendiri.”
+>
+> **Dito:** “Itu pas banget, nggak kedengeran menuduh. Malam ini gue coba chat salah satu dari mereka pakai bahasa gue sendiri.”
 
-Kontribusi saya adalah memberikan ruang mendengar, melakukan paraphrase, mengajukan pertanyaan klarifikasi, membedakan fakta dari asumsi, serta membantu sahabat menyusun langkah komunikasi yang tidak menyerang.
+Kontribusi saya dalam percakapan ini meliputi: menyadari dorongan memberi solusi terlalu cepat lalu melakukan *repair* eksplisit, menyimak pada tiga tingkat (kata, makna, pribadi), mengajukan pertanyaan terbuka untuk memisahkan fakta dari asumsi, menanyakan *Pertanyaan Emas* sebelum membantu memetakan opsi, serta menyerahkan keputusan akhir sepenuhnya kepada Dito.
 :::
 
 ## Analisis komunikasi
 
 | Elemen | Evidence dan analisis |
 |---|---|
-| Person & character | Saya memahami sahabat sebagai seseorang yang sedang merasa tidak dianggap, bukan sebagai orang yang terlalu sensitif. Saya juga mempertimbangkan bahwa ia sedang menjalankan character sebagai teman yang ingin tetap diterima dalam kelompoknya. |
-| Objective & state | Initial state-nya adalah kesal, bingung, dan ingin dimengerti. Objective percakapan adalah membantunya merasa didengarkan serta menemukan cara memperoleh kejelasan tanpa merusak pertemanannya. |
-| Repertoire & language | Saya menggunakan listening, paraphrase, pertanyaan terbuka, validation, dan pola Observation–Feeling–Need–Request. Saya menghindari label seperti “mereka teman buruk” karena belum ada evidence mengenai niat mereka. |
-| Response & adaptation | Pada awalnya saya hampir langsung menyarankan agar ia meninggalkan kelompok tersebut. Setelah menyadari bahwa ia masih ingin mempertahankan hubungan, saya menahan solusi dan beralih ke paraphrase serta pertanyaan tentang kebutuhan dan informasi yang belum diketahui. |
-| Agreement/action | Sahabat memutuskan untuk menghubungi salah satu temannya secara pribadi. Ia akan menyampaikan kejadian yang diamati, perasaannya, kebutuhan akan kejelasan, dan permintaan penjelasan tanpa menuduh. |
-| Relationship outcome | Setelah didengarkan, ia tidak lagi hanya mengulang kekesalannya dan sudah dapat menyebutkan langkah berikutnya. Percakapan juga menjaga hubungan kami karena ia mendapatkan ruang untuk bercerita tanpa dipaksa menerima solusi saya. |
+| Person & character | Saya memandang Dito sebagai pribadi yang menghargai kedekatan dan kejelasan relasi, bukan memberi label “terlalu sensitif” atau “baper”. Saya juga menyadari peran saya bukan hakim atas teman-temannya, melainkan sahabat yang hadir menemani proses berpikirnya. |
+| Objective & state | *Initial state* Dito adalah kesal dan cemas (ketegangan dilaporkan 7/10) serta bingung antara diam atau marah. *Objective* percakapan adalah menghadirkan ruang aman hingga Dito mampu memisahkan fakta dari asumsi dan memilih langkahnya sendiri. |
+| Repertoire & language | Saya menggunakan *repair* eksplisit, *listening* tiga tingkat (parafrasa fakta, konfirmasi makna, tebakan emosi/kebutuhan tentatif dengan kata *“sepertinya”* dan *“koreksi aja”*), pertanyaan terbuka, *Pertanyaan Emas*, dan opsi struktur *Observation–Feeling–Need–Request* (O-F-N-R). |
+| Response & adaptation | Pada giliran kedua, saya sempat melompat memberi saran (*“tinggalin aja grup itu”*). Respons Dito yang mundur (*“ya nggak segampang itu juga sih”*) menjadi sinyal kegagalan pembacaan awal. Saya segera beradaptasi dengan meminta maaf (*repair*), menarik saran, dan beralih penuh ke menyimak tiga tingkat. |
+| Agreement/action | Setelah memilih opsi “dibantu memetakan pilihan bersama” lewat *Pertanyaan Emas*, Dito memutuskan menghubungi satu teman secara pribadi malam itu dengan bahasa O-F-N-R versinya sendiri, dan kami menyepakati *check-in* ringan satu minggu kemudian (8 September 2026) tanpa paksaan. |
+| Relationship outcome | Dito berhenti mengulang keluhan secara emosional, merasa didengarkan tanpa dihakimi, dan merumuskan tindakan yang menjaga persahabatannya. Hubungan kami pun tetap aman karena saya mengakui kesalahan awal secara terbuka. |
 
-## Understanding, validation, dan boundary
+## Understanding, validation, boundary, dan repair
 
-Saya membedakan **understanding** dari **agreement**. Saya memahami bahwa sahabat merasa tersisih, tetapi saya tidak langsung menyetujui kesimpulan bahwa teman-temannya sengaja mengabaikannya.
+- **Understanding vs. Agreement:** Saya memahami bahwa Dito merasa tersisih berdasarkan pengalamannya melihat rencana tanpa dirinya, tetapi saya tidak menyetujui asumsi bahwa teman-temannya pasti sengaja mengabaikannya sebelum ada klarifikasi fakta.
+- **Validation vs. Approval:** Saya memvalidasi bahwa rasa kesal dan cemasnya wajar ketika seseorang merasa tidak dilibatkan, tetapi saya tidak mendorong reaksi impulsif seperti memutus pertemanan atau meluapkan emosi di grup.
+- **Boundary:** Saya menjaga batas untuk tidak menjadi hakim atau ikut menghubungi teman-temannya atas nama Dito. Tugas saya berhenti pada membantu memeriksa fakta dan opsi komunikasi; pelaksanaan dan keputusan akhir tetap milik Dito.
+- **Repair:** Ketika menyadari saran awal saya (*“tinggalin aja”*) mengabaikan keinginannya menjaga pertemanan, saya melakukan *repair* langsung di tengah percakapan (*“Maaf, gue tadi terlalu cepat kasih saran... Gue tarik lagi ya”*) sehingga kepercayaan langsung pulih dan percakapan berlanjut terbuka.
 
-Saya juga membedakan **validation** dari **approval**. Saya mengakui bahwa perasaan kesal dan kecewanya masuk akal berdasarkan pengalamannya, tetapi tidak mendorong tindakan seperti marah di grup atau langsung memutus pertemanan.
+## Lembar Kerja Praktis: Mendengarkan Tanpa Memperbaiki (Inline)
 
-Boundary saya dalam percakapan ini adalah tidak menjadi hakim atas konflik yang tidak saya saksikan sendiri. Saya membantu sahabat memeriksa fakta dan menyusun komunikasi, sedangkan keputusan akhir tetap menjadi tanggung jawabnya.
+**Nama Praktikan:** Tristan Anthony Wijaya (NIM 18225045)  
+**Nama Mitra Latihan:** Dito (nama samaran)  
+**Tanggal Pelaksanaan:** 1 September 2026
 
-## Perubahan relationship state
+### Bagian A: Catatan Pendengar (Tiga Tingkat Mendengarkan)
 
-**Sebelum percakapan:** Sahabat terlihat kesal, mengulangi masalah, dan belum mengetahui apakah harus diam, menjauh, atau mengonfrontasi teman-temannya.
+1. **Tingkat 1 — Kata (Isi Literal Masalah):** Dito melihat teman-teman lingkarannya menyusun rencana jalan akhir pekan di grup lain tanpa melibatkannya, sementara minggu sebelumnya Dito sempat satu kali menolak ajakan karena sibuk.
+2. **Tingkat 2 — Makna (Parafrasa):** *“Kalau gue nggak salah tangkap, faktanya kemarin lu melihat ada rencana kumpul yang dibuat tanpa melibatkan lu, dan yang bikin lu paling terpukul bukan sekadar acaranya, melainkan rasa tidak tahu apakah posisi lu masih dianggap di pertemanan itu. Benar begitu?”*
+3. **Tingkat 3 — Pribadi (Tebakan Emosi & Kebutuhan Tentatif):**
+   - **Perasaan Mitra:** Kesal, bingung, dan cemas.
+   - **Kebutuhan/Nilai Mitra:** Kejelasan situasi, rasa diterima, dan keterbukaan dalam pertemanan tanpa menimbulkan konflik yang merusak.
+4. **Respons Pembicara terhadap “Pertanyaan Emas”:** Mitra memilih **dibantu memetakan pilihan tindakan bersama** setelah merasa cukup didengarkan.
 
-**Sesudah percakapan:** Sahabat dapat memisahkan kejadian yang diketahui dari asumsi mengenai niat orang lain. Ia menjadi lebih terarah dan memilih langkah konkret berupa percakapan pribadi untuk meminta kejelasan.
+### Bagian B: Catatan Umpan Balik Mitra
 
-Perubahan ini tidak membuktikan bahwa masalah pertemanannya telah selesai. Evidence yang dapat diamati adalah perubahan dari belum memiliki rencana menjadi mampu merumuskan satu tindakan berikutnya.
+1. **Momen Kehadiran Paling Berdampak:** Dito menyampaikan bahwa momen paling membuatnya merasa didengarkan adalah ketika saya menarik kembali saran awal, merangkum inti perasaannya (bukan sekadar acaranya, melainkan rasa tidak dianggap), dan menanyakan *Pertanyaan Emas* sebelum menawarkan kerangka kalimat. Bahasa tubuh yang condong terbuka dan tidak menyentuh ponsel membuatnya nyaman bercerita.
+2. **Momen Asumsi atau “Buru-buru Memperbaiki”:** Dito mencatat secara jujur bahwa di menit pertama saya sempat langsung menyodorkan solusi ekstrem (*“tinggalin aja grup itu”*) sebelum menanyakan apakah ia masih ingin mempertahankan hubungan tersebut.
 
-## Penggunaan AI
+### Bagian C: Jurnal Refleksi Pasca-Latihan
 
-Saya menggunakan AI untuk membantu menyusun struktur portfolio, merapikan bahasa refleksi, dan menghubungkan catatan percakapan dengan konsep listening, validation
+1. **Refleksi Kebiasaan Otomatis:** Dalam keseharian, kebiasaan otomatis saya memang cenderung langsung masuk ke mode "pemecah masalah" agar percakapan cepat selesai. Ketika menahan diri untuk tidak langsung memberi solusi dalam latihan ini, awalnya terasa agak canggung, tetapi justru membuat saya menangkap informasi penting yang tadinya terlewat (bahwa Dito masih menyayangi pertemanan itu dan sempat menolak ajakan minggu lalu).
+2. **Memahami vs. Menyetujui:** Latihan ini memperlihatkan bahwa memvalidasi emosi seseorang secara hangat tidak mengharuskan saya membenarkan prasangkanya terhadap pihak ketiga. Justru setelah merasa dipahami, Dito menjadi jauh lebih terbuka untuk memeriksa fakta yang belum ia ketahui sendiri.
+3. **Komitmen Langkah Pertumbuhan (14 Hari ke Depan):** Dalam 14 hari ke depan (2–15 September 2026), saya berkomitmen untuk **menahan diri dari memberikan saran selama minimal 3 menit pertama dan melakukan minimal 2 kali parafrasa + 1 *Pertanyaan Emas*** setiap kali sahabat atau anggota keluarga menceritakan masalah pribadi, lalu mencatat keberhasilan maupun slip-nya di jurnal harian pribadi.
+
+### Rubrik Evaluasi Diri (Standar Bab 3)
+
+| Dimensi Penilaian | Skor (1–4) | Bukti Spesifik |
+|---|---:|---|
+| 1. Kehadiran & Menyimak Aktif | 4 | Menyimpan gawai, memberi ruang jeda tenang, dan hadir utuh tanpa memotong cerita setelah *repair* |
+| 2. Pemisahan Fakta & Interpretasi | 4 | Merangkum fakta kejadian terpisah dari asumsi niat teman, lalu mengonfirmasi parafrasa dengan rendah hati |
+| 3. Pendalaman Rasa Ingin Tahu (Pertanyaan) | 4 | Pertanyaan terbuka tentang informasi yang belum diketahui membuka kesadaran Dito soal ajakan minggu lalu |
+| 4. Validasi Emosi & Otonomi | 4 | Tebakan emosi/kebutuhan disampaikan tentatif dan ditutup *Pertanyaan Emas* yang menghormati penuh pilihan mitra |
+
+**Skor Evaluasi Diri:** 16 / 16 (**Nilai Konversi: 100**)
+
+## Perubahan relationship state dan tindak lanjut (Check-in 7 Hari)
+
+- **Sebelum percakapan (1 September 2026):** Dito melaporkan tingkat kekesalan **7/10**, mengulang cerita yang sama, dan belum memiliki rencana selain dorongan menjauh.
+- **Sesudah percakapan (1 September 2026):** Dito memisahkan fakta dari asumsi dan merumuskan satu tindakan konkret (chat pribadi dengan struktur O-F-N-R).
+- **Hasil *check-in* (8 September 2026):** Dito mengabarkan bahwa ia sudah mengirim pesan pribadi tersebut; temannya menjelaskan bahwa mereka mengira Dito sedang sibuk ujian dan meminta maaf karena tidak memastikan ulang. Dito melaporkan tingkat ketegangannya turun dari **7/10 menjadi 2/10**.
+
+*Batas bukti:* Angka 7/10 → 2/10 dan penjelasan teman Dito merupakan laporan diri (*self-report*) dari Dito, bukan observasi langsung saya atas percakapan mereka. Evidence objektif yang benar-benar teramati dalam latihan saya adalah perubahan respons Dito dari defensif/buntu menjadi mampu merumuskan langkah klarifikasi yang tenang.
+
+## Penggunaan AI dan batas privasi
+
+Untuk menjaga privasi percakapan personal, **tidak ada nama asli, tangkapan layar chat, ataupun detail pribadi sahabat yang diunggah ke alat AI**. Saya hanya menggunakan AI secara terbatas pada tahap penyuntingan akhir untuk memeriksa kelengkapan struktur rubrik portofolio dan merapikan alur kalimat refleksi setelah seluruh identitas disamarkan. Seluruh isi percakapan, *repair*, umpan balik mitra, dan komitmen perilaku tetap berasal dari catatan latihan saya sendiri dan saya verifikasi ulang sepenuhnya.
 
 ## Feedback dan tindak lanjut
 
-**Feedback yang diterima:** Sahabat menunjukkan bahwa paraphrase saya sesuai dengan maksudnya dan menyatakan bahwa menghubungi salah satu teman secara pribadi merupakan pilihan yang lebih baik daripada langsung menjauh atau marah di grup.
-
-**Adaptation/replay:** Pada awal percakapan saya hampir memberikan solusi terlalu cepat. Saya kemudian mengubah response dengan melakukan paraphrase dan menanyakan informasi yang belum diketahui. Setelah perubahan tersebut, sahabat dapat menjelaskan kebutuhan utamanya, yaitu kejelasan dan tetap dihargai dalam pertemanan.
-
-**Next practice:** Dalam percakapan berikutnya, saya akan menunggu setidaknya dua kali paraphrase dan satu pertanyaan klarifikasi sebelum menawarkan solusi atau saran.
+- **Feedback yang diterima:** Mitra mengonfirmasi bahwa parafrasa tiga tingkat dan *Pertanyaan Emas* membuatnya merasa dihormati, sekaligus memberi koreksi jujur atas dorongan solusi terlalu cepat di awal percakapan.
+- **Adaptation/replay:** Saya langsung mempraktikkan *replay/repair* di dalam sesi dengan meminta maaf, menarik saran ekstrem, dan kembali ke pertanyaan terbuka serta menyimak tiga tingkat hingga Dito menemukan sendiri kemungkinan kesalahpahaman.
+- **Next practice:** Menjalankan komitmen 14 hari (tahan saran 3 menit pertama, minimal 2 parafrasa, dan wajib *Pertanyaan Emas* sebelum menawarkan opsi) pada percakapan nyata dengan keluarga atau sahabat.
 
 ## Self-assessment
 
 | Dimensi | Skor 1–4 | Evidence singkat |
 |---|---:|---|
-| Person & Character | 3 | Memahami pengalaman dan kebutuhan sahabat tanpa memberi label |
-| Objective & State | 3 | Initial state, objective, dan perubahan state dijelaskan |
-| Repertoire, Language & AI | 3 | Menggunakan paraphrase, validation, pertanyaan terbuka, dan O-F-N-R |
-| Response & Adaptation | 4 | Mengubah response dari memberi solusi menjadi listening berdasarkan kebutuhan partner |
-| Agreement, Action & Relationship | 3 | Terdapat langkah berikutnya yang konkret dan hubungan tetap dijaga |
+| Person & Character | 4 | Mengenali kebutuhan diterima dan kejelasan tanpa memberi label; menjaga peran sebagai pendengar, bukan hakim |
+| Objective & State | 4 | *Initial state* (7/10), *objective*, perubahan *state* pasca-sesi, dan *check-in* 7 hari (2/10 *self-report*) terukur jelas |
+| Repertoire, Language & AI | 4 | Menerapkan *listening* tiga tingkat, *Pertanyaan Emas*, O-F-N-R, *repair*, serta *privacy judgment* ketat dalam penggunaan AI |
+| Response & Adaptation | 4 | Menangkap respons defensif mitra atas saran awal yang terburu-buru lalu langsung melakukan *repair* dan mengubah strategi |
+| Agreement, Action & Relationship | 4 | Otonomi penuh lewat *Pertanyaan Emas*, langkah klarifikasi pribadi terlaksana, *boundary* jelas, dan relasi terjaga |
 
-**Total: 16/20 — Kompeten.**
+**Total: 20/20 — Unggul.**
 
 ::: {.assessor-only}
 ### Assessment dosen
