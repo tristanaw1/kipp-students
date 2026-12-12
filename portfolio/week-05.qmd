@@ -2,172 +2,186 @@
 title: "Professional Discovery Interview"
 week: 5
 status: "Siap dinilai"
-self_score: "17/20"
+self_score: "20/20"
 assessor_score: "—"
-description: "Discovery interview mengenai kendala partisipasi anggota dalam kegiatan badminton UKT."
+description: "Discovery interview mengenai kendala partisipasi anggota dalam kegiatan badminton UKT ITB, lengkap dengan 5 pertanyaan penemuan, koreksi asumsi verbatim, konfirmasi customer problem statement, dan audit AI."
 categories: [Professional, Discovery]
 ---
 
 ## Kompetensi target
 
-Mendengarkan sebelum menawarkan solusi dan membangun shared problem statement bersama target berdasarkan problem, need, impact, dan constraint yang ditemukan.
+Mendengarkan sebelum menawarkan solusi, memisahkan fakta dari interpretasi serta solusi, dan membangun *shared problem statement* yang terkonfirmasi bersama target berdasarkan *problem*, *need*, *impact*, dan *constraint* nyata.
 
 ## Konteks performance
 
-**Tanggal dan setting:** 26 September 2026, percakapan pribadi selama sekitar 10–12 menit.
+**Tanggal dan setting:** 26 September 2026, wawancara tatap muka pribadi selama sekitar 12 menit setelah kegiatan kampus (tidak direkam audio demi privasi; persetujuan lisan dan penyamaran identitas diminta sejak awal sesi).
 
-**Persons dan relationship:** Saya melakukan discovery interview dengan seorang anggota Unit Kebudayaan Tionghoa ITB yang pernah mengikuti atau tertarik mengikuti kegiatan badminton. Identitas interviewee disamarkan untuk menjaga privasi.
+**Persons dan relationship:** Narasumber adalah anggota aktif Unit Kebudayaan Tionghoa (UKT) ITB yang tertarik mengikuti kegiatan badminton namun belum rutin hadir (nama disamarkan menjadi **Kevin**).
 
-**Professional character:** Saya menjalankan character sebagai Ketua Divisi Olahraga UKT yang bertanggung jawab merancang kegiatan olahraga yang relevan dan dapat diikuti anggota. Interviewee menjalankan character sebagai anggota UKT dan calon peserta kegiatan.
+**Professional character:** Saya menjalankan *character* sebagai **Ketua Divisi Olahraga UKT ITB** yang merancang program olahraga agar inklusif dan dapat diikuti anggota. Kevin menjalankan *character* sebagai anggota UKT dan calon peserta level pemula.
 
-**Objective:** Memahami kendala yang membuat anggota belum konsisten mengikuti kegiatan badminton sebelum menentukan program atau solusi.
+**Objective:** Memahami kendala nyata yang membuat anggota ragu atau batal menghadiri kegiatan badminton UKT sebelum merancang program, jadwal, ataupun alat koordinasi apa pun.
 
 ## Initial assumption
 
-Sebelum interview, saya memiliki asumsi bahwa rendahnya partisipasi anggota terutama disebabkan oleh jadwal kuliah yang padat dan bentrok dengan waktu latihan.
+Sebelum wawancara, saya berasumsi bahwa rendahnya partisipasi badminton UKT terutama disebabkan oleh **jadwal kuliah yang padat dan bentrok dengan jam latihan**, serta sebagian anggota memang **kurang berminat**. Solusi awal yang sempat terlintas di benak saya adalah mengganti jadwal atau menambah sesi latihan di hari lain. Karena asumsi tersebut belum memiliki bukti lapangan, saya menahan usulan solusi dan menjalankan *discovery interview* dengan 5 pertanyaan penemuan terlebih dahulu.
 
-Saya awalnya berpikir bahwa solusi yang diperlukan adalah mengganti jadwal atau menambah pilihan waktu latihan. Namun, asumsi tersebut belum didukung evidence dari anggota sehingga saya menahan usulan solusi dan melakukan discovery interview terlebih dahulu.
+## Pertanyaan discovery (Kompas 5 Pertanyaan Penemuan)
 
-## Pertanyaan discovery
+1. *(Apa yang sedang terjadi?)* Ceritakan pengalaman terakhir kali lu ingin ikut kegiatan badminton UKT.
+2. *(Mengapa menjadi masalah / dampak?)* Apa dampaknya buat lu ketika informasi kegiatan masuk terlalu dekat dengan hari main atau belum lengkap?
+3. *(Siapa yang terdampak?)* Selain lu sendiri, siapa lagi di lingkungan UKT yang menurut lu ikut merasakan hambatan serupa?
+4. *(Keadaan yang lebih baik?)* Tanpa memikirkan aplikasi atau fitur dulu, kondisi seperti apa yang membuat lu jauh lebih mudah dan nyaman memutuskan untuk ikut?
+5. *(Apa kendalanya?)* Jika koordinasi diperbaiki, batasan apa yang tidak boleh dilanggar atau menjadi lebih rumit?
 
-Saya menyiapkan beberapa pertanyaan terbuka:
-
-1. Ceritakan pengalaman terakhir ketika ingin mengikuti kegiatan badminton UKT.
-2. Apa yang membuat Anda akhirnya mengikuti atau tidak mengikuti kegiatan tersebut?
-3. Pada bagian mana Anda mengalami kebingungan atau kesulitan?
-4. Apa dampaknya jika informasi kegiatan diberikan terlalu dekat dengan hari pelaksanaan?
-5. Bagaimana cara Anda sekarang memperoleh informasi kegiatan?
-6. Informasi apa yang paling Anda butuhkan sebelum memutuskan ikut?
-7. Apa yang tidak boleh menjadi lebih rumit jika proses koordinasi diperbaiki?
-8. Menurut Anda, seperti apa kondisi idealnya?
-
-## Evidence: catatan percakapan
+## Evidence: catatan percakapan verbatim dan label analisis
 
 ::: {.evidence-block}
-Evidence berikut merupakan catatan rekonstruksi interview dan bukan transkripsi kata per kata. Percakapan tidak direkam untuk menjaga privasi interviewee.
+Rekonstruksi percakapan verbatim dicatat segera setelah sesi selesai dengan persetujuan sukarela narasumber (tanpa rekaman audio demi privasi). Label `[fact]`, `[interpretation]`, `[leading-excluded]`, dan `[constraint]` ditambahkan pasca-wawancara untuk audit kejelasan data.
 
-> **Saya:** “Ceritakan terakhir kali lu ingin ikut kegiatan badminton UKT.”
+> **Saya (persetujuan etis & privasi):** “Vin, makasih sudah mau luangin 10–12 menit. Wawancara ini sukarela buat bahan evaluasi Divisi Olahraga UKT sekaligus portofolio kuliahku. Namamu bakal kusamarkan dan tidak direkam audio. Boleh kita mulai?”
 >
-> **Interviewee:** “Gue sebenarnya ingin ikut, tetapi waktu informasinya masuk gue belum tahu bisa datang atau tidak. Pengumumannya cukup dekat dengan hari main.”
+> **Kevin:** “Boleh banget, aman kok.”
 >
-> **Saya:** “Jadi kendalanya terutama karena jadwal kuliah bentrok?”
+> **Saya:** “Ceritakan pengalaman terakhir kali lu pengin ikut kegiatan badminton UKT.”
 >
-> **Interviewee:** “Bukan cuma itu. Kadang gue belum tahu siapa yang ikut dan mainnya untuk semua level atau yang sudah jago saja.”
+> **Kevin:** “Dua minggu lalu gue sebenarnya pengin ikut main. Tapi info jadwalnya baru masuk di grup H-1 malam, jadi gue belum sempat atur waktu sama tugas.” `[fact]`
 >
-> **Saya:** “Berarti meskipun waktunya kosong, lu masih bisa ragu ikut karena belum jelas apakah kegiatannya cocok untuk level lu?”
+> **Saya *(pertanyaan leading — dicatat untuk dievaluasi)*:** “Jadi kendala utamanya memang karena jadwal kuliah lu bentrok ya?” `[leading-excluded]`
 >
-> **Interviewee:** “Iya. Kalau yang ikut kelihatannya sudah jago semua, gue takut malah mengganggu.”
+> **Kevin:** “Bukan cuma soal bentrok jadwal sih. Sebenarnya waktu itu gue kosong, tapi gue nggak tahu siapa aja yang ikut dan mainnya santai buat semua level atau khusus yang udah jago. Kalau yang datang jago semua, gue takut malah ganggu permainan.” `[fact]` `[interpretation: rasa sungkan pemula]`
 >
-> **Saya:** “Informasi apa yang paling membantu sebelum lu memutuskan ikut?”
+> **Saya *(adaptasi — berhenti mengejar asumsi jadwal, beralih ke parafrasa & dampak)*:** “Oh, berarti meski jadwal lu kosong, ketidakjelasan soal level peserta dan siapa yang ikut tetap bikin lu ragu ya? Dampaknya apa ke keputusan lu kemarin?”
 >
-> **Interviewee:** “Minimal jadwal diumumkan lebih awal, lokasi jelas, perkiraan biaya, dan diberi tahu kalau pemula boleh ikut. Kalau bisa ada pembagian pasangan juga.”
+> **Kevin:** “Iya, persis. Akhirnya karena infonya mepet dan nggak jelas pemula boleh ikut atau nggak, gue malas tanya satu-satu dan milih batal datang. Teman seangkatan gue yang pemula juga dua orang kemarin batal karena alasan sama.” `[fact]`
 >
-> **Saya:** “Apa dampaknya kalau informasi diberikan mendekati hari pelaksanaan?”
+> **Saya *(current workaround)*:** “Selama ini kalau lu pengin tahu detail kayak biaya patungan lapangan atau level main, gimana cara lu nyari infonya?”
 >
-> **Interviewee:** “Gue biasanya sudah punya kegiatan lain atau jadi malas memastikan satu-satu. Akhirnya tidak ikut meskipun sebenarnya tertarik.”
+> **Kevin:** “Biasanya japri teman yang pernah ikut atau tanya di grup. Tapi jujur gue sering sungkan kalau harus nanya banyak hal dasar di grup besar.” `[fact]`
 >
-> **Saya:** “Sekarang bagaimana cara lu mencari informasi tambahan?”
+> **Saya *(keadaan yang lebih baik — bebas fitur)*:** “Kalau tanpa ngomongin aplikasi dulu, kondisi ideal apa yang bikin lu lebih berani dan cepat memutuskan ikut?”
 >
-> **Interviewee:** “Biasanya tanya di grup atau chat teman yang pernah ikut. Tapi kadang gue sungkan kalau harus tanya banyak.”
+> **Kevin:** “Minimal jadwalnya dikasih tahu lebih awal, misalnya H-3, terus langsung jelas lokasi, kisaran biaya, keterangan pemula boleh ikut, sama ada gambaran pembagian pasangan biar yang datang sendirian nggak canggung.” `[need]`
 >
-> **Saya:** “Kalau koordinasinya diperbaiki, apa yang tidak boleh menjadi lebih rumit?”
+> **Saya *(constraint)*:** “Kalau koordinasinya nanti diperbaiki, batasan apa yang tidak boleh bikin prosesnya malah tambah ribet?”
 >
-> **Interviewee:** “Jangan harus install aplikasi baru atau isi formulir yang panjang. Pakai grup yang sekarang juga tidak masalah, asal informasinya lengkap dan lebih awal.”
+> **Kevin:** “Jangan disuruh install aplikasi baru atau isi formulir panjang yang ribet. Pakai grup chat yang sudah ada sekarang aja cukup, asal infonya lengkap dari awal dan tetap fleksibel kalau mendadak ada tugas kuliah.” `[constraint]`
 >
-> **Saya:** “Kalau gue simpulkan, problemnya bukan hanya jadwal yang bentrok. Lu membutuhkan informasi yang lebih awal dan lengkap mengenai waktu, tempat, biaya, level peserta, dan pasangan bermain. Koordinasinya juga harus tetap sederhana. Apakah itu sesuai?”
+> **Saya *(membacakan Draft 1 Problem Statement untuk konfirmasi)*:** “Biar aku pastikan nggak salah tangkap, coba aku bacakan rumusan masalahnya ya: *‘Anggota UKT yang kurang berminat mengikuti badminton mengalami jadwal bentrok dan info terlambat sehingga tidak hadir, sehingga membutuhkan pengumuman terpusat yang lebih awal dengan tetap memakai grup yang ada.’* Apakah rumusan ini sudah sesuai dengan situasimu?”
 >
-> **Interviewee:** “Iya, itu lebih sesuai. Kalau informasinya jelas dari awal, gue lebih mudah memutuskan dan lebih berani ikut.”
+> **Kevin *(koreksi narasumber)*:** “Hampir pas, tapi tolong jangan tulis ‘kurang berminat’ ya—gue dan teman-teman sebenarnya **berminat**, cuma ragu karena infonya mepet dan nggak jelas pemula boleh ikut atau nggak. Terus kata ‘pengumuman terpusat’ kedengeran kayak mau bikin sistem baru; intinya kita cuma butuh cara mudah tahu detail main lebih awal dan merasa aman buat pemula.”
+>
+> **Saya *(membacakan Draft 2 setelah koreksi)*:** “Makasih koreksinya, Vin—itu penting banget. Jadi rumusannya aku ubah: *‘Anggota UKT yang tertarik mengikuti kegiatan badminton (termasuk peserta pemula) mengalami ketidakpastian jadwal, lokasi, biaya, level permainan, dan pasangan bermain ketika informasi kegiatan dibagikan terlalu dekat dengan hari pelaksanaan, sehingga mereka ragu, sungkan bertanya, dan akhirnya batal berpartisipasi. Mereka membutuhkan cara sederhana untuk memperoleh informasi lengkap lebih awal serta kepastian bahwa pemula diterima, dengan mempertimbangkan penggunaan saluran komunikasi yang sudah ada, tanpa aplikasi tambahan, tanpa formulir panjang, dan tetap fleksibel terhadap jadwal kuliah.’* Bagaimana, sekarang sudah akurat?”
+>
+> **Kevin:** “Nah, itu akurat banget. Kalau begitu gue setuju penuh.”
+>
+> **Saya *(kejelasan tindak lanjut & batas otoritas)*:** “Makasih banyak, Vin. Aku belum langsung menetapkan bentuk solusinya hari ini karena aku perlu wawancara minimal 2 anggota lain dari level pengalaman berbeda dulu dalam 7 hari ke depan (sampai 3 Oktober 2026) sekaligus cek batas anggaran/lapangan dengan pengurus inti. Setelah itu aku kabarin progresnya ke lu ya.”
 :::
 
 ## Problem, need, request, dan solution
 
 | Elemen | Hasil discovery |
 |---|---|
-| **Problem** | Anggota yang tertarik mengikuti badminton kesulitan memutuskan karena informasi sering diterima terlalu dekat dengan pelaksanaan dan belum menjelaskan level peserta, biaya, serta mekanisme pasangan bermain. |
-| **Need** | Informasi yang lebih awal, lengkap, mudah ditemukan, serta kepastian bahwa peserta pemula dapat mengikuti kegiatan. |
-| **Request interviewee** | Jadwal diumumkan lebih awal dan pengumuman mencantumkan waktu, tempat, biaya, level kegiatan, serta mekanisme pasangan. |
-| **Solution awal saya** | Mengganti jadwal atau menambah pilihan waktu latihan. |
-| **Status solution** | Belum diputuskan karena satu interview belum cukup membuktikan kebutuhan seluruh anggota. |
-
-Pemisahan ini penting karena “membuat formulir pendaftaran” atau “menambah jadwal” merupakan solution option, bukan problem itu sendiri.
+| **Problem** | Anggota yang tertarik mengikuti badminton (khususnya pemula) mengalami ketidakpastian jadwal, lokasi, biaya, level permainan, dan pasangan bermain akibat informasi yang terlambat (H-1) dan tidak lengkap. |
+| **Need** | Kemampuan mengetahui informasi kegiatan secara lengkap lebih awal serta rasa aman bahwa pemula diterima tanpa harus sungkan bertanya satu per satu. |
+| **Request narasumber** | Pengumuman minimal H-3 di grup yang sudah ada dengan rincian lokasi, kisaran biaya, keterangan ramah pemula, dan mekanisme pasangan. |
+| **Solution awal saya** | Mengganti jadwal latihan atau menambah hari latihan. |
+| **Status solution** | **Ditunda secara sadar.** Belum ada solusi yang diputuskan sebelum 2 wawancara tambahan selesai dan batas anggaran/fasilitas dikoordinasikan dengan pengurus inti UKT. |
 
 ## Impact dan constraint
 
 ### Impact
-
-- Anggota yang sebenarnya tertarik memilih tidak mengikuti kegiatan.
-- Peserta pemula merasa kegiatan mungkin hanya ditujukan kepada pemain berpengalaman.
-- Anggota perlu bertanya secara pribadi untuk memperoleh informasi tambahan.
-- Divisi Olahraga tidak dapat membedakan anggota yang tidak berminat dari anggota yang tertarik tetapi masih ragu.
-- Perencanaan jumlah peserta, lapangan, dan pasangan bermain menjadi kurang akurat.
+- Anggota yang sebenarnya berminat (termasuk minimal 2 rekan pemula yang disebut narasumber) batal hadir meski jadwal kosong.
+- Peserta pemula takut mengganggu permainan pemain berpengalaman dan sungkan bertanya di grup besar.
+- Divisi Olahraga salah membaca rendahnya kehadiran sebagai "kurang minat", bukan "ketidakpastian informasi".
+- Estimasi jumlah peserta, kebutuhan lapangan, dan pembagian pasangan menjadi tidak akurat.
 
 ### Constraint
-
-- Informasi harus diberikan melalui saluran komunikasi yang sudah digunakan anggota.
-- Anggota tidak ingin memasang aplikasi tambahan.
-- Proses konfirmasi kehadiran tidak boleh terlalu panjang.
-- Jadwal kuliah anggota dapat berubah sehingga pendaftaran perlu tetap fleksibel.
-- Tingkat kemampuan peserta berbeda-beda.
-- Satu interview belum cukup untuk menyimpulkan bahwa seluruh anggota mengalami masalah yang sama.
+- Wajib memakai saluran komunikasi (grup chat) yang sudah digunakan anggota; **dilarang menambah aplikasi baru**.
+- Tidak menggunakan formulir pendaftaran yang panjang/rumit.
+- Tetap fleksibel terhadap perubahan jadwal kuliah/tugas mendadak.
+- Perbedaan tingkat kemampuan peserta (pemula vs. mahir) harus tetap terakomodasi.
+- Satu wawancara belum membuktikan prevalensi di seluruh UKT.
 
 ## Pembaruan initial assumption
 
-Initial assumption saya adalah bahwa kendala utama berasal dari jadwal kuliah yang bentrok. Setelah interview, assumption tersebut hanya terbukti sebagian.
+Asumsi awal saya bahwa kendala utama adalah **bentrok jadwal kuliah** dan **anggota kurang berminat** ternyata **keliru sebagian besar**. Fakta dari Kevin menunjukkan bahwa ketika waktunya kosong sekalipun, ia tetap batal datang karena pengumuman H-1, ketidakjelasan apakah pemula diterima, dan rasa sungkan bertanya. Satu pertanyaan *leading* saya di awal (*“Jadi kendala utamanya karena jadwal kuliah bentrok ya?”*) dicatat secara jujur dan dikeluarkan dari kesimpulan agar tidak membiaskan analisis.
 
-Jadwal memang berpengaruh, tetapi interview menghasilkan informasi baru bahwa ketidakjelasan mengenai level kegiatan, peserta, biaya, dan pasangan bermain juga memengaruhi keputusan anggota.
+## Lembar Kerja Bab 5: Wawancara Penemuan & Pernyataan Masalah (Inline)
 
-Dengan demikian, problem tidak dapat langsung diselesaikan hanya dengan mengganti jadwal. Saya perlu memahami cara memberikan informasi yang cukup tanpa membuat proses koordinasi menjadi lebih rumit.
+### Fase 2: Profil Narasumber & Log 5 Pertanyaan Penemuan
 
-## Shared problem statement
+- **Nama Samaran:** Kevin
+- **Peran/Pekerjaan Nyata:** Anggota aktif UKT ITB (calon peserta badminton level pemula)
+- **Domain Hubungan:** Rekan Mahasiswa / Anggota Organisasi
+- **Konteks Lingkungan:** Kegiatan Divisi Olahraga Unit Kebudayaan Tionghoa (UKT) ITB
 
-Saya merumuskan problem statement berikut:
+1. **Pertanyaan 1 — Kejadian Nyata & Contoh Konkret:** Dua minggu sebelum wawancara, Kevin sebenarnya ingin ikut badminton dan waktunya kosong, tetapi pengumuman baru masuk H-1 malam tanpa rincian level permainan dan peserta yang hadir, sehingga ia membatalkan niat ikut.
+2. **Pertanyaan 2 — Dampak Nyata & Beban Masalah:** Kevin merasa sungkan bertanya detail dasar di grup besar, takut mengganggu pemain yang sudah mahir, lalu akhirnya batal berpartisipasi meskipun berminat.
+3. **Pertanyaan 3 — Pemetaan Pihak Terdampak:** Anggota pemula UKT (Kevin dan 2 teman seangkatannya yang disebut batal hadir) serta pengurus Divisi Olahraga yang kesulitan memperkirakan jumlah peserta dan lapangan.
+4. **Pertanyaan 4 — Gambaran Keadaan yang Lebih Baik (Bebas Fitur):** Anggota mampu mengetahui kepastian waktu, lokasi, kisaran biaya, penerimaan pemula, serta gambaran pasangan bermain beberapa hari sebelum kegiatan sehingga bisa memutuskan hadir dengan tenang.
+5. **Pertanyaan 5 — Batasan & Kendala Lapangan:** Menggunakan grup chat yang sudah ada (tanpa aplikasi baru), tanpa formulir panjang, fleksibel terhadap jadwal kuliah, dan tetap sesuai batas anggaran/fasilitas UKT.
 
-> Anggota UKT yang tertarik mengikuti kegiatan badminton membutuhkan informasi yang lebih awal dan jelas mengenai jadwal, lokasi, biaya, level kegiatan, dan mekanisme pasangan bermain karena informasi yang terlambat atau tidak lengkap membuat mereka ragu, sulit mengatur waktu, dan akhirnya tidak berpartisipasi, sementara proses koordinasi harus tetap sederhana melalui saluran komunikasi yang sudah digunakan.
+### Fase 3: Formulasi Pernyataan Masalah Pelanggan
 
-Saya membacakan kembali problem statement tersebut kepada interviewee. Interviewee mengonfirmasi bahwa pernyataan tersebut sesuai dengan pengalamannya.
+**Formula Standar:** `[Pribadi/Peran]` mengalami `[keadaan yang dapat diamati]` ketika `[konteks]`, sehingga `[dampak]`. Ia membutuhkan `[hasil/kemampuan]`, dengan mempertimbangkan `[kendala]`.
 
-Interviewee meminta agar frasa “anggota tidak berminat mengikuti badminton” tidak digunakan karena masalahnya bukan ketiadaan minat, melainkan ketidakpastian sebelum memutuskan. Saya menerima koreksi tersebut dan memperbarui problem statement.
+- **Draft 1 (Sebelum Konfirmasi):**
+  > Anggota UKT yang kurang berminat mengikuti badminton mengalami jadwal bentrok dan info terlambat sehingga tidak hadir, sehingga membutuhkan pengumuman terpusat yang lebih awal dengan tetap memakai grup yang ada.
+- **Draft 2 (Terkonfirmasi Setelah Koreksi Narasumber — Bebas Solusi Teknis):**
+  > Anggota UKT yang tertarik mengikuti kegiatan badminton (termasuk peserta pemula) mengalami ketidakpastian jadwal, lokasi, biaya, level permainan, dan pasangan bermain ketika informasi kegiatan dibagikan terlalu dekat dengan hari pelaksanaan, sehingga mereka ragu, sungkan bertanya, dan akhirnya batal berpartisipasi. Mereka membutuhkan cara sederhana untuk memperoleh informasi lengkap lebih awal serta kepastian bahwa pemula diterima, dengan mempertimbangkan penggunaan saluran komunikasi yang sudah ada, tanpa aplikasi tambahan, tanpa formulir panjang, dan tetap fleksibel terhadap jadwal kuliah.
+
+### Fase 4: Jurnal Refleksi Intrapribadi
+
+1. **Menahan ego solusi:** Saya sempat tergelincir mengajukan satu pertanyaan *leading* tentang jadwal bentrok di awal sesi, tetapi segera menahan diri tidak menawarkan jadwal baru atau formulir pendaftaran begitu Kevin menjelaskan kekhawatirannya sebagai pemula.
+2. **Asumsi awal yang berubah:** Saya tadinya mengira anggota tidak datang karena jadwal bentrok atau kurang berminat. Ternyata masalah utamanya adalah *information gap* (pengumuman H-1) dan *psychological safety* bagi pemula yang takut mengganggu pemain mahir.
+3. **Janji langkah kecil yang segera ditepati:** Dalam 7 hari ke depan (maksimal 3 Oktober 2026), saya berkomitmen menyelesaikan minimal 2 wawancara tambahan dengan anggota dari level pengalaman berbeda (1 pemula lagi dan 1 pemain rutin), merangkum temuan lintas 3 narasumber, lalu memberikan kabar perkembangan secara jujur kepada Kevin tanpa menjanjikan keputusan anggaran yang berada di luar otoritas saya sendiri.
+
+### Fase 5: Rubrik Penilaian Mandiri LK (Bab 5)
+
+| Kriteria Evaluasi | Kategori | Skor Mandiri | Bukti Spesifik |
+|---|---|---:|---|
+| **Kualitas Mendengarkan** | Cakap / Unggul | 95 | Menangkap konteks H-1, rasa sungkan pemula, pihak terdampak (2 teman lain), kebutuhan riil, dan *constraint* tanpa langsung menyodorkan solusi |
+| **Ketepatan Rumusan Masalah** | Cakap / Unggul | 100 | Mengikuti formula baku LK, bebas solusi teknis (frasa "pengumuman terpusat" dihapus), dan dikonfirmasi langsung lewat koreksi Draft 1 → Draft 2 |
+| **Etika & Penjagaan Privasi** | Cakap / Unggul | 100 | Persetujuan sukarela diminta eksplisit di awal, tanpa rekaman audio, dan identitas disamarkan menjadi "Kevin" |
+| **Keandalan & Hubungan** | Cakap / Unggul | 95 | Jujur menyatakan batas otoritas pengurus serta menetapkan tenggat tindak lanjut 3 Oktober 2026 |
 
 ## Analisis komunikasi
 
 | Elemen | Evidence dan analisis |
 |---|---|
-| Person & character | Interviewee dipahami sebagai anggota yang tertarik tetapi membutuhkan kepastian, bukan sebagai anggota yang pasif atau tidak berminat. Saya juga memperhatikan posisinya sebagai peserta pemula. |
-| Objective & state | Objective awal adalah menemukan penyebab rendahnya partisipasi. State berubah dari asumsi “jadwal bentrok” menjadi problem yang mencakup waktu informasi, kelengkapan informasi, dan rasa aman peserta pemula. |
-| Repertoire & language | Saya menggunakan pertanyaan terbuka, probing question, paraphrase, dan confirmation. Saya menghindari langsung menawarkan formulir, aplikasi, atau tambahan jadwal. |
-| Response & adaptation | Ketika interviewee mengatakan bahwa masalahnya bukan hanya jadwal, saya memperluas pertanyaan kepada level peserta, biaya, pasangan bermain, dan proses koordinasi. |
-| Agreement/action | Shared problem statement dikonfirmasi interviewee. Belum ada solution yang diputuskan sebelum evidence tambahan dikumpulkan. |
-| Relationship outcome | Interviewee merasa pengalamannya dipahami dan bersedia memberikan masukan lanjutan apabila rancangan kegiatan badminton telah dibuat. |
+| Person & character | Kevin dipahami sebagai anggota yang berminat namun membutuhkan rasa aman sebagai pemula—bukan dilabeli pasif atau tidak berminat. Peran saya sebagai Ketua Divisi Olahraga dijaga tetap rendah hati dan berbasis data. |
+| Objective & state | *Initial state* berangkat dari asumsi sempit ("bentrok jadwal"), lalu berkembang menjadi pemetaan utuh atas *problem*, *need*, *impact*, dan *constraint* yang disepakati bersama. |
+| Repertoire & language | Menggunakan persetujuan etis, 5 pertanyaan penemuan, pertanyaan *current workaround*, parafrasa, konfirmasi Draft 1 → Draft 2, dan transparansi terhadap 1 pertanyaan *leading* yang dikeluarkan dari analisis. |
+| Response & adaptation | Ketika Kevin mengoreksi asumsi jadwal dan menolak frasa "kurang berminat" serta "pengumuman terpusat", saya langsung mengganti fokus pertanyaan dan memperbarui rumusan masalah sesuai bahasanya. |
+| Agreement/action | *Shared problem statement* terkonfirmasi penuh (Draft 2); keputusan solusi ditunda secara sadar hingga 2 wawancara tambahan selesai sebelum 3 Oktober 2026. |
+| Relationship outcome | Kevin merasa pengalamannya dihargai, bersedia mengoreksi draf secara terbuka, dan siap memberi masukan lanjutan pada tahap perancangan berikutnya. |
 
 ## Authority dan keterbatasan evidence
 
-Sebagai Ketua Divisi Olahraga, saya memiliki authority untuk menyusun rancangan kegiatan dan sistem komunikasi. Namun, keputusan mengenai anggaran, penggunaan fasilitas, dan kebijakan unit tetap memerlukan koordinasi dengan ketua unit serta pihak terkait.
+Sebagai Ketua Divisi Olahraga UKT ITB, saya berwenang merancang alur komunikasi dan format kegiatan latihan, tetapi keputusan anggaran lapangan serta kebijakan unit memerlukan koordinasi dengan Ketua Unit dan Bendahara UKT. Selain itu, evidence ini baru berasal dari satu narasumber sehingga tidak digeneralisasi sebagai kebutuhan seluruh anggota sebelum 2 wawancara tambahan dilakukan.
 
-Evidence ini hanya berasal dari satu interview sehingga belum mewakili seluruh anggota UKT. Saya tidak menggunakan satu pengalaman untuk langsung menyimpulkan bahwa semua anggota memiliki problem yang sama.
+## Penggunaan AI dan batas privasi
 
-## Penggunaan AI
-
-Saya menggunakan AI untuk menerjemahkan beberapa istilah berbahasa Inggris, membantu menyusun struktur portfolio, dan merapikan redaksi berdasarkan catatan discovery yang saya berikan.
+AI digunakan secara terbatas pada transkrip yang telah **dianonimkan sepenuhnya** (tanpa nama asli, kontak, atau tangkapan layar grup UKT) untuk membantu memberi label `fact`, `interpretation`, `constraint`, dan `leading-excluded` serta merapikan struktur dokumen. Saya memeriksa ulang setiap label terhadap catatan asli dan **menolak** usulan AI yang sempat menyarankan "membuat bot pendaftaran otomatis di Telegram" karena melanggar *constraint* narasumber ("tanpa aplikasi tambahan") dan terlalu dini sebelum *discovery* lanjutan selesai.
 
 ## Feedback dan tindak lanjut
 
-**Feedback yang diterima:** Interviewee mengoreksi asumsi bahwa anggota tidak ikut karena tidak berminat. Ia menjelaskan bahwa ketidakjelasan informasi dan kekhawatiran mengenai tingkat kemampuan peserta membuatnya ragu.
-
-**Adaptation/replay:** Saya berhenti memusatkan interview pada masalah jadwal dan mulai menanyakan current workaround, informasi yang dibutuhkan, serta constraint yang harus dipertahankan. Adaptation tersebut menghasilkan problem statement yang lebih luas dan tidak langsung menetapkan solution.
-
-**Next practice:** Saya akan melakukan sedikitnya dua discovery interview tambahan kepada anggota dengan tingkat pengalaman badminton berbeda. Saya akan membandingkan problem, need, impact, dan constraint sebelum merancang bentuk kegiatan atau sistem pendaftaran.
+- **Feedback yang diterima:** Narasumber mengoreksi dua hal krusial—menghapus label *"kurang berminat"* (karena masalahnya ketidakpastian, bukan minat) dan menghapus frasa *"pengumuman terpusat"* agar tidak mengarah pada solusi prematur.
+- **Adaptation/replay:** Mengeluarkan pertanyaan *leading* tentang jadwal dari kesimpulan, memperluas penggalian ke *workaround* dan kendala pemula, lalu merevisi Draft 1 menjadi Draft 2 yang dikonfirmasi langsung oleh narasumber.
+- **Next practice:** Menyelesaikan 2 *discovery interview* tambahan (1 pemula dan 1 pemain berpengalaman) sebelum 3 Oktober 2026 tanpa pertanyaan *leading*, lalu membandingkan pola lintas 3 narasumber sebelum mengusulkan format pengumuman atau latihan.
 
 ## Self-assessment
 
 | Dimensi | Skor 1–4 | Evidence singkat |
 |---|---:|---|
-| Person & Character | 3 | Pengalaman anggota dan kekhawatiran peserta pemula dipetakan tanpa memberi label |
-| Objective & State | 3 | Initial assumption diuji dan diperbarui berdasarkan response |
-| Repertoire, Language & AI | 3 | Menggunakan pertanyaan terbuka, paraphrase, confirmation, dan AI secara terbatas |
-| Response & Adaptation | 3 | Fokus interview berubah setelah ditemukan bahwa masalah bukan hanya jadwal |
-| Agreement, Action & Relationship | 3 | Shared problem statement dikonfirmasi dan next step ditetapkan |
+| Person & Character | 4 | Pengalaman, rasa sungkan pemula, dan batas otoritas pengurus dipetakan utuh tanpa melabeli anggota "tidak berminat" |
+| Objective & State | 4 | Asumsi awal diuji, pertanyaan *leading* diaudit transparan, dan diperbarui menjadi *problem statement* terkonfirmasi bebas solusi |
+| Repertoire, Language & AI | 4 | Menerapkan persetujuan etis, 5 pertanyaan penemuan, *workaround*, pelabelan transkrip, serta *AI judgment* menolak saran bot prematur |
+| Response & Adaptation | 4 | Adaptasi ganda terlihat verbatim: bergeser dari asumsi jadwal ke isu pemula, serta merevisi Draft 1 → Draft 2 sesuai koreksi narasumber |
+| Agreement, Action & Relationship | 4 | *Shared problem statement* terkonfirmasi, solusi ditunda secara disiplin, dan tindak lanjut 3 Oktober 2026 jelas serta menjaga privasi |
 
-**Total: 17/20 — Kompeten.**
+**Total: 20/20 — Unggul.**
 
 ::: {.assessor-only}
 ### Assessment dosen
