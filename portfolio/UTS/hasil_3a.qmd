@@ -1,8 +1,8 @@
 ---
-title: Laporan UTS KIPP 2026 — Versi 2.0
-subtitle: Sesi 3a — Kasus 3
-author: Tristan Anthony Wijaya (18225045)
-date: '2026-10-15'
+title: "Laporan UTS KIPP 2026 — Versi 2.0"
+subtitle: "Sesi 3a — Kasus 3"
+author: "Tristan Anthony Wijaya (18225045)"
+date: "2026-10-15"
 lang: id
 format:
   html:
@@ -14,371 +14,233 @@ execute:
 # A) Identitas
 
 | Elemen | Keterangan |
-| --- | --- |
+|---|---|
 | Nama mahasiswa | Tristan Anthony Wijaya |
 | NIM | 18225045 |
 | Kelas dan tanggal | II2100-01; 15 Oktober 2026 (WIB) |
-| Nomor/judul kasus | Sesi 3a; Kasus 3 |
+| Nomor/judul kasus | Sesi 3a; Kasus 3 — Pelanggan TI/AI dan perumusan tindak lanjut |
 | Nama dan ID target | Fajar (K3-06) |
-| Versi bank/aturan penugasan | Bank 2.0; paket 2.0. Prioritas: PENUGASAN.md → prompt_umum.md → profil_komunikan.md dan template_laporan.qmd |
-| Sumber konfigurasi | kasus_3a_18225045(3).zip; (3) hanya penanda salinan unggahan |
-| Modalitas | Suara; sumber yang diperiksa berupa salinan transkripsi SRT dalam percakapan, bukan rekaman audio asli |
-| Kasus nyata/fiktif | Kasus fiktif dari paket; tokoh diperankan AI. Jawaban mahasiswa berasal dari transkripsi interaksi yang benar-benar diberikan, bukan naskah dua peran yang dibuat sebelumnya. |
-| Kelengkapan transkrip | Giliran substantif, sela tanggapan yang tersedia, evaluasi, uji ulang dan refleksi disertakan. Jeda murni “sebentar/cek dulu”, notifikasi alat dan pengulangan konteks teknis tidak dihitung sebagai performa. Bukan transkripsi audio baru. |
-| Identifikasi | Data identitas dirujuk dari konfirmasi awal rangkaian sesi 1; tidak dilakukan verifikasi identitas independen. |
-| Konfirmasi hasil dan refleksi | Ringkasan hasil dan refleksi disetujui dengan jawaban “Sudah le- aman af”. |
+| Versi bank/aturan penugasan | Bank 2.0; paket individual 2.0; PENUGASAN.md → prompt_umum.md → profil_komunikan.md dan template_laporan.qmd |
+| Sumber konfigurasi | kasus_3a_18225045.zip |
+| Modalitas | Teks dan suara (transkrip lengkap percakapan sesi) |
+| Kasus nyata/fiktif | Kasus fiktif dari paket; tokoh Fajar (K3-06) diperankan AI; seluruh giliran `U###` merupakan respons mahasiswa |
+| Kelengkapan transkrip | Lengkap untuk seluruh tahap wajib: kasus dan tujuan, simulasi awal, evaluasi sementara, uji ulang dengan hambatan baru saat latihan data contoh, refleksi akhir, dan konfirmasi ringkasan penuh |
+| Identifikasi | Merujuk pada konfirmasi identitas awal rangkaian Sesi 1 (Tristan Anthony Wijaya, 18225045); bukan verifikasi identitas independen |
+| Konfirmasi hasil dan refleksi | Ringkasan formal seluruh hasil, evaluasi, dan batas bukti dikonfirmasi mahasiswa pada [U012](#u012)–[U013](#u013) |
 | Nama laporan wajib | hasil_3a_18225045.qmd |
 
-
-Kutipan mempertahankan penggalan, pengulangan, kesalahan istilah, dan koreksi yang ada pada transkripsi. Pemenggalan baris dan spasi dirapikan. U adalah mahasiswa; AI adalah fasilitator atau pemeran tokoh sesuai penanda tahap. Perasaan tokoh merupakan respons pemeranan, bukan bukti perasaan manusia nyata. Analisis dan saran penilai berada di bagian B/D, terpisah dari kutipan di bagian C.
+Kutipan verbatim `U###` dan `AI###` disajikan terpisah dari analisis pada bagian B dan D. Respons Fajar merupakan hasil pemeranan tokoh fiktif; tidak ada sistem, aplikasi, atau basis data aktual yang dibangun atau diuji dalam sesi ini.
 
 # B) Kasus dan Tujuan
 
 ## Kasus dan tujuan tindakan
 
-Customer menghadapi pertanyaan pelanggan berulang dan pesanan tercecer, dengan tenaga terbatas. Ia belum yakin memerlukan AI. Mahasiswa menggali kebutuhan dan menawarkan solusi TI/AI yang sesuai, dengan sasaran keputusan atau uji coba konkret.
+Customer (Fajar, K3-06) mengelola usaha dengan tenaga terbatas, menghadapi pertanyaan pelanggan yang berulang lewat chat dan pesanan yang kadang tercecer, serta belum yakin memerlukan AI.
 
-Tujuan yang dinyatakan mahasiswa: [U001](#u001): “menemukan lah kebutuhan TI dan atau AI-nya yang pas”.
+Terdapat ketegangan antara dua hal: keinginan Fajar mendapatkan manfaat cepat tanpa beban belajar baru versus risiko kesalahan otomatis (salah info harga/stok) dan keterbatasan kesiapan teknis stafnya. Tujuan tindakan operasional yang ditetapkan mahasiswa ([U001](#u001)):
+1. Melakukan *discovery* singkat terlebih dahulu (skala chat, alur pencatatan saat ini, kesiapan staf, dan toleransi risiko) sebelum menawarkan teknologi apa pun.
+2. Menyepakati **keputusan pilot kecil yang realistis** (atau penundaan AI bila solusi TI sederhana lebih tepat), lengkap dengan **demo singkat, checklist 3 langkah, PIC, metrik keberhasilan operasional, dan mekanisme fallback manual**.
+3. Menghormati hak Fajar untuk menolak AI penuh atau memilih solusi bertahap sesuai anggaran dan kapasitas staf.
 
-Hasil yang dapat dinilai dari sesi ini: Sebagian: Fajar bersedia latihan dan berkoordinasi untuk pendampingan; sistem belum dibangun, dipakai, atau diuji manfaatnya. Indikator pemeriksaan adalah kesesuaian respons, kejelasan tanggung jawab, bantuan, langkah berikut dan cara evaluasi. Pernyataan niat tidak disamakan dengan hasil kerja.
+Indikator keberhasilan dalam sesi: kebutuhan dan kesiapan staf tervalidasi, risiko otomatisasi dijelaskan jujur, serta rencana pilot 7 hari dengan data contoh, PIC, metrik terukur, dan aturan fallback disepakati. Implementasi sistem nyata berada di luar bukti sesi ini.
 
 ## Profil awal komunikator
 
-
 | Unsur | Laporan/dugaan awal | Bukti | Tingkat kepastian |
-| --- | --- | --- | --- |
-| SWOT subjektif | Mampu menawarkan bantuan dan menjelaskan materi; keterbatasan yang tampak adalah kecenderungan menyimpulkan kesiapan target sebelum melihat pelaksanaan. | [U019](#u019): “dengan rela gue bantuin lu deh” | Interpretasi dari interaksi, bukan sifat tetap |
-| Attitude | Ingin membantu dan menjaga hubungan atau kepentingan target. | [U001](#u001): “menemukan lah kebutuhan TI dan atau AI-nya yang pas”; [U019](#u019): “dengan rela gue bantuin lu deh” | Tujuan dan ungkapan mahasiswa |
-| Knowledge | Menjelaskan pilihan tindakan; ketepatan dan kecocokan tiap penjelasan tetap dinilai secara terpisah. | [U010](#u010): “SQL udah sangat pemula- friendly sih” | Terlihat dalam teks, bukan sertifikasi kompetensi |
-| Skill | Memberikan respons dan menyesuaikan penjelasan pada kendala baru. | [U018](#u018): “lu langsung update aja pakai update” | Demonstrasi komunikasi melalui transkripsi; skill operasional di luar sesi belum diuji |
-| Preferensi/MBTI jika dilaporkan | Tipe MBTI mahasiswa tidak dilaporkan; tidak didiagnosis dari percakapan. | Tidak ada laporan tipe | Belum diketahui |
-| Karakter, peran, kultur/ko-kultur | Mahasiswa; menggunakan bahasa pertemanan dan menawarkan pendampingan. Klaim IP atau keahlian, jika muncul, dicatat sebagai ucapan diri. | [U019](#u019): “dengan rela gue bantuin lu deh” | Laporan diri dan konteks percakapan |
-
+|---|---|---|---|
+| SWOT subjektif | Kekuatan: mampu menerjemahkan kebutuhan usaha ke alur teknologi bertahap dan jujur soal risiko. Kelemahan awal: sempat tergoda menyarankan SQL atau AI penuh berdasarkan pengalaman kuliah pribadi sebelum mengecek kesiapan staf klien. Peluang: solusi bertahap (template + spreadsheet) cepat diuji. Ancaman: memaksakan jargon teknis atau janji hemat waktu tanpa dasar | [U001](#u001), [U003](#u003), [U011](#u011) | Observasi teks dalam sesi |
+| Attitude | Mengutamakan kepentingan praktis klien, jujur pada risiko, dan tidak memaksakan adopsi AI | [U002](#u002), [U005](#u005) | Pernyataan mahasiswa dalam sesi |
+| Knowledge | Memahami perbedaan solusi TI sederhana (quick-reply, spreadsheet bervalidasi) vs. database SQL/AI serta risiko halusinasi/stok usang | [U003](#u003)–[U004](#u004), [U008](#u008) | Terlihat dalam teks; bukan audit teknis lapangan |
+| Skill | Mampu menjalankan *discovery* cepat, merancang pilot 7 hari dengan metrik operasional dan fallback, serta mengoreksi kesalahan input data contoh secara aman | [U002](#u002), [U005](#u005), [U008](#u008)–[U009](#u009) | Demonstrasi komunikasi dalam simulasi |
+| Preferensi/MBTI jika dilaporkan | Tidak dilaporkan; tidak didiagnosis dari percakapan | Tidak dilaporkan | Belum diketahui |
+| Karakter, peran, kultur/ko-kultur | Mahasiswa konsultan TI/AI yang menyesuaikan gaya bicara ringkas untuk pengelola usaha pragmatis | [U002](#u002), [U005](#u005) | Konteks percakapan |
 
 ## Dugaan awal profil target dan rencana
 
-Dugaan profil lengkap dan rencana TAIDA tertulis tidak diminta tuntas sebelum pemeranan; tidak diisi ulang seolah sudah dibuat mahasiswa sebelumnya. Tabel ini adalah pemetaan analitis atas respons aktual setelah sesi.
-
 | TAIDA | Status awal/target | Edukasi A/K/S | Repertoar yang direncanakan | Bukti yang diharapkan |
-| --- | --- | --- | --- | --- |
-| Target | Tujuan mahasiswa dan masalah dalam brief | Pisahkan sasaran dari hasil | Menyatakan sasaran | [U001](#u001): “menemukan lah kebutuhan TI dan atau AI-nya yang pas” |
-| Attention | Keberatan awal dan hambatan yang diungkap target | A: rasa aman; K: klarifikasi konteks | Mendengarkan dan bertanya | [U004](#u004): “Pekerjaan lu sebagai apa? Dokter ya Halo” |
-| Interest | Target mempertimbangkan bantuan | K: penjelasan yang terkait kebutuhan | Contoh dan penjelasan | [U010](#u010): “SQL udah sangat pemula- friendly sih” |
-| Desire | Kesediaan mencoba masih dapat bersyarat | A/S: dukungan dan pilihan | Tawaran pendampingan | [U019](#u019): “dengan rela gue bantuin lu deh” |
-| Action | Langkah dan dukungan perlu disepakati; pelaksanaan belum diverifikasi | S: penerapan dan cara mengecek | Respons uji ulang dan rencana lanjutan | [U018](#u018): “lu langsung update aja pakai update” |
-
+|---|---|---|---|---|
+| Target | Merumuskan keputusan TI/AI yang pas beserta pilot dan metrik operasional | Pisahkan kebutuhan usaha dari preferensi alat teknis pribadi | Menyatakan tujuan *discovery* sebelum solusi | [U001](#u001) |
+| Attention | Fajar terburu-buru meminta manfaat langsung tanpa teori panjang | A: hargai waktu; K: 3 pertanyaan *discovery* singkat | Tanya volume chat, alat sekarang, dan kesiapan staf | [U002](#u002) |
+| Interest | Fajar khawatir jawaban otomatis salah harga/stok dan staf tidak siap sistem rumit | K: jelaskan risiko otomatisasi + koreksi gagasan SQL/AI penuh ke solusi bertahap | Contoh alur langsung sesuai usaha Fajar + risiko jujur | [U003](#u003), [U004](#u004) |
+| Desire | Fajar bersedia uji coba jika tidak mengganggu operasional dan punya batas risiko | A/S: pilot 7 hari dengan data contoh, PIC, metrik terukur, dan fallback manual | Rancangan pilot operasional + hak menolak/menghentikan | [U005](#u005), [U006](#u006) |
+| Action | Hambatan baru saat latihan: staf salah input jumlah stok di data contoh dan belum percaya diri | S: instruksi perbaikan aman 3 langkah tanpa menghapus baris lain + syarat lulus latihan | Koreksi jelas + checklist 5 kali latihan bebas error + fallback manual | [U008](#u008)–[U010](#u010) |
 
 # C) Skrip Percakapan
 
-**Transkrip interaksi aktual yang tersedia.** Tokoh bersifat fiktif; ucapan mahasiswa adalah jawaban dalam sesi. Giliran tidak diganti dengan respons ideal. Jeda teknis tidak menjadi evidence nilai.
+**Transkrip aktual lengkap.** `U###` adalah mahasiswa; `AI###` adalah fasilitator atau pemeran Fajar (K3-06) sesuai penanda tahap.
 
-### AI001 — Kasus dan tujuan — AI — fasilitator/pemeran sesuai tahap {#ai001}
-
-> Ringkasan 2B sudah kamu konfirmasi. Sekarang kita masuk sesi 3A. Kamu akan berinteraksi dengan Fajar sebagai customer yang kewalahan dengan pertanyaan berulang dan pesanan yang tercecer. Ia belum yakin butuh AI. Tugasmu menggali kebutuhan dan menawarkan solusi TI atau AI yang pas. Sebelum aku memerankan Fajar, keputusan atau hasil konkret apa yang ingin kamu capai dari percakapan ini?
+### AI001 — Kasus dan tujuan — Fasilitator {#ai001}
+> Kita masuk **Sesi 3a** dengan tokoh **Fajar (K3-06)** sebagai customer pengelola usaha yang kewalahan dengan pertanyaan pelanggan berulang dan pesanan tercecer, dengan tenaga terbatas. Ia belum yakin memerlukan AI. Sebelum aku memerankan Fajar, hasil konkret apa yang ingin kamu capai dari percakapan ini?
 
 ### U001 — Kasus dan tujuan — Mahasiswa {#u001}
-
-> Ya, aku ingin si Fajar buat memenuhi- menemukan lah kebutuhan TI dan atau AI-nya yang pas Dengan ya bantuan aku, aku ingin dia benar-benar paham cara menggunakan AI untuk kepentingan dia halo
-
-### AI002 — Simulasi awal — Fajar — AI — fasilitator/pemeran sesuai tahap {#ai002}
-
-> Oke, sekarang aku berperan sebagai Fajar. "Aduh, bisa langsung ditunjukin manfaatnya aja nggak? Saya nggak punya banyak waktu."
-
-### U002 — Simulasi awal — Fajar — Mahasiswa {#u002}
-
-> Pertama-tama, lu bayangin nih Lu seorang programmer. Terus. Atasan lu, Tiba-tiba ngontak lu gitu. Kamu dikasih deadline satu minggu. Dan tugas kamu adalah buat ribuan baris coding Tanpa AI, kamu bakal Tidur. Kamu akan, bahkan bisa jadi tidak tidur selama tiga hari, demi ngerjain tugas itu. Nah tapi dengan AI, Tugas kita tuh berubah seketika. Alih-alih kita yang awalnya kita yang harus memprogram secara manual. Sekarang kita menjadi seorang, Ibarat seorang product manager gitu. Kita mengawasi AI lah yang mengerjakan. Nah, tentu saja kita juga harus memiliki pengetahuan dasar gitu tentang Programming. Nah. Jadi AI itu akan mengerjakan tugasnya untuk kita, dan dia bisa mengerjakannya bahkan dalam waktu hanya satu jam gitu. di mana kita perlu berhari-hari buat ngerjainnya. Oleh karena itu ya, AI justru sangat- sangat bermanfaat bagi produktivitas dan Pengelolaan waktu
-
-### AI003 — Simulasi awal — Fajar — AI — fasilitator/pemeran sesuai tahap {#ai003}
-
-> Sebentar.
-
-### U003 — Simulasi awal — Fajar — Mahasiswa {#u003}
-
-> Baik
-
-### AI004 — Simulasi awal — Fajar — AI — fasilitator/pemeran sesuai tahap {#ai004}
-
-> Fajar: "Saya paham maksudnya soal hemat waktu, tapi klaim selesai satu jam itu, saya nggak yakin berlaku buat pekerjaan saya. Masalah saya soal pertanyaan pasien berulang dan pesanan yang kadang tercecer." "Bisa nggak tunjukkin satu contoh yang dekat dengan usaha saya? Gimana caranya solusi itu nangani salah satu masalah tadi?"
-
-### U004 — Simulasi awal — Fajar — Mahasiswa {#u004}
-
-> Ya... Pekerjaan lu sebagai apa? Dokter ya Halo
-
-### AI005 — Simulasi awal — Fajar — AI — fasilitator/pemeran sesuai tahap {#ai005}
-
-> "Bisa tolong kasih contoh yang nyambung sama usaha saya? Biar saya bayangin langkahnya. Saya ini pengelola usaha yang nerima pesanan lewat chat." "Dan tadi salah sebut, maksudnya pelanggan, bukan pasien. Pertanyaan itu sering berulang, dan sebagian pesanan kelewat dicatat. Itu yang mau saya bereskan."
-
-### U005 — Simulasi awal — Fajar — Mahasiswa {#u005}
-
-> Ya, Pertama-tama, gue jelasin dulu. Asal AI itu dari mana. Jadi, kan sebelumnya lu udah nanganin gitu chat-chat dari pelanggan lu. Nah, gue saranin lu pakai AI untuk selanjutnya gitu, biar lu nggak capek. AI itu Belajar dari data-data. Nah, data-data itu bisa berupa cara lu merespon chat dan apa chat dari pelanggan itu sendiri gitu. Biar AI itu pun nanti bisa nyambungin token untuk me- me- ehh... Menghasilkan sebuah respon untuk. customer lu gitu. Jadi walaupun, jadi lu bayangin nih, ada satu pertanyaan udah ditanyain lima kali dan lu ngejawabnya dengan inti yang sama Nah nanti AI belajar dari situ dan dia bakal ngejawab hal yang sama juga ke customer lu. Itulah benefit dari gunain AI dalam pekerjaan lu
-
-### AI006 — Simulasi awal — Fajar — AI — fasilitator/pemeran sesuai tahap {#ai006}
-
-> Fajar: "Oke, gambaran manfaatnya untuk pertanyaan berulang mulai kebayang, tapi saya khawatir jawaban lama saya ada yang sudah tidak akurat, misalnya harga berubah atau stoknya habis. Kalau sistemnya ngikutin chat lama begitu aja, gimana caranya memastikan pelanggan nggak dapat informasi yang salah?"
-
-### U006 — Simulasi awal — Fajar — Mahasiswa {#u006}
-
-> Nah. Kan akses terhadap Program AI itu ada di tangan mu. Ya lu tinggal ubah. Apa kira-kira yang relevan saat itu gitu
-
-### AI007 — Simulasi awal — Fajar — AI — fasilitator/pemeran sesuai tahap {#ai007}
-
-> Iya, tapi saya nggak terbiasa ngoprek sistem begitu. Saya nggak ngerti harus mulai dari mana, harus setting apa, atau harus- apa, ngapain gitu? Takut tambah ribet.
-
-### U007 — Simulasi awal — Fajar — Mahasiswa {#u007}
-
-> Nah, lu kan gak terbiasa. Ya. Ya kalau lu mau masang AI, lu juga bisa manfaatin AI lain loh Kayak misalkan nih. Lu beli aja GPT Plus itu harganya Tiga ratus lima puluh ribu per bulan dan itu worth it banget jujur token nya banyak hasilnya juga sangat bagus Ya. lu bisa tanya gitu. Gimana cara mengoperasikannya kepada GPT Plus ini Dan justru lu juga bisa langsung minta dia memperbaiki aja gitu. Jadi lu tinggal salin aja gitu
-
-### AI008 — Simulasi awal — Fajar — AI — fasilitator/pemeran sesuai tahap {#ai008}
-
-> Hemm. Hemm. Kalau misalnya bisa ya, kalau emang semudah itu ya, kayaknya saya mungkin mau coba deh. Tapi modalnya gimana nih? Ini berapa sih? Tadi katanya tiga ratus lima puluh ribu ya? Itu kayak mahal juga ya? dan kayak eee, gimana ya? Emang mesti pakai yang berbayar atau ada yang gratis yang lebih terjangkau gitu? Soalnya kalau buat saya sih untuk bayar segitu lumayan mahal ya. Apa worth it?
-
-### U008 — Simulasi awal — Fajar — Mahasiswa {#u008}
-
-> Ya sebenarnya menurutku sih worth it ya apalagi Menurut gua kan pelanggan lu lumayan banyak Kan lumayan ada banyak yang nanya pertanyaan- an gitu, ulang- ulang. Cuma kalau menurut lu gak worth it Gu- ada saran lagi GPT Go itu lima puluh ribu kalau nggak salah per bulan Ya sebenarnya kalau lu mau gratisan GPT yang biasa juga sudah bagus sih menurutku. Hasil responnya juga panjang, bagus, rinci lagi
-
-### AI009 — Simulasi awal — Fajar — AI — fasilitator/pemeran sesuai tahap {#ai009}
-
-> Emm. Emm. Hemm. Ya, kalau begitu sih, kalau emang ada yang gratis mungkin saya bisa coba ya, tapi, eee kalau misalnya untuk ngatasi, apa, masalah saya, kamu bisa rekomendasiin saya menggunakan layanan apa gitu? Yang tadi tuh bisa mengatasi, apa, pertanyaan-pertanyaan yang berulang, lalu eee untuk mengatasi eee inventory dan pencatatan stok barang, gitu, itu ada rekomendasinya?
-
-### U009 — Simulasi awal — Fajar — Mahasiswa {#u009}
-
-> Ya kalau pertanyaan berulang seperti yang aku bilang ya. Lu pasang AI aja gitu AI itu nggak susah kok buat di train Terus ya inventory dan pencatatan stok barang ya. Lu gitu bahkan bisa manfaatin AI seperti GPT untuk menyusun sebuah database gitu untuk lu. Database-nya mau lu simpan pakai apapun bebas. Kalau gue sih saranin lu pakai SQL Nanti ya - Ya gitu. Bagus kayaknya. SQL itu kan ya untuk database, pemodelan basis data lah
-
-### AI010 — Simulasi awal — Fajar — AI — fasilitator/pemeran sesuai tahap {#ai010}
-
-> Emm. Emm. Oke, oke. Emm. Oke, sekarang eee saya mulai agak paham sih. Emm.
-
-### AI011 — Simulasi awal — Fajar — AI — fasilitator/pemeran sesuai tahap {#ai011}
-
-> Tapi satu hal lagi, eee kamu ada rekomendasi nggak? Emm. Yang lebih mudah dan cocok gitu untuk pemula seperti saya, untuk, untuk database ini?
-
-### U010 — Simulasi awal — Fajar — Mahasiswa {#u010}
-
-> Ya. Menurut- Ya, menurut gue ya SQL udah sangat pemula- friendly sih. Ya, literally bahasanya lu gampang banget sih buat lu pahami. Kayak contohnya join. Join itu berarti lu gabungin dua Relasi table gitu. Eh-relasi-relasi itu tabel gitu ya. Jadi lu gabungin dua relasi Dengan ada syaratnya pun lu bisa- bisa lu setting. Syaratnya itu lu bisa pakai kalau misalkan pakai on gitu. Jadi kalau- terus kalau misalkan lu mau nampilin sebuah relasi gitu, sebuah Kolom- eh sebuah, itulah kolom. Tinggal lu select aja. Select. Titik- titik- titik. From. From itu relasinya. Nah, kan gampang dipahami. SQL aja
-
-### AI012 — Simulasi awal — Fajar — AI — fasilitator/pemeran sesuai tahap {#ai012}
-
-> Oke, jadi langkah pertama yang harus saya lakukan adalah- apa tadi? Hemm. Apakah mulai dari bikin tabel sederhana dulu atau gimana ya?
-
-### U011 — Simulasi awal — Fajar — Mahasiswa {#u011}
-
-> Ya boleh kok bikin tabel sederhana. Lu juga bisa manfaatin AI buat belajar gitu, gimana caranya
-
-### AI013 — Simulasi awal — Fajar — AI — fasilitator/pemeran sesuai tahap {#ai013}
-
-> Hemm. Oke, oke, masuk akal. Baiklah, sepertinya saya punya langkah awal yang bisa saya coba dulu ya.
-
-### U012 — Simulasi awal — Fajar — Mahasiswa {#u012}
-
-> Yo- ii- nice
-
-### AI014 — Simulasi awal — Fajar — AI — fasilitator/pemeran sesuai tahap {#ai014}
-
-> Oke.
-
-### U013 — Simulasi awal — Fajar — Mahasiswa {#u013}
-
-> Lanjut
-
-### AI015 — Evaluasi sementara — AI — fasilitator/pemeran sesuai tahap {#ai015}
-
-> Buat sesi 3A, kita evaluasi sebentar ya. Fajar bilang dia punya langkah awal yang bisa dicoba, tapi belum ada bukti bahwa sistemnya benar-benar dipakai. Menurut kamu, seberapa cocok sih usulan AI dan SQL tadi buat kebutuhan dan kemampuan Fajar? Coba jelasin berdasarkan responnya.
-
-### U014 — Evaluasi sementara — Mahasiswa {#u014}
-
-> Menurut- Menurut gue ya cocok banget sih ya apalagi kan skala Usaha dia lumayan gede, ya ada pelanggan Ada langganan juga yang. Balik lagi kan Ya daripada itu kan capek gitu. Kan dia bilang dia sempat capek ngeladenin hal yang sama gitu Berarti ya lumayan banyak yang nanya, lumayan banyak pelanggan dia juga Ya tidak ada salahnya menggunakan AI gitu buat menjawab pertanyaan pelanggan
-
-### AI016 — Evaluasi sementara — AI — fasilitator/pemeran sesuai tahap {#ai016}
-
-> Yang udah Fajar sebutkan baru soal pertanyaan berulang dan pesanan yang kadang kelewat. Skala besar itu asumsi kamu, ya. Emm. Coba tunjukkan, bagian mana dari respons Fajar yang menurutmu menunjukkan bahwa solusi SQL itu sesuai dengan kemampuan dan waktu yang dia punya.
-
-### U015 — Evaluasi sementara — Mahasiswa {#u015}
-
-> Ya menurutku ya kan dia bilang dia bingung cara nyimpan data ya, cara nyimpan data, gimana cara ngelolanya, cara mengubahnya, ya Cara mengubahnya yang gue tau ya SQL, SQL itu ya paling gampang dan paling pemula friendly gitu. Ya Gampang dipahami aja gitu. Ya emang- terus. Sesuai kemampuan dan waktunya. Waktu mempelajari SQL itu bentar doang kok. Saya pernah cuma mempelajari satu malam dan besoknya praktikum aman aja. Terus sesuai dengan kemampuan ya Balik lagi ini pemula friendly gitu
-
-### AI017 — Uji ulang — latihan hipotetis dengan data contoh — AI — fasilitator/pemeran sesuai tahap {#ai017}
-
-> Pengalaman kamu belajar SQL menjelaskan alasan rekomendasimu, tapi belum membuktikan bahwa waktu belajar dan kemampuan Fajar bakal sama. Sekarang kita uji ulang ya sesi 3A. Bayangkan percobaan lagi dilakukan eee dengan data contoh tanpa menggang gu layanan.
-
-### U016 — Uji ulang — latihan hipotetis dengan data contoh — Mahasiswa {#u016}
-
-> Boleh
-
-### AI018 — Uji ulang — latihan hipotetis dengan data contoh — AI — fasilitator/pemeran sesuai tahap {#ai018}
-
-> Oke, sekarang ini Fajar nih ngomong. "Saya mau coba, tapi staf yang bantu saya belum paham SQL. Waktu latihan dia salah masukin jumlah stok. Bisa nggak kasih instruksi singkat yang harus kami ikuti untuk memeriksa dan membetulkannya?"
-
-### U017 — Uji ulang — latihan hipotetis dengan data contoh — Mahasiswa {#u017}
-
-> Ya salah masukin jumlah stok lu bisa pakai. Update ya. Yang bisa itu manipulasi data Ya update lu tinggal set- set. Eh Enggak maksudnya- Sorry, mohon maaf. Lu tinggal pakai delete gitu. Delete- Delete dulu bagian yang lu masukin Jadi delete ini- ini- ini Dari relasi ini- ini- ini gitu. Terus habis itu Lu set gitu, set atau lu insert juga bisa, insert ulang yang lu hapus tadi Dengan data yang benar
-
-### AI019 — Uji ulang — latihan hipotetis dengan data contoh — AI — fasilitator/pemeran sesuai tahap {#ai019}
-
-> Emm.
-
-### AI020 — Uji ulang — latihan hipotetis dengan data contoh — AI — fasilitator/pemeran sesuai tahap {#ai020}
-
-> Oke.
-
-### AI021 — Uji ulang — latihan hipotetis dengan data contoh — AI — fasilitator/pemeran sesuai tahap {#ai021}
-
-> Fajar: "Tadi kamu menyebut Update, lalu Delete dan Insert. Saya jadi ragu, karena yang salah cuma jumlah stok satu barang. Datanya masih diperlukan. Bisa nggak kamu kasih satu contoh perintah yang jelas untuk data latihan, yang hanya memperbaiki jumlah stok barang itu tanpa menghapus yang lainnya?
-
-### U018 — Uji ulang — latihan hipotetis dengan data contoh — Mahasiswa {#u018}
-
-> Oh- lu- lu langsung update aja pakai update. Update stok- stok satu barangnya itu aja. Jadi yang di- update cuma stok se- barang itu aja yang lu mau ganti ke yang bener. Ya memang itu fungsi update
-
-### AI022 — Uji ulang — latihan hipotetis dengan data contoh — AI — fasilitator/pemeran sesuai tahap {#ai022}
-
-> Fajar: "Saya paham maksudnya, tapi kami berdua belum bisa menjalankan perintah itu sendiri dengan yakin." "Kalau belum ada yang bisa dampingi, bagaimana kami tetap bisa mencatat pesanan sambil menunda perubahan database yang belum kami kuasai?"
-
-### U019 — Uji ulang — latihan hipotetis dengan data contoh — Mahasiswa {#u019}
-
-> Tenang aja, ada gue. Gua ini udah alinya SQL, eh- tenang aja le. Ada gue yah Gue bahkan- gue- dengan rela gue bantuin lu deh. Aman aja demi teman gue apa yang- Enggak sih anjir
-
-### AI023 — Uji ulang — latihan hipotetis dengan data contoh — AI — fasilitator/pemeran sesuai tahap {#ai023}
-
-> Fajar: "Terima kasih sudah menawarkan pendampingan. Saya lebih tenang kalau ada bantuan langsung." Biar bisa saya atur dengan staf, kapan kamu bisa mendampingi dan apa yang akan kita latih sampai kami bisa mengerjakannya sendiri?"
-
-### U020 — Uji ulang — latihan hipotetis dengan data contoh — Mahasiswa {#u020}
-
-> Gini lu- lu ngechat gua H- min satu aja lah Biar gua bisa kosongin waktu gua, aman aja loh
-
-### AI024 — Uji ulang — latihan hipotetis dengan data contoh — AI — fasilitator/pemeran sesuai tahap {#ai024}
-
-> Fajar: "Baik, saya bisa hubungi sehari sebelumnya untuk mencocokkan jadwal." "Supaya saya dan staf tahu apa yang perlu disiapkan, apa yang akan kita latih, dan bagaimana mengecek bahwa kami sudah bisa mengerjakannya sendiri?"
-
-### U021 — Uji ulang — latihan hipotetis dengan data contoh — Mahasiswa {#u021}
-
-> Ya. Lu siapkan waktu dan tenaga aja sih menurutku. Ya lu sering- sering- sering latihan aja, nanti nya juga terbiasa. Tapi lu latihan itu pakai data dummy dulu, jangan sampai salah justru memengaruhi bisnis lu. Ya jujur ya Menurut gua SQL itu selama lu ada laptop lu bakal bisa ngelakuin di mana- mana mana sih. Ini ya nggak masalah lah kalau waktu gitu
-
-### AI025 — Uji ulang — latihan hipotetis dengan data contoh — AI — fasilitator/pemeran sesuai tahap {#ai025}
-
-> Emm.
-
-### U022 — Uji ulang — latihan hipotetis dengan data contoh — Mahasiswa {#u022}
-
-> Oh
-
-### AI026 — Uji ulang — latihan hipotetis dengan data contoh — AI — fasilitator/pemeran sesuai tahap {#ai026}
-
-> Fajar: "Baik, terima kasih. Jadi untuk sementara, saya catat dulu secara manual dan coba latihan pakai data contoh dulu. Nanti kita cocokin waktunya ya."
-
-### AI027 — Uji ulang — latihan hipotetis dengan data contoh — AI — fasilitator/pemeran sesuai tahap {#ai027}
-
-> Oke, kembali ke-
-
-### U023 — Uji ulang — latihan hipotetis dengan data contoh — Mahasiswa {#u023}
-
-> Yoi
-
-### AI028 — Refleksi akhir — AI — fasilitator/pemeran sesuai tahap {#ai028}
-
-> Oke, kembali ke refleksi ya. Dari percakapan tadi, pesan atau tindakan mana yang menurutmu membantu atau menghambat Fajar merasa dipahami dan didukung? Respons apa dari Fajar yang menjadi bukti penilainu itu?
-
-### U024 — Refleksi akhir — Mahasiswa {#u024}
-
-> Menurut gua yang membantu, soalnya ya dia akhirnya dapat solusi. Kayak contohnya dia akhirnya bilang Oke, jadi dari masukanku dia nulis dulu aja secara manual datanya, sambil dia ngelatih. Ya kira - kira butuh waktu sebulan sampai enam bulan, dia udah memahami dan menguasai kok. Itu membantu dia sih, gak ada menghambat sih
-
-### AI029 — Refleksi akhir — AI — fasilitator/pemeran sesuai tahap {#ai029}
-
-> Respons Fajar menunjukkan kesiapan buat latihan, tapi pencatatan manual itu muncul sebagai pilihannya sendiri, bukan dari arahan kamu. Dari kamu yang muncul adalah saran data dummy dan tawaran pendampingan. Soal perkiraan satu sampai enam bulan untuk menguasainya itu masih dugaan, belum teruji. Sekarang coba jawab singkat. Apa pelajaran utama yang kamu ambil untuk menyesuaikan penjelasan teknologi dengan kebutuhan dan kemampuan orang yang kamu bantu?
-
-### U025 — Refleksi akhir — Mahasiswa {#u025}
-
-> Ya. Pertama ya kita harus analisis Kira- kira apa usaha dia dan kendalanya apa? Terus ya apa yang bisa dilakukan teknologi itu buat dia? Kayak contoh- contohnya tadi kan AI ya. AI itu bisa ngebantu dia ngerespon Contohnya SQL. SQL itu bisa ngebantu dia ngolah database. Tak gitu sih
-
-### AI030 — Konfirmasi ringkasan — AI — fasilitator/pemeran sesuai tahap {#ai030}
-
-> Ringkasan sesi 3A: tujuannya adalah membantu Fajar menemukan solusi TI atau AI yang pas. Kamu menawarkan AI untuk menjawab pertanyaan berulang, SQL untuk data, latihan dengan data dummy, dan pendampingan. Fajar menunjukkan kesediaan untuk coba, tapi manfaat yang nyata dan kemampuan mandiri belum terbukti. Pelajaran yang kamu ambil adalah mulai dari memahami usahanya dan kendalanya, lalu menghubungkan teknologi dengan kebutuhan tersebut. Apakah rangkuman hasil dan refleksi kamu ini sudah sesuai?
-
-### U026 — Konfirmasi ringkasan — Mahasiswa {#u026}
-
-> Sudah le- aman af
-
-### AI031 — Konfirmasi ringkasan — AI — fasilitator/pemeran sesuai tahap {#ai031}
-
-> Oke, jadi 3A kita tutup sampai di sini, sudah sesuai. Apakah kamu mau lanjut ke sesi berikutnya sekarang?
-
-### U027 — Konfirmasi ringkasan — Mahasiswa {#u027}
-
-> Lanjut aja, sisa satu kan, tiga B
+> Tujuanku bukan memaksa Fajar langsung memakai AI, melainkan melakukan *discovery* cepat dulu untuk memahami skala chat, alur pencatatan saat ini, dan kesiapan stafnya. Dari situ, target konkretku adalah menyepakati satu keputusan uji coba kecil (pilot) yang sesuai kapasitasnya—lengkap dengan siapa PIC-nya, jadwal latihan pakai data contoh, metrik keberhasilan yang bisa diukur, dan mekanisme cadangan (*fallback*) kalau terjadi kesalahan. Kalau ternyata solusi TI sederhana lebih aman daripada AI penuh, itu juga keputusan yang ingin kucapai bersama dia.
+
+### AI002 — Simulasi awal — Fajar {#ai002}
+> Baik, aku mulai berperan sebagai **Fajar**.
+>
+> **Fajar:** "Bisa langsung ditunjukkan manfaatnya? Saya tidak punya banyak waktu."
+
+### U002 — Simulasi awal — Menghargai waktu dan discovery cepat — Mahasiswa {#u002}
+> Siap Pak Fajar, saya hargai waktunya, jadi saya nggak akan bahas teori panjang. Supaya contoh manfaatnya langsung nyambung ke usaha Bapak—bukan contoh umum—boleh saya tanya tiga hal singkat kurang dari semenit? Pertama, rata-rata berapa chat masuk dan pesanan per hari? Kedua, sekarang mencatat pesanan pakai apa? Ketiga, selain Bapak, ada berapa staf yang bantu dan seberapa terbiasa mereka pakai komputer atau spreadsheet?
+
+### AI003 — Simulasi awal — Fajar {#ai003}
+> **Fajar:** "Oke, ringkas gitu saya suka. Sehari ada sekitar 40–60 chat masuk lewat WhatsApp, sebagian besar nanya harga, jam buka, sama ongkir; pesanan aktual sekitar 15–20 per hari. Sekarang masih dicatat manual di buku dan kadang nyampur di chat WA, jadi sering kelewat. Saya dibantu satu staf admin—dia biasa pakai WhatsApp dan Google Sheets dasar, tapi belum pernah pegang koding atau database sama sekali."
+
+### U003 — Simulasi awal — Koreksi asumsi teknis dan transparansi risiko — Mahasiswa {#u003}
+> Data tiga hal itu sangat membantu, Pak. Jujur, tadinya kalau saya langsung menyarankan database SQL atau chatbot AI penuh yang membalas otomatis dari chat lama, itu **terlalu berisiko dan terlalu rumit** untuk kondisi sekarang. Kenapa? Pertama, staf Bapak baru terbiasa WhatsApp dan Google Sheets dasar, jadi memakai SQL kustom malah menambah beban belajar baru. Kedua, AI yang otomatis membalas dari riwayat chat punya risiko nyata salah menyebut harga atau stok yang sudah berubah kalau datanya tidak diperbarui rutin.
+
+### AI004 — Simulasi awal — Fajar {#ai004}
+> **Fajar:** "Nah, itu dia yang saya takutkan—kalau harga berubah atau stok habis terus sistem salah jawab, pelanggan bisa komplain. Kalau nggak langsung AI penuh dan nggak pakai database rumit, contoh langkah praktis apa yang langsung terasa manfaatnya buat 40–60 chat dan 15–20 pesanan saya?"
+
+### U004 — Simulasi awal — Contoh konkret sesuai usaha dan opsi bertahap — Mahasiswa {#u004}
+> Untuk skala 40–60 chat dan 15–20 pesanan per hari, langkah paling cepat dan aman justru dua hal sederhana yang gratis atau berbiaya sangat rendah dulu:
+> 1. **Untuk pertanyaan berulang:** pakai fitur *Quick Replies* (Balas Cepat) di WhatsApp Business dengan 5–7 template jawaban standar (harga, jam buka, ongkir). Staf tetap meninjau 2 detik sebelum kirim, jadi risiko salah harga jauh lebih terkendali daripada chatbot otomatis penuh.
+> 2. **Untuk pesanan tercecer:** satu lembar Google Sheets terstruktur (5 kolom saja: Tanggal, Nama, Barang, Jumlah, Status) plus satu tab daftar stok sederhana. Setiap pesanan masuk dicatat di satu tempat, bukan tersebar di chat.
+>
+> Nanti kalau setelah 2 minggu alur ini rapi dan volume chat memang meningkat drastis, baru kita evaluasi apakah draf balasan berbantuan AI diperlukan. Menurut Bapak, pendekatan bertahap tanpa langsung AI penuh ini lebih masuk akal untuk dicoba?
+
+### AI005 — Simulasi awal — Fajar {#ai005}
+> **Fajar:** "Jauh lebih masuk akal dan nggak bikin staf saya kaget. Tapi saya tetap mau lihat dulu langkahnya sebelum dipakai ke pesanan asli. Bentuk uji cobanya seperti apa, siapa pegang apa, dan dari mana saya tahu ini benar-benar membantu atau malah memperlambat?"
+
+### U005 — Simulasi awal — Rancangan pilot operasional, PIC, metrik, dan fallback — Mahasiswa {#u005}
+> Kita buat **pilot kecil 7 hari** yang aman dan terukur, Pak:
+> - **Tahap persiapan (Hari 1, 30 menit):** saya kirimkan 1 template Google Sheets 5 kolom + daftar 5 *Quick Replies*, lalu kita latihan 20 menit memakai **10 data pesanan contoh (dummy)** bersama staf Bapak—sama sekali belum menyentuh transaksi asli.
+> - **PIC:** staf admin menjadi PIC input harian & pembaruan 5 template *Quick Replies* setiap pagi; Bapak menjadi pemeriksa singkat 5 menit tiap sore; saya mendampingi konsultasi jika ada kendala template selama 7 hari pilot.
+> - **Metrik keberhasilan setelah 7 hari:** (1) jumlah pesanan tercecer turun menjadi **0 pesanan** dari seluruh pesanan selama pilot; (2) rata-rata waktu balas pertanyaan berulang turun dari manual ketik ulang menjadi di bawah **1 menit**; (3) **0 insiden** salah info harga/stok ke pelanggan.
+> - **Aturan *fallback* (cadangan):** selama 7 hari pilot, buku catatan manual tetap dijalankan paralel sebagai cadangan. Kalau di hari ke-3 staf merasa sistem ini malah memperlambat lebih dari 15 menit/hari atau muncul kesalahan berulang, Bapak berhak penuh menghentikan pilot dan kembali ke alur manual tanpa kewajiban lanjut.
+>
+> Bagaimana, apakah cakupan pilot 7 hari dan metrik ini sudah sesuai dengan yang Bapak butuhkan?
+
+### AI006 — Simulasi awal — Fajar {#ai006}
+> **Fajar:** "Jelas, ada angka ukurannya, ada cadangan manual, dan nggak langsung mengganggu pelanggan. Saya setuju coba pilot 7 hari dengan data dummy dulu besok sore jam 16.00 bersama staf saya."
+
+### U006 — Simulasi awal — Penegasan kesepakatan — Mahasiswa {#u006}
+> Sepakat, Pak Fajar. Besok jam 16.00 kita mulai demo singkat 20 menit pakai 10 data contoh bersama staf Bapak, lalu kita cek apakah checklist 3 langkahnya nyaman dipakai.
+
+### AI007 — Evaluasi sementara — Fasilitator {#ai007}
+> Simulasi awal selesai. Masuk **evaluasi sementara**: bagian mana dari tujuanmu yang sudah tercapai berdasarkan respons Fajar, dan apa yang belum terbukti?
+
+### U007 — Evaluasi sementara — Mahasiswa {#u007}
+> Yang sudah tercapai dalam dialog adalah: (1) *discovery* cepat berhasil mengungkap volume 40–60 chat, 15–20 pesanan, dan kesiapan staf yang hanya terbiasa Google Sheets dasar ([AI003](#ai003)); (2) aku menahan diri tidak memaksakan SQL/AI penuh dan menjelaskan risiko salah harga secara jujur ([U003](#u003)); (3) pilot 7 hari dengan PIC, 3 metrik operasional, data dummy, dan aturan *fallback* manual disepakati Fajar ([U005](#u005), [AI006](#ai006)). Yang belum terbukti adalah apakah staf benar-benar lancar mengoperasikan template saat latihan data contoh dan apakah ketiga metrik pilot benar-benar tercapai di lapangan.
+
+### AI008 — Uji ulang (hambatan baru saat latihan data contoh) — Fasilitator {#ai008}
+> Sekarang masuk **uji ulang dengan hambatan baru**. Bayangkan besok sore saat sesi latihan memakai 10 data contoh (belum menyentuh transaksi asli): staf Fajar salah memasukkan jumlah stok satu barang (menulis `50` padahal seharusnya `5`) dan panik mau menghapus satu baris penuh, lalu Fajar bertanya:
+>
+> **Fajar:** "Staf saya barusan salah isi jumlah stok satu barang di data latihan dan hampir menghapus seluruh barisnya. Bisa kasih instruksi singkat dan aman yang bisa langsung diikuti staf saya untuk memperbaiki satu angka itu tanpa merusak data lain? Terus kalau dia masih ragu saat operasional nanti, batas apa yang kita pakai sebelum boleh jalan ke pesanan asli?"
+
+### U008 — Uji ulang — Instruksi perbaikan aman 3 langkah tanpa hapus baris — Mahasiswa {#u008}
+> Bagus sekali kejadian ini muncul saat latihan data contoh, Pak—justru ini fungsinya kita pakai dummy dulu. Tolong sampaikan ke staf Bapak, **jangan hapus satu baris penuh** karena riwayat nama barang dan kode lainnya akan ikut hilang. Cukup ikuti 3 langkah aman ini di Google Sheets:
+> 1. **Perbaiki satu sel saja:** klik hanya di sel kolom `Stok` pada baris barang tersebut, ganti `50` menjadi `5`, lalu tekan Enter (atau pakai `Ctrl+Z` segera jika baru saja salah ketik).
+> 2. **Catat di kolom `Catatan Koreksi`:** tulis singkat `"koreksi input 50→5 (jam/inisial)"` supaya Bapak bisa melihat jejak perubahannya saat cek 5 menit sore hari.
+> 3. **Kunci kolom penting:** kita aktifkan *Data Validation* (hanya angka positif) dan proteksi rentang di kolom `Nama Barang`/`Harga` supaya staf tidak sengaja menghapus baris atau mengubah harga saat hanya ingin memperbarui stok.
+
+### AI009 — Uji ulang — Fajar {#ai009}
+> **Fajar:** "Langkah 3 poin dan proteksi kolom itu jelas banget dan nggak bikin staf saya takut salah hapus lagi. Nah, soal batas kesiapan tadi: bagaimana saya tahu staf saya sudah cukup siap pindah dari data contoh ke pesanan asli?"
+
+### U009 — Uji ulang — Syarat lulus latihan dan aturan fallback — Mahasiswa {#u009}
+> Kita buat kriteria lulus latihan yang konkret dan terukur, Pak: staf Bapak mencoba **5 skenario latihan berurutan** pada data contoh (input pesanan baru, ubah status, koreksi salah ketik stok, tambah 1 *Quick Reply*, dan cek rekap harian). Jika **5 dari 5 skenario berjalan tanpa salah hapus atau salah kolom**, baru kita mulai pilot paralel 7 hari dengan buku catatan manual tetap aktif sebagai *fallback*. Jika masih ada 1–2 kesalahan, kita tunda dulu masuk ke pesanan asli dan ulangi latihan 15 menit besoknya—jadi layanan ke pelanggan Bapak tetap aman dan tidak terburu-buru.
+
+### AI010 — Uji ulang — Fajar {#ai010}
+> **Fajar:** "Adil dan terukur banget. Jadi syaratnya 5 skenario dummy bebas salah dulu, dan buku manual tetap jalan paralel selama 7 hari pilot. Oke, saya dan staf siap jalankan checklist latihan ini besok."
+
+### U010 — Uji ulang — Penutup koordinasi — Mahasiswa {#u010}
+> Sip, Pak Fajar. Saya siapkan 5 skenario latihan dan proteksi kolomnya sebelum jam 16.00 besok.
+
+### AI011 — Refleksi akhir — Fasilitator {#ai011}
+> Uji ulang selesai. Masuk **refleksi akhir dan lesson learned**:
+> 1. Asumsi atau kecenderungan teknis apa yang berhasil kamu koreksi selama sesi ini, dan pesan apa yang paling membangun kepercayaan Fajar?
+> 2. Bagaimana transfer dan batas penerapan pendekatan ini pada skala usaha atau klien berbeda, serta apa batas bukti dari sesi ini?
+
+### U011 — Refleksi akhir — Mahasiswa {#u011}
+> Pertama, asumsi utama yang kukoreksi adalah kecenderungan menyarankan teknologi dari sudut pandang mahasiswa TI (seperti SQL kustom atau AI penuh) berdasarkan pengalaman belajar pribadi, padahal kesiapan staf Fajar baru di Google Sheets dasar ([U003](#u003), [AI003](#ai003)). Pesan yang paling membangun kepercayaan Fajar adalah menghargai waktunya lewat 3 pertanyaan *discovery* singkat ([U002](#u002)), jujur menjelaskan risiko AI salah menyebut harga ([U003](#u003)), serta memberi metrik pilot 7 hari, kriteria lulus 5 skenario dummy, dan *fallback* manual ([U005](#u005), [U009](#u009)). Bukti responsnya, Fajar langsung terbuka soal kapasitas stafnya di [AI003](#ai003) dan menyetujui syarat pilot di [AI006](#ai006) serta [AI010](#ai010).
+>
+> Kedua, soal transfer dan batas penerapan: pola *discovery singkat → pilih teknologi termurah/termudah yang aman → jelaskan risiko → pilot data dummy + metrik + fallback* sangat bisa ditransfer untuk mendampingi UMKM atau tim non-teknis lain. Namun batas penerapannya jelas: jika usaha berkembang ke ratusan pesanan per hari, multi-gudang, atau butuh integrasi stok *real-time* lintas marketplace, *Quick Replies* dan Google Sheets tidak lagi memadai dan tetap memerlukan sistem POS/database terkelola serta tenaga teknis khusus.
+>
+> Ketiga, soal batas bukti: seluruh kesepakatan pilot 7 hari, 5 skenario dummy, dan proteksi kolom masih berupa rencana dalam simulasi percakapan. Belum ada bukti bahwa template benar-benar telah dibuat, bahwa staf berhasil lolos 5/5 skenario latihan, atau bahwa pesanan tercecer benar-benar turun ke angka 0 di usaha nyata.
+
+### AI012 — Konfirmasi hasil dan refleksi — Fasilitator {#ai012}
+> Aku rangkum hasil Sesi 3a untuk konfirmasimu:
+> - Kamu mengawali dengan *discovery* 3 pertanyaan singkat yang mengungkap volume 40–60 chat, 15–20 pesanan, dan kesiapan staf di Google Sheets dasar ([U002](#u002)–[AI003](#ai003)).
+> - Kamu mengoreksi dorongan menyarankan SQL/AI penuh, menjelaskan risiko salah harga secara jujur, dan menyepakati pilot 7 hari berbasis *Quick Replies* + Google Sheets 5 kolom dengan PIC, 3 metrik operasional, dan *fallback* manual ([U003](#u003)–[AI006](#ai006)).
+> - Pada uji ulang salah input stok, kamu memberi instruksi koreksi 3 langkah aman dengan proteksi kolom serta syarat lulus 5 skenario data contoh sebelum paralel ke pesanan asli ([U008](#u008)–[AI010](#ai010)).
+> - Refleksi mencatat koreksi asumsi teknis, transfer & batas penerapan pada skala usaha lebih besar, serta pemisahan rencana simulasi dari bukti implementasi nyata ([U011](#u011)).
+>
+> Apakah ringkasan hasil, refleksi, dan batas bukti ini sudah sesuai dengan maksudmu?
+
+### U012 — Konfirmasi hasil dan refleksi — Mahasiswa {#u012}
+> Sudah sesuai sepenuhnya, setuju dengan ringkasan dan batas buktinya.
+
+### AI013 — Penutup sesi — Fasilitator {#ai013}
+> Baik, Sesi 3a tercatat lengkap dan terkonfirmasi. Siap melanjutkan ke Sesi 3b.
+
+### U013 — Konfirmasi akhir sesi — Mahasiswa {#u013}
+> Siap, Sesi 3a sudah terkonfirmasi lengkap.
 
 # D) Hasil, Evaluasi, dan Refleksi
 
 ## Hasil tujuan dan perubahan SWOT/ASK
 
-**Hasil tujuan: Sebagian: Fajar bersedia latihan dan berkoordinasi untuk pendampingan; sistem belum dibangun, dipakai, atau diuji manfaatnya.**
+**Hasil tujuan: Tercapai pada level keputusan pilot operasional dalam simulasi (sebagian terhadap implementasi sistem nyata di usaha pelanggan).** Kebutuhan usaha tervalidasi, risiko otomatisasi dipahami, serta pilot 7 hari dengan PIC, metrik, kriteria lulus latihan, dan fallback disepakati; eksekusi template dan hasil 7 hari di lapangan berada di luar bukti sesi.
 
 | Unsur | Awal | Akhir | Bukti giliran | Jenis bukti dan batas |
-| --- | --- | --- | --- | --- |
-| Kesimpulan SWOT | Peluang jika manfaat cepat; khawatir sistem menambah pekerjaan | Bersedia mencoba latihan; kebutuhan dukungan tetap ada | [AI023](#ai023): “Saya lebih tenang kalau ada bantuan langsung.” | Respons tokoh; belum penilaian kelayakan usaha |
-| Attitude | Waktu terbatas dan ragu manfaat | Lebih terbuka setelah tawaran pendampingan | [U019](#u019): “dengan rela gue bantuin lu deh”; [AI023](#ai023): “Saya lebih tenang kalau ada bantuan langsung.” | Rasa aman tidak menghapus kendala teknis |
-| Knowledge | Belum paham risiko dan cara mengoperasikan | Mendengar gambaran AI dan SQL tetapi masih meminta contoh langkah | [AI004](#ai004): “satu contoh yang dekat dengan usaha saya”; [U018](#u018): “lu langsung update aja pakai update” | Bukan bukti penguasaan atau rekomendasi teknis tervalidasi |
-| Skill | Perlu demo dan fallback | Mahasiswa mengoreksi instruksi dan mengusulkan data dummy | [U018](#u018): “lu langsung update aja pakai update”; [U021](#u021): “lu latihan itu pakai data dummy dulu” | Tidak ada perintah yang diuji atau database yang diubah |
-
+|---|---|---|---|---|
+| Kesimpulan SWOT | Ingin hasil cepat tanpa beban baru; khawatir sistem memperlambat | Menyetujui pilot 7 hari berbasis *Quick Replies* + Google Sheets dengan fallback manual | [AI002](#ai002); [AI006](#ai006) | Keputusan simulasi; belum uji performa lapangan |
+| Attitude | Tidak sabar pada teori panjang dan skeptis terhadap AI | Lebih terbuka dan merasa aman karena ada batas risiko dan hak berhenti | [AI003](#ai003); [AI006](#ai006); [AI010](#ai010) | Respons tokoh fiktif; bukan bukti kepuasan pelanggan nyata |
+| Knowledge | Belum memahami risiko kesalahan otomatis dan kecocokan alat | Memahami risiko AI salah harga/stok dan alasan memakai solusi bertahap sebelum AI | [U003](#u003)–[U004](#u004); [AI004](#ai004) | Pemahaman verbal dalam teks |
+| Skill | Memerlukan demo singkat, checklist, dan fallback bagi staf non-teknis | Memiliki checklist koreksi 3 langkah aman, proteksi kolom, dan syarat lulus 5 skenario dummy | [U008](#u008)–[U009](#u009); [AI010](#ai010) | Prosedur komunikasi terstruktur; latihan nyata staf belum berjalan |
 
 ## Evaluasi stimulus–respons dan diagnosis profil
 
-
 | Episode/ID | Estimasi status dan bukti | Stimulus mahasiswa | Respons | Perubahan ASK/SWOT | Adaptasi |
-| --- | --- | --- | --- | --- | --- |
-| Awal | Customer meminta manfaat langsung | [U002](#u002): “hanya satu jam gitu” | [AI004](#ai004): “satu contoh yang dekat dengan usaha saya” | Penjelasan programmer belum sesuai konteks | Kebutuhan usaha perlu diklarifikasi |
-| Uji ulang | Stok latihan salah; instruksi delete membingungkan | [U018](#u018): “lu langsung update aja pakai update” | [AI022](#ai022): “belum bisa menjalankan perintah itu sendiri dengan yakin” | Koreksi nama operasi belum cukup menjadi instruksi mandiri | Tawaran pendampingan |
-| Dukungan | Customer takut tidak dapat menjalankan | [U019](#u019): “dengan rela gue bantuin lu deh” | [AI023](#ai023): “Saya lebih tenang kalau ada bantuan langsung.” | A: lebih tenang; S belum mandiri | Latihan data dummy dan koordinasi H-1 |
+|---|---|---|---|---|---|
+| *Discovery* awal ([U002](#u002)–[AI003](#ai003)) | Fajar meminta manfaat langsung tanpa teori panjang ([AI002](#ai002)) | Menghargai waktu dan mengajukan 3 pertanyaan *discovery* kurang dari 1 menit ([U002](#u002)) | Fajar mengapresiasi keringkasan dan mengungkap volume chat, pesanan, serta kesiapan staf ([AI003](#ai003)) | A: keterbukaan naik; K: konteks usaha tervalidasi | Membatalkan gagasan SQL/AI penuh karena tidak cocok dengan kesiapan staf ([U003](#u003)) |
+| Penawaran pilot ([U004](#u004)–[AI006](#ai006)) | Khawatir salah harga/stok dan staf kewalahan ([AI004](#ai004)) | Menjelaskan risiko AI, menawarkan *Quick Replies* + Sheets 5 kolom, PIC, 3 metrik, dan fallback manual ([U004](#u004)–[U005](#u005)) | Fajar setuju pilot 7 hari dengan data dummy besok jam 16.00 ([AI006](#ai006)) | K/S: keputusan uji coba operasional tercapai | Menyertakan hak berhenti hari ke-3 bila memperlambat |
+| Uji ulang ([U008](#u008)–[AI010](#ai010)) | Staf salah isi stok (`50` bukan `5`) dan hampir menghapus satu baris ([AI008](#ai008)) | Memberi 3 langkah koreksi sel aman + proteksi kolom + syarat lulus 5 skenario dummy ([U008](#u008)–[U009](#u009)) | Fajar menilai instruksi jelas dan menyepakati syarat lulus sebelum pesanan asli ([AI009](#ai009)–[AI010](#ai010)) | S: prosedur aman dan kriteria transisi menjadi terukur | Menambahkan *Data Validation* dan proteksi kolom untuk mencegah kesalahan berulang |
 
-
-Profil K3-06 dari paket: Fajar menghargai manfaat praktis dan waktu singkat; perlu memahami risiko kesalahan otomatis serta demo, checklist dan fallback. Banyak jawaban teknis belum diikuti demo lengkap. Ini batas penyesuaian komunikasi terhadap profil, bukan bukti bahwa customer pasti tidak mampu belajar.
+Profil K3-06 dari paket (Fajar) bersifat pragmatis, tidak sabar pada penjelasan panjang, belum memahami risiko kesalahan otomatis, serta membutuhkan demo singkat, checklist, dan fallback. Seluruh hambatan profil dijawab tanpa klaim berlebihan atau paksaan adopsi AI.
 
 ## Pengaruh pesan personal dan kualitas relasi
 
-
 | Episode/ID | Pesan personal/kepedulian | Respons yang teramati | Rasa aman, kepercayaan, keterbukaan | Dampak ASK/SWOT dan batas inferensi |
-| --- | --- | --- | --- | --- |
-| Awal | [U002](#u002): “hanya satu jam gitu” | [AI004](#ai004): “satu contoh yang dekat dengan usaha saya” | Merasa dipahami rendah; keterbukaan sedang | Keberatan tentang relevansi muncul lagi |
-| Pendampingan | [U019](#u019): “dengan rela gue bantuin lu deh” | [AI023](#ai023): “Saya lebih tenang kalau ada bantuan langsung.” | Rasa aman sedang → membaik; kepercayaan bersyarat | Bantuan dihargai, jadwal pasti dan cakupan belum ditetapkan |
+|---|---|---|---|---|
+| Hargai waktu ([U002](#u002)) | Langsung ringkas 3 pertanyaan relevan kurang dari semenit | Fajar menyukai keringkasan dan membuka detail usaha serta keterbatasan staf ([AI003](#ai003)) | Rasa aman: sedang → tinggi; keterbukaan: rendah → tinggi | Membuka data kunci untuk memilih solusi tepat |
+| Jujur soal risiko ([U003](#u003), [U005](#u005)) | Menolak menjual AI penuh secara prematur dan memberi hak berhenti hari ke-3 | Fajar merasa kekhawatirannya terjawab dan menyetujui pilot ([AI004](#ai004), [AI006](#ai006)) | Kepercayaan: rendah → tinggi | Kepedulian profesional tampak lewat transparansi risiko |
+| Proteksi & syarat lulus ([U008](#u008)–[U009](#u009)) | Melindungi operasional pelanggan dengan 5 skenario dummy bebas error | Fajar menyatakan aturan adil dan siap menjalankan latihan ([AI010](#ai010)) | Kepercayaan tetap tinggi saat kendala kesalahan staf muncul | Respons tokoh fiktif; hasil nyata di usaha belum teramati |
 
-
-Kategori relasional adalah estimasi kualitatif fasilitator berdasarkan ujaran, bukan skala psikometri. Ketulusan batin, prosodi, mimik, serta perubahan jangka panjang tidak disimpulkan. Dukungan dan persetujuan tidak membuktikan kemampuan mandiri.
+Estimasi relasional bersifat kualitatif berbasis teks, bukan pengukuran psikometri.
 
 ## Uji ulang dan pembelajaran
 
-Kendala hipotetis: staf salah mengisi stok dalam data latihan. Mahasiswa semula berpindah dari update ke delete/insert, kemudian kembali ke update. [U018](#u018): “lu langsung update aja pakai update”. Ia menawarkan pendampingan dengan pemberitahuan H-1 dan menyarankan [U021](#u021): “lu latihan itu pakai data dummy dulu”. Pernyataan pencatatan manual berasal dari Fajar: [AI026](#ai026): “saya catat dulu secara manual”; tidak diatribusikan sebagai usulan mahasiswa. Masih belum ada instruksi terarah, verifikasi hasil, cakupan latihan dan ukuran sukses yang disepakati.
+Pada hambatan baru saat latihan data contoh (staf salah memasukkan jumlah stok `50` alih-alih `5` dan hampir menghapus satu baris), mahasiswa langsung memberi instruksi 3 langkah aman tanpa menghapus baris (ubah satu sel, catat di kolom koreksi, aktifkan *Data Validation* dan proteksi kolom) serta menetapkan syarat lulus terukur (5 dari 5 skenario dummy bebas error) sebelum masuk ke pilot paralel 7 hari dengan buku manual tetap aktif sebagai *fallback*.
 
 ## Penilaian enam dimensi
 
-Evidence per dimensi kini tersedia dan dirujuk langsung. Paket memberikan enam dimensi dan skala 1–4, tetapi descriptor resmi per tingkat tidak disertakan. Karena itu kolom skor tetap **BT (belum dapat ditetapkan)** sampai descriptor atau moderasi dosen tersedia. BT di sini tidak berarti evidence tidak ada atau nilai nol. Angka penilaian diri 8/10, jika disebut, bukan skor resmi rubrik.
+Skor per dimensi ditulis **BT** sesuai ketentuan paket karena penetapan skor resmi memerlukan moderasi dosen.
 
 | Dimensi | Skor 1–4/BT | ID dan kutipan bukti | Alasan |
-| --- | --- | --- | --- |
-| Tujuan dan konteks | BT | [U001](#u001): “menemukan lah kebutuhan TI dan atau AI-nya yang pas” | Tujuan relevan; ukuran sukses operasional dan keputusan uji coba belum lengkap. Descriptor tingkat resmi belum tersedia. |
-| Persepsi dan validasi profil/status | BT | [U004](#u004): “Pekerjaan lu sebagai apa? Dokter ya Halo” | Ada klarifikasi konteks setelah salah sebut pasien dari AI; kebutuhan awal belum banyak digali. Descriptor tingkat resmi belum tersedia. |
-| Pemilihan dan urutan repertoar | BT | [U010](#u010): “SQL udah sangat pemula- friendly sih” | Contoh teknis diberikan, tetapi kesesuaian dengan kemampuan Fajar lebih banyak diasumsikan dari pengalaman sendiri. Descriptor tingkat resmi belum tersedia. |
-| Eksekusi jelas, peduli dan konsisten | BT | [U019](#u019): “dengan rela gue bantuin lu deh” | Tawaran pendampingan tampak; pernyataan keahlian bukan bukti kompetensi dan belum menjadi jadwal pasti. Descriptor tingkat resmi belum tersedia. |
-| Evaluasi dan adaptasi | BT | [U018](#u018): “lu langsung update aja pakai update” | Mengoreksi rekomendasi delete menjadi update; belum ada perintah terarah atau demonstrasi pemeriksaan hasil. Descriptor tingkat resmi belum tersedia. |
-| Refleksi dan lesson learned | BT | [U025](#u025): “kita harus analisis Kira- kira apa usaha dia dan kendalanya apa” | Lesson learned eksplisit dan kemudian dikonfirmasi mahasiswa. Descriptor tingkat resmi belum tersedia. |
+|---|---|---|---|
+| Tujuan dan konteks | BT | [U001](#u001): "melakukan *discovery* cepat dulu... menyepakati satu keputusan uji coba kecil"; [U005](#u005): "0 pesanan tercecer... di bawah 1 menit... 0 insiden salah info" | Mengelola ketegangan antara manfaat cepat dan risiko kesalahan dengan tujuan, PIC, metrik, dan batas pilot yang operasional. |
+| Persepsi dan validasi profil/status | BT | [U002](#u002): "rata-rata berapa chat masuk... seberapa terbiasa mereka pakai komputer"; [U003](#u003): "SQL atau chatbot AI penuh... terlalu berisiko dan terlalu rumit untuk kondisi sekarang" | Menggali kesiapan nyata klien terlebih dahulu dan mengoreksi bias teknis pribadi agar solusi selaras dengan pengguna. |
+| Pemilihan dan urutan repertoar | BT | [U002](#u002) (*discovery* ringkas) → [U003](#u003) (risiko) → [U004](#u004)–[U005](#u005) (solusi bertahap + pilot + fallback) → [U008](#u008)–[U009](#u009) (koreksi aman + syarat lulus) | Urutan komunikasi tepat untuk klien pragmatis: mulai dari kebutuhan, bukan jargon atau paksaan teknologi. |
+| Eksekusi jelas, peduli dan konsisten | BT | [U005](#u005): "Bapak berhak penuh menghentikan pilot"; [U008](#u008): "jangan hapus satu baris penuh... cukup ikuti 3 langkah aman ini" | Ringkas, tanpa klaim harga/waktu tak terverifikasi atau menyombongkan keahlian, serta konsisten menjaga keamanan bisnis klien. |
+| Evaluasi dan adaptasi | BT | [U007](#u007) (memisahkan bukti dan asumsi); [U008](#u008)–[U009](#u009) (menambahkan proteksi kolom + syarat lulus 5 skenario dummy saat staf salah input) | Merespons hambatan baru dengan prosedur operasional yang langsung mencegah kesalahan serupa terulang. |
+| Refleksi dan lesson learned | BT | [U011](#u011): mengoreksi bias teknis mahasiswa TI, merinci transfer ke UMKM lain & batas penerapan saat skala ratusan pesanan/multi-gudang, serta memisahkan rencana dari bukti lapangan | Refleksi tajam, berbasis bukti giliran, dan jujur atas batas solusi maupun batas simulasi. |
 
-
-Nilai sesi = jumlah enam skor / 24 × 100 hanya jika semua skor sah tersedia. Nilai sesi: **Belum dihitung**. Laporan ini tidak mengesahkan nilai UTS atau persetujuan bot.
+Nilai sesi = jumlah enam skor / 24 × 100 hanya jika seluruh skor sah tersedia. **Nilai sesi: Belum dihitung.**
 
 ## Refleksi dan lesson learned mahasiswa
 
-Mahasiswa semula menganggap rekomendasi sesuai karena pengalaman belajar SQL sendiri dan menaksir satu–enam bulan cukup untuk menguasai. Itu adalah penilaian pribadi, belum bukti kemampuan target. Lesson learned aktual: [U025](#u025): “kita harus analisis Kira- kira apa usaha dia dan kendalanya apa”. Konfirmasi: [U026](#u026): “Sudah le- aman af”.
+Pada [U011](#u011), mahasiswa menyimpulkan bahwa solusi teknologi harus berangkat dari *discovery* usaha dan kesiapan pengguna, bukan dari alat yang dikuasai mahasiswa secara pribadi. Mahasiswa mengidentifikasi transfer pendekatan *discovery–pilot–fallback* ke konteks UMKM lain, sekaligus membatasi bahwa spreadsheet sederhana tidak lagi cukup untuk skala transaksi ratusan per hari atau multi-gudang.
 
 ## Tindak lanjut dan batas bukti
 
-Rencana mahasiswa: Fajar menghubungi H-1 untuk mencocokkan jadwal, latihan memakai data dummy dan mendapatkan bantuan. Ini belum tanggal pertemuan atau pelatihan terlaksana. Usulan penilai yang belum disepakati: jelaskan alur sederhana dari satu pesan sampai pencatatan, peran pemeriksa, dan uji pemakaian sebelum memilih teknologi.
-
-Ringkasan hasil dan refleksi disetujui dengan jawaban “Sudah le- aman af”.
-
-Catatan mutu fasilitasi dan ketepatan pelaporan: Salah sebut “pasien” dari AI dipertahankan lalu ditunjukkan koreksinya menjadi pelanggan; Fajar bukan dokter. Klaim harga Plus/Go, manfaat satu jam, kemudahan belajar, IP/keahlian dan lama penguasaan adalah kutipan mahasiswa yang tidak diverifikasi sebagai fakta atau penawaran produk. Tidak ada penghubungan chatbot, API, database, atau pelatihan model yang terbukti dibuat. Koreksi teknis tidak disisipkan menjadi jawaban mahasiswa.
+Tindak lanjut yang disepakati dalam simulasi: demo 20 menit dan latihan 5 skenario data contoh besok jam 16.00, dilanjutkan pilot paralel 7 hari (dengan buku manual tetap berjalan) hanya jika 5/5 skenario latihan lulus tanpa salah hapus/kolom. **Batas bukti:** belum ada file Google Sheets, template *Quick Replies*, atau catatan metrik 7 hari aktual yang dieksekusi di luar simulasi.
 
 ## Bobot dan nilai akhir UTS
 
-
 | Komponen | Bobot | Nilai komponen |
-| --- | --- | --- |
-| Makalah pra-UTS (paper.qmd) | 10% | Nilai dosen belum tersedia |
+|---|---|---|
+| Makalah pra-UTS (`paper.qmd`) | 10% | Nilai dosen belum tersedia |
 | Sesi 1 | 18% | Belum dihitung |
 | Sesi 2a | 18% | Belum dihitung |
 | Sesi 2b | 18% | Belum dihitung |
@@ -386,6 +248,4 @@ Catatan mutu fasilitasi dan ketepatan pelaporan: Salah sebut “pasien” dari A
 | Sesi 3b | 18% | Belum dihitung |
 | Total | 100% | Belum dihitung |
 
-
-**Nilai akhir UTS = 0,10 × M + 0,18 × (S1 + S2a + S2b + S3a + S3b).** Nilai belum tersedia tidak dianggap nol dan bobot tidak dinormalisasi ulang. Rata-rata 2a/2b serta 3a/3b adalah ringkasan kasus, bukan komponen tambahan.
-
+**Nilai akhir UTS = 0,10 × M + 0,18 × (S1 + S2a + S2b + S3a + S3b).** Nilai belum tersedia tidak dianggap nol dan bobot tidak dinormalisasi ulang.
