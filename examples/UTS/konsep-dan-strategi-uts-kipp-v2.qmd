@@ -202,8 +202,6 @@ Jawab sebagai komunikator: benar-benar sampaikan pesan kepada sasaran, bukan han
 | C. Skrip Percakapan | Transkrip aktual lengkap dari identifikasi sampai konfirmasi |
 | D. Hasil, Evaluasi dan Refleksi | Bukti ASK/SWOT/relasi, uji ulang, rubrik, lesson learned dan tindak lanjut |
 
-ChatGPT menghasilkan QMD setelah tanya jawab dan konfirmasi. Periksa bahwa tujuan serta refleksi mencerminkan jawaban sendiri; kutipan tidak diperbaiki atau direkayasa. Jangan menyamakan niat dengan tindakan di luar sesi. Jika transkrip parsial, nyatakan dan lengkapi dari riwayat yang tersedia.
-
 Unduh lima file: `hasil_1_NIM.qmd`, `hasil_2a_NIM.qmd`, `hasil_2b_NIM.qmd`, `hasil_3a_NIM.qmd`, dan `hasil_3b_NIM.qmd`, dengan NIM aktual. Unggah melalui portal mahasiswa sesuai ketentuan dosen. Paket tidak mengirim otomatis.
 
 Sebelum mengumpulkan, pastikan setiap sesi memiliki tujuan yang jelas, kesempatan diagnosis, pesan yang benar-benar dieksekusi, evaluasi berbukti, uji ulang, dan refleksi. Kemajuan pada dua sasaran berbeda perlu dibandingkan dari cara beradaptasi, bukan hanya skor akhir.
