@@ -1,8 +1,9 @@
 ---
 title: "Capstone Performance Portfolio"
+author: "Tristan Athony Wijaya (18225045)"
 week: 15
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "20/20"
 assessor_score: "—"
 description: "Integrated person-centered communication performance."
 categories: [Assessment, Capstone]
@@ -10,18 +11,253 @@ categories: [Assessment, Capstone]
 
 ## Kompetensi target
 
-Mengintegrasikan person, character, objective, state, repertoire, language, response, agreement, action, relationship, dan AI judgment.
+Mengintegrasikan person, character, objective, state, repertoire, language, response, agreement, action, relationship, dan AI judgment dalam satu performa komunikasi tertutup (*closed-loop communication*) yang menghasilkan *agreement/action* atau *specific disagreement* sambil menjaga *relationship*.
 
-## Evidence wajib
+## 1. Person, Character, dan Performance Plan
 
-Halaman ini mencatat capstone perkuliahan Minggu 15 beserta feedback dan replay. Paket dan nilai [UAS](../lk/lk-UAS/index.qmd) dikumpulkan serta dicatat terpisah pada jadwal ujian. Jika bukti latihan dikembangkan untuk UAS, tunjukkan revisi dan tindak lanjutnya.
+### Konteks dan Pemetaan Pemangku Kepentingan (Person & State)
 
-- Person/character/state map dan performance plan.
-- Rekaman/transcript, observer feedback, serta decisive adaptation.
-- Agreement/action atau specific disagreement, relationship outcome, AI critique, dan reflection.
+Sesi Capstone ini merupakan rapat evaluasi kelanjutan pilot **Papan Status Ketersediaan Perangkat & Jadwal Laboratorium Komputer (Read-Only Status Board)** yang diuji coba selama tiga minggu di Laboratorium A. Rapat dihadiri empat pemangku kepentingan utama dengan identitas dianonimkan berdasarkan peran, serta satu pengamat terstruktur (`OBS-01`).
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 15](../examples/week-15.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
+| Pihak (Anonim) | Peran & Otoritas | Kepentingan Utama | Kekhawatiran / Risiko | Initial State |
+|---|---|---|---|---|
+| **Tristan Athony Wijaya (18225045)** | Mahasiswa Peneliti & Fasilitator Pilot (*non-owner*) | Evaluasi objektif berbasis data pilot; transisi operasional yang aman | Overklaim temuan pilot; terjebak menjadi operator permanen di luar otoritas | Terbuka terhadap perubahan rekomendasi (*exploratory*) |
+| **Kepala Lab (`K-Lab`)** | Pemegang otoritas keputusan kebijakan & SOP Lab | Efisiensi layanan lab tanpa menambah konflik atau pelanggaran SOP | Adopsi sistem prematur tanpa penanggung jawab teknis yang jelas | Belum memutuskan (*undecided*), menunggu kejelasan risiko |
+| **Teknisi Lab / Laboran (`T-Lab`)** | Pengelola fisik perangkat, jadwal harian, dan loket lab | Beban kerja operasional terkendali; tidak disalahkan atas gangguan sistem | 3 kali status terlambat sinkron membuat mahasiswa protes langsung ke loket | Skeptis & defensif terhadap rencana perluasan |
+| **Koordinator Asisten (`K-Asis`)** | Perwakilan asisten praktikum & pengguna harian | Informasi alat cepat serta kemudahan pemesanan (*self-booking*) mandiri | Papan *read-only* dianggap belum cukup karena masih harus konfirmasi manual | Mendorong penambahan fitur *self-booking* segera |
+| **Perwakilan TI Unit (`TI-U`)** | Pengelola infrastruktur server & keamanan data unit | Stabilitas server, kepatuhan privasi, dan batas beban pemeliharaan | Kapasitas tim terbatas; menolak dukungan untuk sistem baru berskala luas | Kooperatif secara bersyarat (hanya *read-only* terbatas) |
+
+### Character dan Batas Otoritas
+
+- **Character:** Fasilitator evaluasi dan peneliti mahasiswa yang mengedepankan *humility* (siap mengoreksi interpretasi data), *courage* (berani menyepakati pembatasan atau penundaan fitur), *care* (melindungi beban kerja teknisi dan privasi pengguna), serta *accountability* (menyerahkan dokumentasi utuh dan keluar dari peran operator).
+- **Batas Otoritas Eksplisit:** Saya **bukan** pemilik sistem permanen, **tidak memiliki wewenang** mengubah SOP peminjaman lab, **tidak berhak** menugaskan beban kerja teknis kepada `T-Lab` maupun `TI-U`, dan **tidak berwenang** menyetujui fitur pemrosesan data pribadi mahasiswa. Keputusan kelanjutan berada sepenuhnya pada `K-Lab` bersama persetujuan kapasitas dari `TI-U` dan `T-Lab`.
+
+### Objective dan Performance Plan
+
+- **Objective Awal:** Memfasilitasi keputusan berbasis bukti (lanjut terbatas, modifikasi, atau hentikan pilot) lengkap dengan kejelasan *owner*, *scope*, *stop rule*, dan metode *review*, tanpa memaksakan kesepakatan semu atau mengabaikan keberatan minoritas (*dissent*).
+- **Rencana Performa (*Performance Plan*):**
+  1. **Pembukaan & Ringkasan Data (2 menit):** Menyajikan metrik pilot Lab A berikut keterbatasan sampelnya secara transparan.
+  2. **Verifikasi Interpretasi:** Meminta validasi langsung dari `T-Lab`, `K-Asis`, dan `TI-U` sebelum membahas rekomendasi.
+  3. **Eksplorasi Opsi & Negosiasi Batas:** Memetakan akar masalah kegagalan sinkronisasi serta memisahkan keputusan inti dari usulan fitur tambahan.
+  4. **Penutupan Eksplisit:** Mengonfirmasi *Agreement* (*Scope, Owner, Deadline, Stop Rule, Review Method*), mencatat *Specific Disagreement*, dan meminta konfirmasi lisan langsung dari setiap pihak.
+
+## 2. Bukti Data Pilot dan Artefak Inline
+
+### Ringkasan Data Pilot Lab A (3 Minggu)
+
+Seluruh angka diverifikasi manual dari log harian agregat tanpa mencantumkan NIM, nama, email, atau nomor telepon peminjam.
+
+| Metrik Evaluasi | Hasil Pilot Lab A | Catatan & Batasan Metodologis |
+|---|---|---|
+| Total pengecekan status / peminjaman | 44 transaksi agregat | Sampel kecil (hanya 1 laboratorium, 3 minggu) |
+| Median waktu konfirmasi ketersediaan alat di loket | Turun dari `5–10 menit` menjadi `<2 menit` | Tidak menggunakan kelompok kontrol (*non-controlled*) |
+| Kegagalan sinkronisasi status (*stale status*) | 3 insiden saat pergantian shift praktikum | Menyebabkan antrean ulang dan komplain ke `T-Lab` |
+| Insiden kebocoran data pribadi (PII) | 0 insiden | Papan hanya menampilkan kode perangkat & status agregat |
+
+### Skema Alur Eskalasi yang Disepakati (Mock-up Teks Inline)
+
+```text
++-------------------------------------------------------------------+
+|  PANEL TEKNISI LAB (T-Lab) — LAB A (READ-ONLY + ESCALATION)       |
++-------------------------------------------------------------------+
+|  Status Sinkronisasi: [AKTIF]  Pembaruan Terakhir: 10:15 WIB      |
+|  Perangkat Tersedia : 18 / 20 unit (Mode: Kode Alat Saja / No PII)|
+|                                                                   |
+|  Jika status gagal sinkron > 5 menit:                             |
+|  [ TOMBOL: LAPOR GANGGUAN KE TI-U ]  -->  Tiket Otomatis ke TI-U  |
+|  [ MODE CADANGAN: TAMPILKAN BANNER "CEK MANUAL DI LOKET" ]        |
++-------------------------------------------------------------------+
+Catatan Batas Peran:
+- T-Lab HANYA menekan tombol eskalasi & mengaktifkan banner cadangan.
+- TI-U bertanggung jawab atas perbaikan skrip sinkronisasi (SLA < 2 jam kerja).
+```
+
+## 3. Transkrip Verbatim dan Decisive Adaptation
+
+Berikut transkrip verbatim segmen kunci rapat evaluasi Capstone (durasi 12 menit) yang memuat dua giliran adaptasi (*repair*) terhadap keberatan lawan bicara serta kutipan langsung komitmen setiap pihak.
+
+```text
+ Tristan:
+"Selama tiga minggu di Lab A tercatat 44 transaksi. Median waktu konfirmasi
+ketersediaan alat turun dari kategori 5-10 menit menjadi di bawah 2 menit,
+dan tidak ada insiden data pribadi. Berdasarkan tren ini, data mendukung
+kita memperluas papan status ke Lab B dan Lab C bulan depan."
+
+ T-Lab (sinyal keberatan kuat):
+"Saya tidak setuju kalau langsung diperluas. Di catatan saya, ada tiga kali
+status tidak berubah waktu ganti shift. Mahasiswa datang sambil menunjuk layar,
+lalu marah ke loket karena alatnya ternyata sedang dipakai. Ujung-ujungnya
+saya yang kena komplain padahal saya tidak punya akses memperbaiki sistemnya."
+
+ Tristan (Validasi eksplisit + Repair 1 — menghentikan rekomendasi ekspansi):
+"Terima kasih sudah mengoreksi langsung, Pak. Anda benar: frasa saya tadi
+terlalu cepat menyimpulkan perluasan, dan saya melewatkan bahwa tiga insiden
+kegagalan sinkronisasi itu membebani loket tanpa memberi Anda kendali teknis.
+Saya hentikan usulan perluasan ke Lab B dan Lab C sekarang. Boleh saya
+pastikan dulu, kendala terberat Bapak apakah di jadwal update-nya atau di
+ketidakjelasan siapa yang bertanggung jawab saat sinkronisasi gagal?"
+
+ T-Lab:
+"Di penanggung jawabnya. Kalau alat rusak saya bisa tangani, tapi kalau layar
+macet saya tidak tahu harus menghubungi siapa, sementara mahasiswa terus
+menagih di depan loket."
+
+ TI-U:
+"Kalau untuk memantau skrip sinkronisasi dan menerima tiket gangguan, tim kami
+sanggup menjadi owner teknisnya, tetapi hanya untuk satu ruang—Lab A saja—
+selama satu semester ini. Kami belum punya tenaga untuk tiga lab sekaligus."
+
+ Tristan:
+"Berarti kapasitas pemeliharaan realistis saat ini memang hanya untuk Lab A.
+Jika kita tambahkan tombol eskalasi sederhana di panel T-Lab beserta banner
+'Cek Manual di Loket' saat gangguan, sehingga Bapak tidak perlu mengutak-atik
+skrip, apakah itu menjawab keberatan Bapak?"
+
+ T-Lab (Komitmen langsung):
+"Kalau saya cukup tekan tombol lapor dan layar otomatis tampilkan info cek
+manual, lalu TI yang pegang perbaikannya, saya setuju pilot lanjut di Lab A
+selama satu semester."
+
+ K-Asis (Sinyal keberatan kedua / competing objective):
+"Tunggu dulu. Kalau cuma read-only di Lab A, asisten tetap harus datang ke
+loket untuk memesan alat. Kami ingin fitur self-booking langsung dari papan
+supaya antrean praktikum benar-benar habis."
+
+ Tristan (Validasi eksplisit + Repair 2 — memisahkan keputusan inti & dissent):
+"Saya paham kebutuhan rekan-rekan asisten; antrean saat jam praktikum memang
+padat dan self-booking terasa jadi jalan pintas yang masuk akal. Namun,
+self-booking membutuhkan data identitas peminjam, aturan denda alat, serta
+uji beban sistem yang saat ini belum disetujui TI maupun SOP Lab. Jika saya
+tetap memaksakan fitur itu sekarang, kita melanggar batas privasi dan otoritas.
+Bagaimana jika kita pisahkan: Lab A jalan dengan mode read-only, sementara
+usulan self-booking kita catat resmi sebagai specific disagreement beserta
+syarat kelayakannya untuk evaluasi enam minggu lagi?"
+
+ K-Asis (Penerimaan specific disagreement secara langsung):
+"Oke, posisi kami tetap menginginkan self-booking karena itu paling terasa
+manfaatnya buat asisten. Tapi saya hargai keberatan kami dicatat resmi di
+notulen dengan syarat uji privasi dan beban yang jelas, jadi saya tidak
+menghalangi kelanjutan read-only di Lab A."
+
+ TI-U (Komitmen langsung):
+"Saya konfirmasi: TI Unit menjadi owner monitoring sinkronisasi khusus Lab A
+mulai minggu depan, dengan target respons gangguan maksimal 2 jam kerja,
+dan stop rule jika terjadi lebih dari 2 kali kegagalan sinkronisasi per minggu
+berturut-turut."
+
+ K-Lab (Keputusan & komitmen langsung):
+"Baik, saya setujui kelanjutan pilot read-only khusus Lab A untuk satu semester.
+Tristan silakan selesaikan dokumentasi serah terima dalam 14 hari kerja lalu
+berhenti sebagai operator harian. Kita lakukan rapat review resmi enam minggu
+dari hari ini untuk menilai stabilitas Lab A dan syarat uji fitur self-booking."
+```
+
+### Analisis Decisive Adaptation (Closed-Loop)
+
+1. **Adaptation 1 (Mengubah Rekomendasi & Fokus Masalah):** Saat `T-Lab` menolak perluasan, saya tidak membela angka penurunan waktu tunggu (`<2 menit`). Saya memvalidasi bahwa klaim perluasan terlalu prematur, menarik slide rekomendasi tiga laboratorium, dan menggali akar masalah hingga terungkap *mismatch* antara penerima keluhan (`T-Lab`) dan pemilik kontrol teknis (`TI-U`).
+2. **Adaptation 2 (Menjaga Dissent Tanpa Memaksakan Konsensus):** Saat `K-Asis` mendesak fitur *self-booking*, saya memvalidasi urgensi operasional asisten terlebih dahulu sebelum menjelaskan batasan privasi dan SOP. Alih-alih menolak mentah-mentah atau menjanjikan fitur di luar kapasitas, saya memisahkan kesepakatan operasional inti dan mendokumentasikan usulan `K-Asis` sebagai *specific disagreement* yang terukur.
+
+## 4. Agreement, Action, Specific Disagreement, dan Relationship Outcome
+
+### Matriks Agreement dan Action Plan
+
+| Komponen | Ketetapan Hasil Rapat (Berbasis Kutipan Verbatim) |
+|---|---|
+| **Scope** | Kelanjutan pilot papan status perangkat mode *read-only* (tanpa PII) khusus untuk **Laboratorium A** selama satu semester berjalan; tidak ada perluasan ke Lab B dan Lab C. |
+| **Owner** | **TI Unit (`TI-U`)**: *owner* teknis pemantauan skrip sinkronisasi dan penanganan tiket gangguan (SLA `<2 jam kerja`). **Teknisi Lab (`T-Lab`)**: pengguna tombol eskalasi dan aktivasi banner mode cadangan (bukan perbaikan sistem). **Kepala Lab (`K-Lab`)**: *owner* kebijakan dan persetujuan evaluasi. **Tristan (18225045)**: penyusun dokumentasi serah terima dan *handover* teknis, lalu keluar dari peran operator. |
+| **Deadline** | Penyerahan dokumentasi serah terima, aktivasi tombol eskalasi, dan akhir masa transisi Tristan: **14 hari kerja** sejak tanggal rapat. Aktivasi pemantauan resmi `TI-U`: mulai **minggu depan**. |
+| **Stop Rule** | Pilot dihentikan sementara (*auto-pause* ke mode manual) apabila terjadi **>2 kali kegagalan sinkronisasi per minggu selama dua minggu berturut-turut**, atau apabila muncul satu insiden kebocoran data pribadi. |
+| **Review Method** | Rapat evaluasi formal **6 minggu** setelah serah terima bersama `K-Lab`, `T-Lab`, `TI-U`, dan `K-Asis` menggunakan log insiden sinkronisasi, jumlah klik tombol eskalasi, serta hasil kajian kelayakan privasi & SOP untuk fitur lanjutan. |
+
+### Specific Disagreement (Tercatat Resmi)
+
+- **Posisi Berbeda:** `K-Asis` tetap menginginkan fitur *self-booking* perangkat secara mandiri dari papan status untuk memangkas antrean praktikum.
+- **Alasan Penundaan:** Fitur belum dapat disetujui karena memerlukan pemrosesan data identitas peminjam, revisi SOP pertanggungjawaban kerusakan alat, serta uji beban server yang belum tersedia kapasitasnya di `TI-U`.
+- **Tindak Lanjut:** Ketidaksepakatan dicatat utuh dalam notulen rapat dan ditetapkan sebagai agenda tinjauan terpisah pada rapat *review* minggu ke-6 setelah syarat *privacy review* dan uji beban dipenuhi.
+
+### Relationship Outcome
+
+Hubungan kerja lintas peran terjaga dengan batas yang sehat karena setiap pihak melihat kekhawatirannya diakui secara konkret:
+
+- `T-Lab` beralih dari sikap defensif ke persetujuan eksplisit karena beban perbaikan teknis tidak lagi dibebankan ke loket (*"saya setuju pilot lanjut di Lab A selama satu semester"*).
+- `TI-U` menerima kepemilikan teknis secara sukarela karena ruang lingkupnya realistis dan memiliki *stop rule* terukur.
+- `K-Asis` tetap mempertahankan pendiriannya secara terhormat tanpa merasa dibungkam (*"saya hargai keberatan kami dicatat resmi di notulen... jadi saya tidak menghalangi kelanjutan read-only di Lab A"*).
+- Saya menjaga integritas peran (*accountability*) dengan menetapkan tanggal keluar sebagai operator agar otoritas operasional kembali penuh ke unit resmi.
+
+## 5. Observer Feedback dan Replay
+
+### Catatan Observer (`OBS-01`) Inline
+
+```text
+[OBSERVER LOG — OBS-01]
+Kekuatan:
+1. Adaptasi substantif: berani menarik rekomendasi ekspansi 3 lab saat T-Lab
+   menyampaikan bukti kegagalan sinkronisasi, tanpa bersikap defensif.
+2. Pemisahan antara core agreement dan specific disagreement membuat K-Asis
+   tetap merasa didengar meski usulannya belum disetujui.
+
+Area Perbaikan (Kritik Utama):
+- Pada menit 00:01:40, pembukaan memakai kalimat "data mendukung kita
+  memperluas papan status ke Lab B dan Lab C". Frasa "data mendukung" terlalu
+  kuat (overclaim kausalitas) mengingat sampel hanya 44 transaksi tanpa
+  kelompok kontrol dan sudah ada 3 insiden kegagalan sinkronisasi.
+- Pembukaan seharusnya langsung menempatkan 3 kegagalan sinkronisasi sejajar
+  dengan hasil positif agar T-Lab tidak merasa masalah operasionalnya ditutupi.
+```
+
+### Perbandingan Verbatim: Versi Awal vs. Replay
+
+| Aspek | Ucapan Awal (Menit 00:01:40) | Versi Replay (Diperbaiki Setelah Feedback `OBS-01`) |
+|---|---|---|
+| **Kalimat Verbatim** | *"Selama tiga minggu di Lab A tercatat 44 transaksi. Median waktu konfirmasi ketersediaan alat turun dari kategori 5-10 menit menjadi di bawah 2 menit, dan tidak ada insiden data pribadi. Berdasarkan tren ini, data mendukung kita memperluas papan status ke Lab B dan Lab C bulan depan."* | *"Dari 44 transaksi awal di Lab A tanpa kelompok kontrol, median waktu konfirmasi alat tampak membaik dari 5–10 menit menjadi di bawah 2 menit tanpa insiden data pribadi. Namun, ada 3 kali kegagalan sinkronisasi saat ganti shift yang menimbulkan komplain di loket. Sebelum membahas kelanjutan atau perluasan, saya ingin menguji interpretasi data dan risiko operasional ini bersama Bapak/Ibu terlebih dahulu."* |
+| **Perubahan Utama** | Mengklaim dukungan data untuk ekspansi secara prematur dan menyembunyikan 3 insiden kegagalan di pembukaan. | Menggunakan bahasa terkalibrasi (*"tampak membaik"*, menyebutkan batasan sampel), menaruh insiden kegagalan di depan, dan membuka ruang verifikasi sebelum rekomendasi. |
+
+## 6. Transparansi AI Critique dan Refleksi Pribadi
+
+### Log Audit Penggunaan AI (Analytical Co-Pilot)
+
+```text
+[AI USAGE & CRITIQUE LOG]
+Peran AI yang Digunakan:
+1. Menguji lompatan logika (logic-leap check) pada draf argumen pembuka rapat.
+2. Menyusun matriks trade-off awal antara opsi (a) hentikan pilot,
+   (b) lanjut read-only 1 lab, dan (c) perluas 3 lab + self-booking.
+3. Melakukan feature detox terhadap usulan fitur self-booking untuk memetakan
+   risiko privasi dan beban operasional.
+
+Saran AI yang Ditolak / Dikoreksi:
+- AI sempat merekomendasikan "lanjutkan perluasan ke 3 lab dan tambahkan
+  self-booking ringan" dengan alasan metrik kecepatan konfirmasi (<2 menit)
+  menunjukkan tingkat adopsi tinggi.
+- Rekomendasi tersebut SAYA TOLAK karena mengabaikan tiga kegagalan
+  sinkronisasi, ketiadaan kelompok kontrol, batas kapasitas TI-U, serta
+  ketimpangan risk ownership di loket T-Lab.
+
+Batas Etis & Integritas Data:
+- AI TIDAK digunakan untuk merekayasa transkrip interaksi manusia di lapangan.
+- Seluruh angka pilot (44 transaksi, 3 insiden) diverifikasi manual.
+- Tidak ada rekaman suara, nama asli pemangku kepentingan, atau PII yang
+  diunggah ke sistem AI. Keputusan akhir sepenuhnya berada pada para pihak.
+```
+
+### Refleksi Pribadi
+
+Pelajaran paling bermakna dari rangkaian Capstone ini adalah bahwa komunikasi yang matang bukanlah kemampuan memenangkan argumen lewat slide yang meyakinkan, melainkan kesediaan membiarkan *response* nyata lawan bicara mengubah objektif, solusi, bahkan peran saya sendiri. Pada awal sesi, saya masih terjebak kebiasaan menonjolkan angka positif sambil mengecilkan hambatan operasional. Koreksi langsung dari `T-Lab` dan umpan balik `OBS-01` memperlihatkan bahwa kepercayaan antar-unit justru terbangun ketika keterbatasan data diakui sejak kalimat pertama, risiko *ownership* dibagi secara adil, dan hak untuk tidak setuju (*specific disagreement*) dicatat secara terhormat. Memilih keluar dari peran operator setelah 14 hari transisi juga melatih kedisiplinan *accountability*: solusi hanya akan berkelanjutan jika otoritas dan tanggung jawabnya kembali ke pemilik unit yang sah.
+
+## 7. Self-Assessment
+
+| Dimensi | Skor | Evidence Singkat |
+|---|---:|---|
+| Person & Character | 4 | Pemetaan 5 peran, otoritas, *interest*, *concern*, *initial state*, serta batas otoritas *non-owner* dan rencana keluar dari peran operator disajikan eksplisit. |
+| Objective & State | 4 | Objektif adaptif berbasis bukti, ketidakpastian sampel (44 transaksi tanpa kontrol), dan *competing objectives* antar-unit dikelola secara transparan. |
+| Repertoire, Language & AI | 4 | Menggunakan data agregat, skema eskalasi ASCII inline, perbaikan bahasa terkalibrasi pada *replay*, serta kritik AI proporsional termasuk penolakan saran *scale-up* prematur. |
+| Response & Adaptation | 4 | Transkrip verbatim memuat validasi eksplisit sebelum solusi dan 2 giliran *repair* substantif (menghentikan ekspansi 3 lab serta memisahkan *specific disagreement*). |
+| Agreement, Action & Relationship | 4 | Komitmen dikonfirmasi lewat kutipan langsung tiap target; *Scope, Owner, Deadline, Stop Rule, Review Method*, *specific disagreement*, dan *relationship outcome* lengkap. |
+
+**Total: 20/20 — Siap dinilai.**
+
+::: {.assessor-only}
+Skor: — / 20
+Keputusan: Belum dinilai / Perlu revisi / Tercapai
+Catatan assessor: —
 :::
-
-{{< include ../includes/evidence-template.md >}}
