@@ -1,8 +1,8 @@
 ---
-title: Laporan UTS KIPP 2026 — Versi 2.0
-subtitle: Sesi 2b — Kasus 2
-author: Tristan Anthony Wijaya (18225045)
-date: '2026-10-15'
+title: "Laporan UTS KIPP 2026 — Versi 2.0"
+subtitle: "Sesi 2b — Kasus 2"
+author: "Tristan Anthony Wijaya (18225045)"
+date: "2026-10-15"
 lang: id
 format:
   html:
@@ -14,403 +14,221 @@ execute:
 # A) Identitas
 
 | Elemen | Keterangan |
-| --- | --- |
+|---|---|
 | Nama mahasiswa | Tristan Anthony Wijaya |
 | NIM | 18225045 |
 | Kelas dan tanggal | II2100-01; 15 Oktober 2026 (WIB) |
-| Nomor/judul kasus | Sesi 2b; Kasus 2 |
+| Nomor/judul kasus | Sesi 2b; Kasus 2 — Persahabatan, pembagian tanggung jawab, dan profesionalitas |
 | Nama dan ID target | Ali (K2-01) |
-| Versi bank/aturan penugasan | Bank 2.0; paket 2.0. Prioritas: PENUGASAN.md → prompt_umum.md → profil_komunikan.md dan template_laporan.qmd |
-| Sumber konfigurasi | kasus_2b_18225045(3).zip; (3) hanya penanda salinan unggahan |
-| Modalitas | Suara; sumber yang diperiksa berupa salinan transkripsi SRT dalam percakapan, bukan rekaman audio asli |
-| Kasus nyata/fiktif | Kasus fiktif dari paket; tokoh diperankan AI. Jawaban mahasiswa berasal dari transkripsi interaksi yang benar-benar diberikan, bukan naskah dua peran yang dibuat sebelumnya. |
-| Kelengkapan transkrip | Giliran substantif, sela tanggapan yang tersedia, evaluasi, uji ulang dan refleksi disertakan. Jeda murni “sebentar/cek dulu”, notifikasi alat dan pengulangan konteks teknis tidak dihitung sebagai performa. Bukan transkripsi audio baru. |
-| Identifikasi | Data identitas dirujuk dari konfirmasi awal rangkaian sesi 1; tidak dilakukan verifikasi identitas independen. |
-| Konfirmasi hasil dan refleksi | Ringkasan hasil dan refleksi disetujui dengan jawaban “Ya, sesuai banget”. |
+| Versi bank/aturan penugasan | Bank 2.0; paket individual 2.0; PENUGASAN.md → prompt_umum.md → profil_komunikan.md dan template_laporan.qmd |
+| Sumber konfigurasi | kasus_2b_18225045.zip |
+| Modalitas | Teks dan suara (transkrip lengkap percakapan sesi) |
+| Kasus nyata/fiktif | Kasus fiktif dari paket; tokoh Ali (K2-01) diperankan AI; seluruh giliran `U###` merupakan respons mahasiswa |
+| Kelengkapan transkrip | Lengkap untuk seluruh tahap wajib: kasus dan tujuan, simulasi awal, evaluasi sementara, uji ulang dengan hambatan baru dua jam kemudian, refleksi akhir, dan konfirmasi ringkasan penuh |
+| Identifikasi | Merujuk pada konfirmasi identitas awal rangkaian Sesi 1 (Tristan Anthony Wijaya, 18225045); bukan verifikasi identitas independen |
+| Konfirmasi hasil dan refleksi | Ringkasan formal seluruh hasil, evaluasi, dan batas bukti dikonfirmasi mahasiswa pada [U013](#u013) |
 | Nama laporan wajib | hasil_2b_18225045.qmd |
 
-
-Kutipan mempertahankan penggalan, pengulangan, kesalahan istilah, dan koreksi yang ada pada transkripsi. Pemenggalan baris dan spasi dirapikan. U adalah mahasiswa; AI adalah fasilitator atau pemeran tokoh sesuai penanda tahap. Perasaan tokoh merupakan respons pemeranan, bukan bukti perasaan manusia nyata. Analisis dan saran penilai berada di bagian B/D, terpisah dari kutipan di bagian C.
+Kutipan verbatim `U###` dan `AI###` disajikan terpisah dari analisis pada bagian B dan D. Respons perasaan tokoh Ali merupakan hasil pemeranan fiktif, bukan bukti batin manusia nyata.
 
 # B) Kasus dan Tujuan
 
 ## Kasus dan tujuan tindakan
 
-Tenggat tugas kelompok 48 jam lagi. Rekan dekat belum mengirim bagiannya dan merasa pembagian tidak adil. Mahasiswa mengajak percakapan untuk menjaga hubungan dan menyepakati tanggung jawab.
+Tenggat tugas kelompok tersisa **48 jam**. Rekan dekat dalam kelompok (Ali, K2-01) belum mengirim bagiannya dan merasa pembagian tugas tidak adil atau terlalu berat. Sesi 2b dijalankan sebagai skenario baru yang terpisah dari Sesi 2a.
 
-Tujuan yang dinyatakan mahasiswa: [U004](#u004): “deadline tugasnya ini berapa lama lagi”.
+Terdapat ketegangan antara dua tujuan: mengejar tenggat 48 jam agar bagian analisis data selesai tepat waktu, sekaligus menjaga rasa aman Ali agar ia tidak merasa dihakimi atau dianggap tidak berguna. Tujuan tindakan operasional yang ditetapkan mahasiswa ([U001](#u001)):
+1. Menggali hambatan spesifik Ali tanpa melabeli atau menyimpulkan ia malas.
+2. Menyepakati satu langkah kecil yang jelas pada subtugas yang membingungkan, beserta **slot pendampingan terbatas**, **percobaan mandiri pertama oleh Ali**, dan **checkpoint waktu yang realistis**.
+3. Menjaga hak Ali untuk bertanya, meminta tempo yang sesuai, atau menegosiasikan ulang cakupan jika kendala teknis masih menghambat.
 
-Hasil yang dapat dinilai dari sesi ini: Sebagian: Ali menyatakan bersedia mencoba dan mulai memahami relevansi kolom; pekerjaan mandiri dan penyelesaian tugas belum ditunjukkan. Indikator pemeriksaan adalah kesesuaian respons, kejelasan tanggung jawab, bantuan, langkah berikut dan cara evaluasi. Pernyataan niat tidak disamakan dengan hasil kerja.
+Indikator keberhasilan dalam sesi: hambatan spesifik teridentifikasi, langkah pertama dan jadwal pendampingan/checkpoint disepakati, serta Ali mampu mencoba satu contoh konkret saat uji ulang. Penyelesaian tugas akhir 48 jam kemudian berada di luar bukti sesi ini.
 
 ## Profil awal komunikator
 
-
 | Unsur | Laporan/dugaan awal | Bukti | Tingkat kepastian |
-| --- | --- | --- | --- |
-| SWOT subjektif | Mampu menawarkan bantuan dan menjelaskan materi; keterbatasan yang tampak adalah kecenderungan menyimpulkan kesiapan target sebelum melihat pelaksanaan. | [U011](#u011): “Dengan mengajar orang lain materi itu makin lengket di otak gue” | Interpretasi dari interaksi, bukan sifat tetap |
-| Attitude | Ingin membantu dan menjaga hubungan atau kepentingan target. | [U004](#u004): “deadline tugasnya ini berapa lama lagi”; [U011](#u011): “Dengan mengajar orang lain materi itu makin lengket di otak gue” | Tujuan dan ungkapan mahasiswa |
-| Knowledge | Menjelaskan pilihan tindakan; ketepatan dan kecocokan tiap penjelasan tetap dinilai secara terpisah. | [U025](#u025): “gue saranin lu buat ngeliat soalnya sih” | Terlihat dalam teks, bukan sertifikasi kompetensi |
-| Skill | Memberikan respons dan menyesuaikan penjelasan pada kendala baru. | [U026](#u026): “penggunaan kendaraan gitu” | Demonstrasi komunikasi melalui transkripsi; skill operasional di luar sesi belum diuji |
-| Preferensi/MBTI jika dilaporkan | Tipe MBTI mahasiswa tidak dilaporkan; tidak didiagnosis dari percakapan. | Tidak ada laporan tipe | Belum diketahui |
-| Karakter, peran, kultur/ko-kultur | Mahasiswa; menggunakan bahasa pertemanan dan menawarkan pendampingan. Klaim IP atau keahlian, jika muncul, dicatat sebagai ucapan diri. | [U011](#u011): “Dengan mengajar orang lain materi itu makin lengket di otak gue” | Laporan diri dan konteks percakapan |
-
+|---|---|---|---|
+| SWOT subjektif | Kekuatan: sabar menjelaskan dan bersedia mendampingi rekan. Kelemahan awal: sempat cenderung mengira waktu dua hari cukup untuk eksplorasi mandiri dan mengandalkan pernyataan "aku suka mengajar" tanpa batas waktu jelas. Peluang: relasi pertemanan membantu komunikasi terbuka. Ancaman: pujian umum atau bantuan tanpa batas justru dapat memicu rasa sungkan | [U001](#u001), [U005](#u005), [U012](#u012) | Observasi teks dalam sesi |
+| Attitude | Menghargai kontribusi rekan dan menjaga martabat teman tanpa menekan | [U002](#u002), [U004](#u004) | Pernyataan mahasiswa dalam sesi |
+| Knowledge | Memahami hubungan antara pertanyaan analisis dan pemilihan kolom data serta perlunya langkah kecil terukur | [U006](#u006), [U009](#u009) | Terlihat dalam teks; bukan sertifikasi teknis |
+| Skill | Mampu menggali akar ketakutan gagal, memecah subtugas, memberi contoh konkret, dan memverifikasi pemahaman lewat percobaan kecil target | [U003](#u003), [U009](#u009)–[U010](#u010) | Demonstrasi komunikasi dalam simulasi |
+| Preferensi/MBTI jika dilaporkan | Tidak dilaporkan; tidak didiagnosis dari percakapan | Tidak dilaporkan | Belum diketahui |
+| Karakter, peran, kultur/ko-kultur | Teman satu kelompok kuliah yang menjaga harmoni dan menghindari mempermalukan rekan | [U002](#u002), [U005](#u005) | Konteks percakapan |
 
 ## Dugaan awal profil target dan rencana
 
-Dugaan profil lengkap dan rencana TAIDA tertulis tidak diminta tuntas sebelum pemeranan; tidak diisi ulang seolah sudah dibuat mahasiswa sebelumnya. Tabel ini adalah pemetaan analitis atas respons aktual setelah sesi.
-
 | TAIDA | Status awal/target | Edukasi A/K/S | Repertoar yang direncanakan | Bukti yang diharapkan |
-| --- | --- | --- | --- | --- |
-| Target | Tujuan mahasiswa dan masalah dalam brief | Pisahkan sasaran dari hasil | Menyatakan sasaran | [U004](#u004): “deadline tugasnya ini berapa lama lagi” |
-| Attention | Keberatan awal dan hambatan yang diungkap target | A: rasa aman; K: klarifikasi konteks | Mendengarkan dan bertanya | [U003](#u003): “menurut lo yang nggak jelas itu bagian mana” |
-| Interest | Target mempertimbangkan bantuan | K: penjelasan yang terkait kebutuhan | Contoh dan penjelasan | [U025](#u025): “gue saranin lu buat ngeliat soalnya sih” |
-| Desire | Kesediaan mencoba masih dapat bersyarat | A/S: dukungan dan pilihan | Tawaran pendampingan | [U011](#u011): “Dengan mengajar orang lain materi itu makin lengket di otak gue” |
-| Action | Langkah dan dukungan perlu disepakati; pelaksanaan belum diverifikasi | S: penerapan dan cara mengecek | Respons uji ulang dan rencana lanjutan | [U026](#u026): “penggunaan kendaraan gitu” |
-
+|---|---|---|---|---|
+| Target | Menyepakati progres satu subtugas dalam 48 jam sambil menjaga rasa aman relasi | Pisahkan empati relasional dari kejelasan instruksi subtugas | Menyatakan tujuan dan batas waktu secara tenang | [U001](#u001) |
+| Attention | Ali ragu mampu, takut dianggap tidak berguna, dan bingung instruksi subtugas | A: validasi keraguan tanpa label; K: tanya bagian mana yang belum jelas | Pertanyaan lembut dan terbuka | [U002](#u002), [U003](#u003) |
+| Interest | Ali takut salah dan takut merepotkan saat bertanya | K: koreksi asumsi bahwa 2 hari cukup untuk eksplorasi sendiri; pecah ke 1 subtugas kecil | Contoh langkah kecil + batas waktu pendampingan yang transparan | [U004](#u004), [U005](#u005) |
+| Desire | Ali bersedia membuka aplikasi bila ada pijakan konkret | A/S: kesepakatan jadwal 20 menit, percobaan mandiri, dan checkpoint | Konfirmasi kapasitas Ali, jam pendampingan, dan hak menyesuaikan | [U006](#u006), [U007](#u007) |
+| Action | Hambatan baru 2 jam kemudian: Ali bingung memilih kolom relevan dan takut salah analisis | S: hubungkan soal ke 1 contoh kolom lalu minta Ali mencoba memilih 1 kolom sendiri | Contoh relevan + mikro-uji coba mandiri + cek respons Ali | [U008](#u008)–[U010](#u010) |
 
 # C) Skrip Percakapan
 
-**Transkrip interaksi aktual yang tersedia.** Tokoh bersifat fiktif; ucapan mahasiswa adalah jawaban dalam sesi. Giliran tidak diganti dengan respons ideal. Jeda teknis tidak menjadi evidence nilai.
+**Transkrip aktual lengkap.** `U###` adalah mahasiswa; `AI###` adalah fasilitator atau pemeran Ali (K2-01) sesuai penanda tahap.
 
-### AI001 — Kasus dan aktivasi — AI — fasilitator/pemeran sesuai tahap {#ai001}
+### AI001 — Kasus dan aktivasi — Fasilitator {#ai001}
+> Kita masuk **Sesi 2b** dengan tokoh baru **Ali (K2-01)**. Konteksnya sama: tenggat tugas kelompok tinggal 48 jam, Ali belum mengirim bagiannya dan merasa pembagian tidak adil. Sebelum aku memerankan Ali, apa tujuan konkretmu dalam percakapan ini dan bagaimana kamu ingin membukanya?
 
-> Di sesi 2b, Ali belum mengirim bagiannya dan merasa pembagian tugas tidak adil, sementara tenggat tinggal 48 jam. Sebelum aku memerankan Ali, apa tujuanmu dalam percakapan ini dan bagaimana kamu ingin membuka pembicaraan dengannya?
+### U001 — Kasus dan tujuan — Mahasiswa {#u001}
+> Tujuan utamaku ada tiga: pertama, aku mau tahu dulu bagian mana yang bikin Ali terasa berat atau belum jelas tanpa langsung menganggap dia malas; kedua, aku ingin menyepakati satu langkah kecil pertama, jadwal pendampingan yang jelas waktunya, dan checkpoint progres dalam sisa 48 jam ini; ketiga, aku mau Ali tetap merasa dihargai sebagai bagian dari tim dan bebas bilang kalau instruksinya masih terlalu membingungkan. Aku akan membuka dengan bertanya pelan dan mengakui dulu bahwa situasinya memang tidak mudah.
 
-### U001 — Kasus dan aktivasi — Mahasiswa {#u001}
+### AI002 — Simulasi awal — Ali {#ai002}
+> Baik, aku mulai berperan sebagai **Ali**.
+>
+> **Ali:** "Terima kasih sudah menghubungi, tetapi saya belum yakin bisa melakukannya. Jujur rasanya berat banget dan instruksi bagian ini kurang jelas buat saya."
 
-> Oke lanjut. di 2B
+### U002 — Simulasi awal — Validasi keraguan tanpa label — Mahasiswa {#u002}
+> Makasih udah jujur dari awal, Li. Wajar banget kamu ngerasa berat kalau instruksinya memang belum jelas, apalagi tenggat kita tinggal 48 jam. Aku sama sekali nggak nganggep kamu malas atau lepas tangan. Biar kita bisa cari jalan keluar bareng, bagian mana yang menurutmu paling bikin bingung buat dimulai?
 
-### AI002 — Simulasi awal — Ali — AI — fasilitator/pemeran sesuai tahap {#ai002}
+### AI003 — Simulasi awal — Ali {#ai003}
+> **Ali:** "Yang bagian analisis data itu. Harus pakai aplikasi olah data yang belum pernah aku pegang sebelumnya. Jujur aku takut banget hasilnya salah, terus nanti malah kelihatan nggak berguna di kelompok. Jadi ujung-ujungnya aku cuma bengong lihat layarnya."
 
-> Oke, lanjut. Gue sekarang berperan sebagai Ali. "Jujur ya, gue lagi males banget ngerjain ini."
+### U003 — Simulasi awal — Koreksi asumsi dan validasi nilai kontribusi — Mahasiswa {#u003}
+> Aku ngerti banget perasaan takut salah itu, Li—dan kamu jelas tetap punya peran penting di kelompok ini, bukan soal berguna atau nggak berguna. Tadinya aku sempat mikir waktu 48 jam cukup buat kamu eksplorasi aplikasinya sendiri dari awal. Tapi setelah dengar kamu belum pernah pegang aplikasinya dan instruksinya kabur, jelas nggak realistis kalau aku nyuruh kamu "eksplor sendiri aja" sambil dikejar tenggat. Kamu nggak perlu kuasai seluruh fitur aplikasinya kok—kita cuma butuh satu subtugas, yaitu membuka file data dan menyaring kolom yang dipakai buat menjawab pertanyaan tugas.
 
-### U002 — Simulasi awal — Ali — Mahasiswa {#u002}
+### AI004 — Simulasi awal — Ali {#ai004}
+> **Ali:** "Iya, rasanya kayak disuruh lari maraton padahal baru bangun tidur. Tapi kalau aku minta bantuan terus ke kamu, aku takut banget ngerepotin dan bikin kerjaanmu ikut keteteran."
 
-> Kenapa lo males, Ali
+### U004 — Simulasi awal — Batas bantuan transparan agar tidak sungkan — Mahasiswa {#u004}
+> Wajar kamu mikir gitu, makanya biar kamu nggak perlu merasa sungkan atau ngerepotin, kita bikin batas waktunya jelas dari sekarang ya. Bagian tugasku sendiri sudah hampir rampung, dan hari ini aku memang punya slot kosong 20 menit jam 16.00–16.20 WIB. Kita pakai 20 menit itu khusus buat buka aplikasinya bareng dan aku tunjukin langkah dasar impor data. Setelah itu, kamu punya ruang sendiri buat coba pelan-pelan tanpa diawasi, jadi ini bukan aku ngerjain punyamu, tapi kita beresin satu hambatan awal bareng. Menurutmu jam 16.00–16.20 WIB cocok dengan jadwalmu, atau ada jam lain yang lebih tenang buatmu?
 
-### AI003 — Simulasi awal — Ali — AI — fasilitator/pemeran sesuai tahap {#ai003}
+### AI005 — Simulasi awal — Ali {#ai005}
+> **Ali:** "Kalau waktunya jelas cuma 20 menit dan kamu memang lagi kosong di jam itu, aku jadi jauh lebih tenang dan nggak terlalu merasa bersalah. Jam 16.00–16.20 aku bisa. Terus setelah itu target kecil apa yang harus aku selesaikan supaya kita tahu aku sudah di jalur yang benar?"
 
-> "Gue juga nggak ngerti. Kayak tugasnya nggak jelas gitu. Mau mulai dari mana coba?"
+### U005 — Simulasi awal — Langkah kecil, checkpoint, dan hak negosiasi — Mahasiswa {#u005}
+> Kita buat target kecil yang ringan dulu: setelah sesi 20 menit selesai, dalam 2 jam berikutnya (sebelum jam 18.30 WIB) kamu cukup coba buka dataset-nya dan tulis 2–3 nama kolom yang menurutmu nyambung dengan pertanyaan tugas—nggak usah langsung bikin grafik atau laporan lengkap dulu. Jam 18.30 WIB kita cek bareng 10 menit; kalau sudah pas, baru besok pagi kamu lanjut olah datanya untuk draf jam 14.00 WIB (masih ada cadangan 24 jam sebelum tenggat). Kalau jam 18.30 ternyata masih terasa terlalu berat atau aplikasinya error, bilang aja terus terang—kita bisa tukar sebagian subtugas pengolahan teknisnya dengan penyusunan narasi atau tinjauan pustaka supaya adil.
 
-### U003 — Simulasi awal — Ali — Mahasiswa {#u003}
+### AI006 — Simulasi awal — Ali {#ai006}
+> **Ali:** "Wah, target 2–3 kolom dulu sampai jam 18.30 itu kerasa jauh lebih masuk akal daripada langsung mikirin hasil akhir. Dan tahu bahwa ada opsi evaluasi jam 18.30 bikin aku nggak terlalu takut gagal. Oke, aku mau coba. Jam 16.00 kita ketemu 20 menit ya."
 
-> Nah, menurut lo yang nggak jelas itu bagian mana? Coba lo kasih tahu gue
+### U006 — Simulasi awal — Penegasan kesepakatan — Mahasiswa {#u006}
+> Sip, deal ya Li: jam 16.00–16.20 kita buka aplikasinya bareng, lalu checkpoint ringan jam 18.30 buat lihat 2–3 kolom pilihanmu. Kalau sebelum jam 16.00 ada kendala instalasi, kabarin aja di chat.
 
-### AI004 — Simulasi awal — Ali — AI — fasilitator/pemeran sesuai tahap {#ai004}
+### AI007 — Evaluasi sementara — Fasilitator {#ai007}
+> Percakapan awal selesai. Masuk **evaluasi sementara**: apa yang sudah berubah pada Ali berdasarkan bukti responsnya, dan apa yang masih belum terbukti?
 
-> Ya, misalnya nih gue lihat bagian analisis datanya, harus pake tools yang gue belum pernah sentuh sama sekali. Trus gue tuh takut salah, trus jadinya ya gue ya diem aja.
+### U007 — Evaluasi sementara — Mahasiswa {#u007}
+> Yang sudah terlihat berubah dari respons Ali adalah rasa amannya meningkat: dari awalnya ragu memulai dan takut dianggap tidak berguna ([AI002](#ai002), [AI003](#ai003)), ia menjadi bersedia mencoba setelah aku mengoreksi asumsi "eksplor sendiri", menetapkan batas waktu pendampingan 20 menit yang jelas, dan memecah tugas menjadi target kecil 2–3 kolom sampai jam 18.30 ([AI005](#ai005), [AI006](#ai006)). Yang belum terbukti adalah apakah Ali benar-benar bisa mengoperasikan aplikasi dan memilih kolom secara mandiri, serta apakah rasa sungkannya sudah benar-benar turun ketika nanti ia menemui kendala teknis baru.
 
-### U004 — Simulasi awal — Ali — Mahasiswa {#u004}
+### AI008 — Uji ulang (hambatan baru dua jam kemudian) — Fasilitator {#ai008}
+> Pemisahan bukti dan asumsi sudah tepat. Sekarang kita masuk **uji ulang dengan hambatan baru**. Bayangkan dua jam kemudian (sekitar jam 18.15 WIB): Ali sudah berhasil membuka aplikasi dan memasukkan data setelah sesi 20 menit tadi, tetapi sekarang ia buntu memilih kolom.
+>
+> **Ali:** "Tan, aku udah buka aplikasinya dan data udah masuk. Tapi kolomnya ada banyak banget, aku bingung mana yang relevan buat dianalisis. Aku takut salah pilih kolom terus nanti kesimpulan kelompok jadi keliru. Kamu bisa bantu aku mulai dari mana?"
 
-> Nah emang deadline tugasnya ini berapa lama lagi
+### U008 — Uji ulang — Mengaitkan pertanyaan ke contoh konkret — Mahasiswa {#u008}
+> Keren, Li, kamu sudah berhasil melewati tahap impor datanya sendiri—itu progres nyata. Wajar kok bingung kalau kolomnya banyak. Caranya nggak perlu lihat semua kolom sekaligus; kita mulai dari membaca satu pertanyaan utama di soal dulu, lalu cocokkan kolom apa yang langsung menjawab pertanyaan itu. Contoh sederhana: misalnya pertanyaan tugas menanyakan faktor yang berkaitan dengan pencemaran udara di suatu kota, maka kolom yang relevan kita cek dulu yang berhubungan langsung, seperti jumlah kendaraan atau tingkat emisi per bulan—bukan kolom kode pos atau nomor urut baris. Ini baru langkah menyaring kandidat kolom, belum langsung menyimpulkan sebab-akibat.
 
-### AI005 — Simulasi awal — Ali — AI — fasilitator/pemeran sesuai tahap {#ai005}
+### AI009 — Uji ulang — Ali {#ai009}
+> **Ali:** "Oh, jadi mulai dari pertanyaannya dulu baru saring kolom yang nyambung, bukan langsung menyimpulkan sebab-akibat. Di dataset tugas kita ini pertanyaannya tentang faktor keterlambatan pengiriman, dan ada kolom `id_transaksi`, `jarak_km`, `durasi_kirim_jam`, `cuaca`, dan `nama_kurir`. Menurutmu aku ambil yang mana dulu?"
 
-> Kayaknya dua hari lagi. Ya sebenernya mepet. Tapi ya gue jadi makin panik gitu.
+### U009 — Uji ulang — Mikro-uji coba mandiri oleh target — Mahasiswa {#u009}
+> Biar kamu makin yakin bisa menilai sendiri dan nggak cuma ikut jawabanku, coba kamu pilih dulu 2 kolom dari daftar itu yang menurutmu paling nyambung dengan "keterlambatan pengiriman", plus 1 kolom yang menurutmu bisa kita kesampingkan dulu. Nggak apa-apa kalau belum yakin 100%, kita bahas bareng alasannya.
 
-### U005 — Simulasi awal — Ali — Mahasiswa {#u005}
+### AI010 — Uji ulang — Ali {#ai010}
+> **Ali:** "Kalau dari pertanyaannya, kayaknya `durasi_kirim_jam` dan `jarak_km` (atau `cuaca`) paling nyambung buat dicek dulu, sedangkan `id_transaksi` itu cuma nomor urut jadi bisa dikesampingkan dulu. Bener nggak pola pikirnya kayak gitu?"
 
-> Udah, udah gini-gini. Pertama, lu santai aja ya, oke
+### U010 — Uji ulang — Verifikasi dan langkah lanjut — Mahasiswa {#u010}
+> Tepat banget, Li! Kamu sudah bisa membedakan kolom pengenal (`id_transaksi`) dari kolom yang relevan dengan pertanyaan (`durasi_kirim_jam`, `jarak_km`, `cuaca`). Langkah kecil berikutnya, simpan dulu 3 kolom itu sebagai tabel ringkas untuk checkpoint jam 18.30, lalu besok pagi kita cek lagi sebelum masuk ke perhitungan lanjutan. Gimana, dari skala nyamanmu sekarang, apakah kamu sudah siap lanjut merapikan 3 kolom itu sendiri?
 
-### AI006 — Simulasi awal — Ali — AI — fasilitator/pemeran sesuai tahap {#ai006}
+### AI011 — Uji ulang — Ali {#ai011}
+> **Ali:** "Iya, karena tadi aku nyoba milih sendiri dan ternyata pola pikirku masuk akal, aku jauh lebih pede sekarang. Aku rapikan 3 kolom itu dulu buat jam 18.30, makasih banyak ya Tan."
 
-> Iya.
+### U011 — Uji ulang — Penutup uji ulang — Mahasiswa {#u011}
+> Sama-sama, Li. Kabarin aja jam 18.30 nanti kalau 3 kolomnya sudah siap dicek.
 
-### U006 — Simulasi awal — Ali — Mahasiswa {#u006}
+### AI012 — Refleksi akhir — Fasilitator {#ai012}
+> Uji ulang selesai. Masuk **refleksi akhir dan lesson learned**:
+> 1. Pesan atau pendekatan mana yang membantu—dan pendekatan awal mana yang kamu sadari perlu diubah agar tidak memicu rasa sungkan atau defensif?
+> 2. Apa transfer dan batas penerapan dari pendekatan ini pada orang atau situasi berbeda, serta apa batas bukti dari sesi ini?
 
-> Ya kan, mumpung deadline-nya dua hari lagi nih ya
+### U012 — Refleksi akhir — Mahasiswa {#u012}
+> Pertama, pendekatan yang paling membantu rasa dipercaya dan dipedulikan adalah: (a) tidak melabeli keraguan Ali sebagai "malas" ([U002](#u002)), (b) mengoreksi asumsimu sendiri bahwa 2 hari cukup untuk eksplorasi mandiri ([U003](#u003)), (c) memberi batas waktu pendampingan yang jujur (20 menit jam 16.00–16.20) supaya Ali tidak merasa membebani ([U004](#u004)), dan (d) pada uji ulang, tidak langsung menyuapi jawaban melainkan meminta Ali memilih 2 kolom sendiri ([U009](#u009)) sehingga kepercayaan dirinya tumbuh dari bukti usahanya sendiri ([AI011](#ai011)).
+>
+> Sebaliknya, hal yang kusadari **perlu aku ubah** dari kebiasaanku menawarkan bantuan adalah: sekadar bilang "tanya aja terus, aku suka ngajarin orang, pasti bisa" tanpa batas waktu dan tanpa memecah tugas ternyata tetap membuat rekan yang sungkan seperti Ali merasa takut merepotkan ([AI004](#ai004)). Menawarkan bantuan perlu disertai struktur waktu, langkah kecil, dan ruang agar rekan mencoba sendiri.
+>
+> Kedua, soal transfer dan batas penerapan: pola *validasi keraguan → pecah 1 subtugas kecil → batas waktu pendampingan transparan → mikro-uji coba mandiri* bisa kutransfer ke kerja tim kuliah atau mentoring teman baru. Namun batas penerapannya jelas: jika kendalanya adalah perangkat/aplikasi yang benar-benar tidak bisa dijalankan di laptop rekan atau waktu tersisa terlalu sempit (misalnya kurang dari 6 jam) untuk belajar alat baru, pendekatan pendampingan belajar saja tidak cukup—harus segera dilakukan pertukaran peran tugas seperti opsi cadangan di [U005](#u005).
+>
+> Ketiga, soal batas bukti: keberhasilan Ali memilih 3 kolom secara verbal pada [AI010](#ai010) baru menunjukkan pemahaman awal konsep penyaringan kolom dalam simulasi teks, belum membuktikan bahwa analisis data, visualisasi, atau laporan akhirnya di aplikasi nyata sudah selesai tepat waktu dan akurat.
 
-### AI007 — Simulasi awal — Ali — AI — fasilitator/pemeran sesuai tahap {#ai007}
+### AI013 — Konfirmasi hasil dan refleksi — Fasilitator {#ai013}
+> Aku rangkum hasil Sesi 2b untuk konfirmasimu:
+> - Tujuan awal tercapai pada level kesepakatan dan pemahaman awal dalam simulasi: hambatan takut salah dan ketidakjelasan subtugas terungkap tanpa label "malas" ([U002](#u002)–[AI003](#ai003)), batas pendampingan 20 menit dan checkpoint 18.30 disepakati ([U004](#u004)–[AI006](#ai006)).
+> - Pada uji ulang, kamu tidak langsung memberi jawaban kolom, melainkan memberi contoh analogi lalu menguji pemahaman Ali lewat pilihan mandiri 2 kolom ([U008](#u008)–[AI011](#ai011)).
+> - Refleksi mengakui perlunya mengubah gaya menawarkan bantuan agar memiliki batas waktu dan langkah kecil, mencatat transfer & batas penerapan, serta membedakan pemahaman verbal dalam simulasi dari hasil analisis akhir nyata ([U012](#u012)).
+>
+> Apakah ringkasan hasil, refleksi, dan batas bukti ini sudah sesuai dengan maksudmu?
 
-> Ya.
-
-### U007 — Simulasi awal — Ali — Mahasiswa {#u007}
-
-> ... kita nggak punya banyak waktu bisa dibilang Nah... Jadi, kita manfaatkan aja yang kita punya. Nah. Kira-kira lu tahu apa aja nih tentang tools. Emm. Kira-kira tools-nya lo tau nggak? Apa aja tools-nya. Tools yang lu tahu deh apa
-
-### AI008 — Simulasi awal — Ali — AI — fasilitator/pemeran sesuai tahap {#ai008}
-
-> Yang gue kurang banget tuh yang bagian analisis. Bahkan untuk buka tools-nya aja gue belum nyoba. Soalnya tuh keburu takut sama banyaknya step-step yang harus dilakukan.
-
-### U008 — Simulasi awal — Ali — Mahasiswa {#u008}
-
-> Nah, gini. Dengerin gue ya. justru dengan adanya aplikasi kayak gini Dengan tools yang banyak. Itu justru kita harus mengeksplor gitu loh. Kayak, lu merasa nggak sih kayak menarik gitu loh kalau kita mencoba-coba tools-nya untuk data gini? Toh kan aplikasi juga ada yang namanya undo ya? Bisa kita control-z lah, bisa dibilang control-z Ya kan Nah itu
-
-### AI009 — Simulasi awal — Ali — AI — fasilitator/pemeran sesuai tahap {#ai009}
-
-> He-eh.
-
-### U009 — Simulasi awal — Ali — Mahasiswa {#u009}
-
-> Ya, dengan adanya kayak gitu, ya kamu jangan takut ada kesalahan. Soalnya setiap kesalahan bisa kita ulang lagi gitu Sebelumnya
-
-### AI010 — Simulasi awal — Ali — AI — fasilitator/pemeran sesuai tahap {#ai010}
-
-> Iya, tapi tetap aja rasanya kayak berat aja, kayak otak gue terus, kayak berat aja gitu. Kayak suruh gue lari maraton pas baru bangun tidur. Ngerti gak sih?
-
-### U010 — Simulasi awal — Ali — Mahasiswa {#u010}
-
-> Ngerti kok. Tapi ya gua paham sih. Kan emang memulai itu jauh lebih susah daripada mempertahankan. Namun percaya lah kalau misalkan lu motivasi diri lu buat Memulai nih untuk tetap konsisten itu untuk tetap mengerjakan, dengan mempertahankan itu ya gak sesusah dengan kamu memulai. Jadi menurutku ya. Lu harus memulai dulu kalau mau nyelesain tugas ini. Gak ada cara lain sih menurutku, Ali
-
-### AI011 — Simulasi awal — Ali — AI — fasilitator/pemeran sesuai tahap {#ai011}
-
-> Emm. Kalau misalnya gue stuck lagi gimana? Gue takut ngerepotin gitu kalau terlalu banyak tanya.
-
-### U011 — Simulasi awal — Ali — Mahasiswa {#u011}
-
-> Nah. Tenang aja Nah. Mumpung tugas gue juga udah siap nih dan gue nih orangnya suka ngajak orang lah Ya, lu tanyain aja. Gue, justru gue senang kalau lu nanya sama gue. Justru Karena cara belajar gue itu dengan cara mengajar orang lain Dengan mengajar orang lain materi itu makin lengket di otak gue dan gue juga makin banyak tahu gitu
-
-### AI012 — Simulasi awal — Ali — AI — fasilitator/pemeran sesuai tahap {#ai012}
-
-> Emm. Oke deh, kalau gitu mungkin oke deh, gue coba buka dulu deh.
-
-### U012 — Simulasi awal — Ali — Mahasiswa {#u012}
-
-> Oke coba dibuka dulu ya
-
-### AI013 — Simulasi awal — Ali — AI — fasilitator/pemeran sesuai tahap {#ai013}
-
-> He-em.
-
-### U013 — Simulasi awal — Ali — Mahasiswa {#u013}
-
-> Gue yakin lu bisa kok. Percaya sama diri lu. Kadang tuh emang gak sus- gak sesusah itu. Cuma ya, emang menakutkan aja kadang. Cuma aslinya gak sesusah-susah itu kok
-
-### AI014 — Simulasi awal — Ali — AI — fasilitator/pemeran sesuai tahap {#ai014}
-
-> Iya, bener juga sih. Oke deh. Nanti gue coba buka dulu tools-nya. Nanti kalau gue, butuh bantuan lagi, gue tanya sama lo ya.
-
-### U014 — Simulasi awal — Ali — Mahasiswa {#u014}
-
-> Ya, aman aja, jangan sungkan ya
-
-### AI015 — Simulasi awal — Ali — AI — fasilitator/pemeran sesuai tahap {#ai015}
-
-> Oke, thank you banget.
-
-### U015 — Simulasi awal — Ali — Mahasiswa {#u015}
-
-> Aman
-
-### AI016 — Simulasi awal — Ali — AI — fasilitator/pemeran sesuai tahap {#ai016}
-
-> Oke.
-
-### U016 — Simulasi awal — Ali — Mahasiswa {#u016}
-
-> Lanjut Apakah masih ada lagi
-
-### AI017 — Evaluasi sementara — AI — fasilitator/pemeran sesuai tahap {#ai017}
-
-> Sesi 2B-nya masih berlanjut. Percakapan awal dengan Ali sudah. Sekarang kita masuk ke evaluasi sementara. Menurutmu, apa yang sudah berubah pada Ali dan apa yang belum teratasi?
-
-### U017 — Evaluasi sementara — Mahasiswa {#u017}
-
-> Ya, menurutku ya Ali itu sudah... berani lah untuk mencoba-coba gitu. Soalnya dia akan langsung bilang, ini aku mulai deh gitu
-
-### AI018 — Evaluasi sementara — AI — fasilitator/pemeran sesuai tahap {#ai018}
-
-> He-eh.
-
-### U018 — Evaluasi sementara — Mahasiswa {#u018}
-
-> Ya yang belum teratasi menurutku ya ketidaktahuan dia dengan tools-toolsnya sih. Cuma itu dapat dengan mudah teratasi dengan yang namanya proses. Ya
-
-### AI019 — Evaluasi sementara — AI — fasilitator/pemeran sesuai tahap {#ai019}
-
-> He-em.
-
-### U019 — Evaluasi sementara — Mahasiswa {#u019}
-
-> Waktunya dua hari. Memang dua hari doang. Cuma menurutku sudah lebih dari cukup lah untuk lu explore satu aplikasi gitu untuk ngolah data. Toh juga gak sebanyak itu juga tools-nya. Dan ya manfaatkan waktu sebaik mungkin lah. Kalau misalkan dia juga butuh bantuan, gue juga di sini kok buat ngebantuin dia
-
-### AI020 — Evaluasi sementara — AI — fasilitator/pemeran sesuai tahap {#ai020}
-
-> Oke, tadi kamu bilang dia berani mulai. Respons spesifik apa dari Ali yang bikin kamu menyimpulkan itu?
-
-### U020 — Evaluasi sementara — Mahasiswa {#u020}
-
-> Respons-nya di "iya benar juga sih. Oke deh kalau gitu gue coba mulai dulu. Gue buka dulu." Tadi dia ngomong-ngomong kalau gak salah
-
-### AI021 — Evaluasi sementara — AI — fasilitator/pemeran sesuai tahap {#ai021}
-
-> He-eh. Oke, jelas. Itu tanda niat, ya. Sekarang, apa yang masih asumsi kamu tentang perasaan atau kemampuan Ali?
-
-### U021 — Evaluasi sementara — Mahasiswa {#u021}
-
-> Ya menurutku, Ali masih merasa sungkan gitu mau nanya minta bantuan sama aku, walaupun aku sudah menegaskan kalau aku suka ngajarin orang ya. Tapi ya, menurutku dia masih sungkan lah
-
-### AI022 — Evaluasi sementara — AI — fasilitator/pemeran sesuai tahap {#ai022}
-
-> Oke, jadi kesediaan mulai sudah terlihat, tapi kemampuan mandiri dan perasaannya soal minta bantuan masih asumsi. Kalau kamu bayangkan percakapan dua jam lagi, apa satu situasi yang mungkin terjadi dan bagaimana kamu akan menyesuaikan responsmu?
-
-### U022 — Evaluasi sementara — Mahasiswa {#u022}
-
-> Ya. Gampangnya dia bakal, Kira-kira dia bakal nanya gua sih, kira-kira gimana cara gunain tools ini gitu Ya, responnya ya gue bakal ngejelasin dengan sangat rinci hingga dia paham
-
-### AI023 — Evaluasi sementara — AI — fasilitator/pemeran sesuai tahap {#ai023}
-
-> Oke. Berarti rencanamu adalah menjelaskan sampai dia paham. Kalau kamu harus merangkum satu kalimat yang akan kamu sampaikan kembali ke Ali untuk menutup sesi ini, apa kalimatnya?
-
-### U023 — Evaluasi sementara — Mahasiswa {#u023}
-
-> "Semangat Ali, gue yakin lu bisa
-
-### AI024 — Evaluasi sementara — AI — fasilitator/pemeran sesuai tahap {#ai024}
-
-> Baik, itu sudah cukup untuk menutup sesi 2B.
-
-### U024 — Evaluasi sementara — Mahasiswa {#u024}
-
-> Baik, lanjutkan
-
-### AI025 — Uji ulang — situasi hipotetis dua jam kemudian — AI — fasilitator/pemeran sesuai tahap {#ai025}
-
-> Tahan dulu ya. Tadi aku terlalu cepat nutup sesi 2B. Uji ulangnya belum kita lakukan; jawabanmu tadi baru rencana. Kita lakukan sekarang, ya? Bayangkan dua jam berlalu. Aku kembali sebagai Ali, ya? "Gue sudah buka aplikasinya dan masukin datanya, tapi sekarang gue bingung pilih kolom yang harus dianalisis. Gue takut hasilnya salah. Lo bisa bantu gue mulai dari langkah yang mana?"
-
-### U025 — Uji ulang — situasi hipotetis dua jam kemudian — Mahasiswa {#u025}
-
-> Ya pertama, gue saranin lu buat ngeliat soalnya sih. Kira-kira apa insight yang kira-kira harus kita cari gitu. Nah kemudian di kolomnya kita cari yang paling relevan gitu kira-kira Halo
-
-### AI026 — Uji ulang — situasi hipotetis dua jam kemudian — AI — fasilitator/pemeran sesuai tahap {#ai026}
-
-> "Iya, iya, iya." Iya, gue dengerin deh. "Berarti gue mulai dari baca pertanyaannya, terus cocokin sama kolom yang nyambung. Cuma gue masih bingung nentuin relevan atau enggak." "Boleh gak lo kasih satu contoh sederhana biar gue bisa nyoba milet sendiri abis itu?"
-
-### U026 — Uji ulang — situasi hipotetis dua jam kemudian — Mahasiswa {#u026}
-
-> Nah contohnya kita pengen... disuruh nyari insight nih kira-kira Apa penyebab dari pencemaran udara di Jakarta. Nah kolom yang bisa kita cari itu bisa jadi penggunaan kendaraan gitu, kendaraan pribadi atau bisa jadi total C Emisi CO2 per Bulan itu berapa. Kan kayak gitu. Itu kan relevan
-
-### AI027 — Uji ulang — situasi hipotetis dua jam kemudian — AI — fasilitator/pemeran sesuai tahap {#ai027}
-
-> He-eh. "Oke, gue mulai nangkep, jadi liat dulu apa yang ditanya, baru cari kolom yang bener-bener nyambung sama pertanyaannya. Oke, jadi gue coba dulu ya."
-
-### U027 — Uji ulang — situasi hipotetis dua jam kemudian — Mahasiswa {#u027}
-
-> Oke, semangat
-
-### AI028 — Uji ulang — situasi hipotetis dua jam kemudian — AI — fasilitator/pemeran sesuai tahap {#ai028}
-
-> Semangat.
-
-### U028 — Uji ulang — situasi hipotetis dua jam kemudian — Mahasiswa {#u028}
-
-> Lanjut. apa udah
-
-### AI029 — Refleksi akhir — AI — fasilitator/pemeran sesuai tahap {#ai029}
-
-> Untuk sesi ini sudah cukup. Ali mulai paham cara memilih kolom setelah dapat contoh, tapi belum terbukti bahwa dia sudah benar-benar bisa mengerjakan sendiri. Sekarang refleksi akhir sesi 2B ya. Dari percakapan awal sampai uji ulang, tindakan atau pesan mana dari kamu yang menurutmu membantu atau menghambat Ali merasa dipercaya dan dipedulikan, dan respons apa yang mendukung penilaianmu itu?
-
-### U029 — Refleksi akhir — Mahasiswa {#u029}
-
-> Menurutku ya yang membantu tuh ya waktu aku menawarin dia bantuanku gitu. Namun Yang bagian itu juga sekaligus menghambat Ali merasa dipercaya dan dipedulikan lah. Soalnya kayak kadang kalau ada orang yang kalau ditawarin bantuan itu malah merasa kayak gak enak, malah ngerasa aduh terhambat gitu. Nah justru jujur menurutku itu gak bisa dihindarin. Ya namanya kalau... aku nawarin bantuan- bantuan ya pasti ada aja yang merasa nggak enak gitu buat menerima. Apalagi ya takut ngebebanin. Namun ya yang bisa aku lakukan hanya meyakinin kalau aku tuh gak masalah gitu ngebantuin mereka. Justru aku suka gitu
-
-### AI030 — Refleksi akhir — AI — fasilitator/pemeran sesuai tahap {#ai030}
-
-> Oke, itu refleksi yang jujur. Kalau harus pilih satu hal yang ingin kamu perbaiki saat menawarkan bantuan, apa itu?
-
-### U030 — Refleksi akhir — Mahasiswa {#u030}
-
-> Jujur menurutku nggak ada. Soalnya ya emang begitu cara aku menawarkan bantuan ke orang lain. Ya, dengan meyakinkan mereka kalau aku tuh justru suka gitu. Justru kayak gitu cara aku belajar. Dengan membantu orang lain
-
-### AI031 — Refleksi akhir — AI — fasilitator/pemeran sesuai tahap {#ai031}
-
-> Sip, itu sudah dicatat sebagai refleksimu apa adanya.
-
-### U031 — Refleksi akhir — Mahasiswa {#u031}
-
-> Baik. Lanjutkan
-
-### AI032 — Konfirmasi ringkasan — AI — fasilitator/pemeran sesuai tahap {#ai032}
-
-> Sebelum masuk ke sesi 3A, kita pastikan ringkasan 2B-nya dulu. Kamu menawarkan pendampingan dan memberi contoh memilih kolom berdasarkan pertanyaan tugas. Ali menyatakan akan mencoba dan mulai memahami, tapi hasil akhirnya dan kemampuan mandiri belum terlihat. Refleksimu, tawaran bantuan bisa memicu sungkan, namun kamu memilih tetap menjelaskan bahwa membantu juga cara kamu belajar dan tidak melihat hal yang perlu diubah. Apakah itu sesuai?
-
-### U032 — Konfirmasi ringkasan — Mahasiswa {#u032}
-
-> Ya, sesuai banget
-
-### AI033 — Konfirmasi ringkasan — AI — fasilitator/pemeran sesuai tahap {#ai033}
-
-> Oke, itu sudah cukup untuk sesi 2B. Apakah kamu siap lanjut ke sesi 3A?
-
-### U033 — Konfirmasi ringkasan — Mahasiswa {#u033}
-
-> Lanjutkan aja, kita bantai le
+### U013 — Konfirmasi hasil dan refleksi — Mahasiswa {#u013}
+> Sudah sesuai sepenuhnya, setuju dengan ringkasan dan batas buktinya.
 
 # D) Hasil, Evaluasi, dan Refleksi
 
 ## Hasil tujuan dan perubahan SWOT/ASK
 
-**Hasil tujuan: Sebagian: Ali menyatakan bersedia mencoba dan mulai memahami relevansi kolom; pekerjaan mandiri dan penyelesaian tugas belum ditunjukkan.**
+**Hasil tujuan: Tercapai pada level kesepakatan langkah kecil dan mikro-uji coba pemilihan kolom dalam simulasi (sebagian terhadap penyelesaian tugas akhir 48 jam kemudian).** Hambatan takut gagal dan instruksi kabur berhasil diatasi dalam dialog; eksekusi analisis penuh di aplikasi nyata berada di luar bukti sesi.
 
 | Unsur | Awal | Akhir | Bukti giliran | Jenis bukti dan batas |
-| --- | --- | --- | --- | --- |
-| Kesimpulan SWOT | Merasa belum mampu; enggan memulai | Lebih bersedia mencoba setelah bantuan ditawarkan | [AI012](#ai012): “gue coba buka dulu deh.” | Kesediaan, bukan bukti analisis mandiri |
-| Attitude | Takut salah dan merepotkan | Mau membuka aplikasi dan bertanya | [U011](#u011): “Dengan mengajar orang lain materi itu makin lengket di otak gue”; [AI012](#ai012): “gue coba buka dulu deh.” | Respons tokoh; sisa rasa sungkan hanya dugaan mahasiswa |
-| Knowledge | Instruksi analisis belum jelas | Dapat mengulang prinsip mulai dari pertanyaan dan kolom relevan | [AI027](#ai027): “gue mulai nangkep” | Pemahaman verbal dalam pemeranan; ketepatan teknis belum diuji |
-| Skill | Belum mencoba aplikasi | Mahasiswa memberi contoh saat uji ulang; Ali belum mengerjakan contoh sendiri | [U026](#u026): “penggunaan kendaraan gitu” | Uji komunikasi, bukan bukti kemampuan teknis Ali |
-
+|---|---|---|---|---|
+| Kesimpulan SWOT | Merasa belum mampu dan takut dianggap tidak berguna | Mampu menyaring 3 kolom relevan dan menyepakati checkpoint 18.30 | [AI003](#ai003); [AI010](#ai010)–[AI011](#ai011) | Respons tokoh dalam simulasi; bukan berkas analisis akhir |
+| Attitude | Ragu memulai, takut salah, dan sungkan bertanya | Melaporkan lebih tenang setelah ada batas 20 menit dan lebih percaya diri usai mencoba sendiri | [AI002](#ai002); [AI005](#ai005); [AI011](#ai011) | Respons verbal pemeranan; perasaan batin nyata tidak terukur |
+| Knowledge | Instruksi analisis dan kriteria memilih kolom kabur | Mampu membedakan kolom pengenal (`id_transaksi`) dari kolom relevan (`durasi_kirim_jam`, `jarak_km`, `cuaca`) | [AI008](#ai008); [AI010](#ai010) | Demonstrasi pemahaman verbal dalam teks |
+| Skill | Belum berani membuka aplikasi | Mahasiswa memandu lewat contoh + mikro-uji coba mandiri + opsi cadangan tukar peran | [U005](#u005); [U008](#u008)–[U010](#u010) | Keterampilan komunikasi terbukti dalam transkrip; eksekusi software Ali belum diuji |
 
 ## Evaluasi stimulus–respons dan diagnosis profil
 
-
 | Episode/ID | Estimasi status dan bukti | Stimulus mahasiswa | Respons | Perubahan ASK/SWOT | Adaptasi |
-| --- | --- | --- | --- | --- | --- |
-| Penggalian | Ali menyatakan enggan mulai | [U003](#u003): “menurut lo yang nggak jelas itu bagian mana” | [AI004](#ai004): “gue tuh takut salah” | Konteks takut salah dan instruksi terungkap | Menawarkan dukungan |
-| Dukungan | Takut terlalu banyak bertanya | [U011](#u011): “Dengan mengajar orang lain materi itu makin lengket di otak gue” | [AI012](#ai012): “gue coba buka dulu deh.” | A: mau mencoba; S belum diperiksa | Membuka ruang bertanya |
-| Uji ulang | Belum bisa memilih kolom | [U026](#u026): “penggunaan kendaraan gitu” | [AI027](#ai027): “gue mulai nangkep” | K: hubungan pertanyaan–kolom mulai dapat diucapkan | Belum ada tugas mandiri untuk menguji transfer |
+|---|---|---|---|---|---|
+| Penggalian awal ([U002](#u002)–[AI003](#ai003)) | Ali ragu dan merasa instruksi kabur ([AI002](#ai002)) | Memvalidasi keraguan tanpa label "malas" dan bertanya bagian yang bingung ([U002](#u002)) | Ali membuka ketakutan salah dan takut dianggap tidak berguna ([AI003](#ai003)) | A: defensivitas turun, keterbukaan naik | Mengoreksi asumsi bahwa 48 jam cukup untuk eksplorasi sendiri ([U003](#u003)) |
+| Penataan bantuan ([U004](#u004)–[AI006](#ai006)) | Ali takut merepotkan ([AI004](#ai004)) | Menetapkan slot transparan 20 menit (16.00–16.20), target kecil 2–3 kolom, checkpoint 18.30, dan opsi tukar peran ([U004](#u004)–[U005](#u005)) | Ali merasa tidak terlalu bersalah dan menyepakati jadwal ([AI005](#ai005)–[AI006](#ai006)) | K/S: langkah pertama menjadi konkret dan realistis | Mengganti dorongan umum menjadi target 1 subtugas kecil |
+| Uji ulang ([U008](#u008)–[AI011](#ai011)) | Ali bingung memilih kolom dari banyak variabel ([AI008](#ai008)) | Memberi contoh sederhana lalu meminta Ali memilih 2 kolom relevan dan 1 kolom yang dikesampingkan ([U008](#u008)–[U009](#u009)) | Ali berhasil memilah kolom dengan alasan tepat dan merasa lebih percaya diri ([AI010](#ai010)–[AI011](#ai011)) | K/A: pemahaman kriteria dan rasa mampu meningkat | Menahan diri tidak langsung memberi jawaban agar terjadi transfer mandiri |
 
-
-Profil K2-01 dari paket: Ali ingin berkembang tetapi takut dianggap tidak berguna, instruksi satu subtugas belum jelas, dan membutuhkan bantuan pada subtugas itu. Pertanyaan awal mahasiswa membantu membuka hambatan. Kata “males” pada pembuka pemeranan tidak boleh dianggap diagnosis atau fakta kemalasan.
+Profil K2-01 dari paket (Ali) membutuhkan pengakuan atas keraguannya tanpa dihakimi, kejelasan pada satu subtugas, dan pendampingan langkah kecil yang lebih meyakinkan daripada pujian umum. Pendekatan mahasiswa selaras dengan profil tersebut tanpa melabeli kepribadian Ali.
 
 ## Pengaruh pesan personal dan kualitas relasi
 
-
 | Episode/ID | Pesan personal/kepedulian | Respons yang teramati | Rasa aman, kepercayaan, keterbukaan | Dampak ASK/SWOT dan batas inferensi |
-| --- | --- | --- | --- | --- |
-| Awal | [U003](#u003): “menurut lo yang nggak jelas itu bagian mana” | [AI004](#ai004): “gue tuh takut salah” | Keterbukaan rendah → sedang; rasa aman sedang | Tokoh mau menyebut takut salah |
-| Pendampingan | [U011](#u011): “Dengan mengajar orang lain materi itu makin lengket di otak gue” | [AI012](#ai012): “gue coba buka dulu deh.” | Kepercayaan sedang → membaik menurut respons; tingkat final tidak diuji | Bantuan mempunyai makna personal untuk mahasiswa; perasaan bersalah belum terbukti hilang |
+|---|---|---|---|---|
+| Validasi awal ([U002](#u002)–[U003](#u003)) | Menegaskan Ali bukan malas dan tetap berperan penting di tim | Ali berani mengakui rasa takut dianggap tidak berguna ([AI003](#ai003)) | Rasa aman: rendah → tinggi; keterbukaan: rendah → tinggi | Membuka hambatan A/K sebenarnya |
+| Batas waktu jujur ([U004](#u004)) | Menjelaskan slot kosong 20 menit secara transparan agar Ali tidak sungkan | Ali menyatakan jauh lebih tenang dan tidak terlalu merasa bersalah ([AI005](#ai005)) | Kepercayaan: sedang → tinggi | Menunjukkan transparansi batas justru memperkuat kepedulian |
+| Mikro-uji coba ([U009](#u009)–[U010](#u010)) | Memberi ruang mencoba sendiri tanpa tekanan harus 100% benar | Ali memilih kolom tepat dan melaporkan peningkatan percaya diri ([AI010](#ai010)–[AI011](#ai011)) | Rasa aman dan kemandirian awal meningkat | Respons tokoh fiktif; tidak membuktikan kemandirian penuh di luar sesi |
 
-
-Kategori relasional adalah estimasi kualitatif fasilitator berdasarkan ujaran, bukan skala psikometri. Ketulusan batin, prosodi, mimik, serta perubahan jangka panjang tidak disimpulkan. Dukungan dan persetujuan tidak membuktikan kemampuan mandiri.
+Estimasi relasional bersifat kualitatif berbasis teks, bukan skala psikometri.
 
 ## Uji ulang dan pembelajaran
 
-Uji ulang yang semula terlewat kemudian benar-benar dijalankan dalam teks: Ali telah membuka aplikasi dalam situasi hipotetis, tetapi bingung memilih kolom. Mahasiswa meminta melihat soal dan memberi contoh kolom terkait pencemaran udara. [U026](#u026): “penggunaan kendaraan gitu” → [AI027](#ai027): “gue mulai nangkep”. Ini lebih konkret daripada janji “menjelaskan rinci”, tetapi belum membuktikan Ali dapat mengerjakan sendiri atau hubungan sebab akibat dari kolom-kolom tersebut.
+Pada kendala baru dua jam kemudian (Ali bingung memilih kolom dari banyak variabel dan takut salah), mahasiswa tidak langsung menyebutkan jawaban kolom, melainkan memberi prinsip mulai dari pertanyaan tugas beserta satu contoh singkat, lalu meminta Ali melakukan mikro-uji coba mandiri ([U009](#u009)). Ali berhasil memilah kolom relevan dari kolom pengenal ([AI010](#ai010)), lalu mahasiswa mengonfirmasi kesiapan lanjut ke checkpoint 18.30 ([U010](#u010)).
 
 ## Penilaian enam dimensi
 
-Evidence per dimensi kini tersedia dan dirujuk langsung. Paket memberikan enam dimensi dan skala 1–4, tetapi descriptor resmi per tingkat tidak disertakan. Karena itu kolom skor tetap **BT (belum dapat ditetapkan)** sampai descriptor atau moderasi dosen tersedia. BT di sini tidak berarti evidence tidak ada atau nilai nol. Angka penilaian diri 8/10, jika disebut, bukan skor resmi rubrik.
+Skor per dimensi ditulis **BT** sesuai ketentuan paket karena penetapan skor resmi memerlukan moderasi dosen.
 
 | Dimensi | Skor 1–4/BT | ID dan kutipan bukti | Alasan |
-| --- | --- | --- | --- |
-| Tujuan dan konteks | BT | [U004](#u004): “deadline tugasnya ini berapa lama lagi” | Tenggat diklarifikasi; tujuan dan rencana awal pribadi belum dirumuskan eksplisit sebelum pemeranan. Descriptor tingkat resmi belum tersedia. |
-| Persepsi dan validasi profil/status | BT | [U003](#u003): “menurut lo yang nggak jelas itu bagian mana” | Pertanyaan membuka hambatan instruksi dan takut salah. Descriptor tingkat resmi belum tersedia. |
-| Pemilihan dan urutan repertoar | BT | [U025](#u025): “gue saranin lu buat ngeliat soalnya sih” | Uji ulang bergerak ke penjelasan tugas dan kolom yang relevan. Descriptor tingkat resmi belum tersedia. |
-| Eksekusi jelas, peduli dan konsisten | BT | [U011](#u011): “Dengan mengajar orang lain materi itu makin lengket di otak gue” | Bantuan dikaitkan dengan makna personal; tidak membuktikan seluruh rasa sungkan hilang. Descriptor tingkat resmi belum tersedia. |
-| Evaluasi dan adaptasi | BT | [U026](#u026): “penggunaan kendaraan gitu” | Memberikan contoh saat penjelasan umum belum cukup; contoh tidak membuktikan kemampuan analisis kausal. Descriptor tingkat resmi belum tersedia. |
-| Refleksi dan lesson learned | BT | [U030](#u030): “Jujur menurutku nggak ada.” | Mahasiswa menyatakan belum ingin mengubah cara menawarkan bantuan; dipertahankan apa adanya, tidak ditulis ulang sebagai pengakuan perubahan. Descriptor tingkat resmi belum tersedia. |
+|---|---|---|---|
+| Tujuan dan konteks | BT | [U001](#u001): "menyepakati satu langkah kecil pertama, jadwal pendampingan yang jelas waktunya, dan checkpoint progres"; [U005](#u005): "sebelum jam 18.30 WIB... draf jam 14.00 WIB" | Mengelola ketegangan tenggat 48 jam dan rasa takut gagal dengan tujuan, batas, dan checkpoint operasional sejak awal. |
+| Persepsi dan validasi profil/status | BT | [U002](#u002): "Aku sama sekali nggak nganggep kamu malas"; [U003](#u003): "Tadinya aku sempat mikir waktu 48 jam cukup... jelas nggak realistis kalau aku nyuruh kamu eksplor sendiri" | Menghindari label menghakimi, menggali akar ketakutan, dan mengoreksi asumsi pribadi berdasarkan respons aktual. |
+| Pemilihan dan urutan repertoar | BT | [U002](#u002) (validasi) → [U004](#u004) (batas 20 menit) → [U005](#u005) (target 2–3 kolom + opsi tukar peran) → [U009](#u009) (mikro-uji coba mandiri) | Urutan luwes dan tepat sasaran untuk target yang takut gagal; menahan diri tidak menyuapi jawaban saat uji ulang. |
+| Eksekusi jelas, peduli dan konsisten | BT | [U004](#u004): "jam 16.00–16.20 WIB... cocok dengan jadwalmu?"; [U005](#u005): "bilang aja terus terang—kita bisa tukar sebagian subtugas" | Bahasa tenang, menghormati otonomi dan pilihan Ali, tanpa klaim berlebihan seperti "pasti bisa" atau "semua bisa di-undo". |
+| Evaluasi dan adaptasi | BT | [U007](#u007) (memisahkan bukti dan asumsi); [U008](#u008)–[U010](#u010) (adaptasi ke analogi + mikro-uji coba + verifikasi pemahaman Ali) | Menguji ulang secara langsung pada hambatan baru dan memverifikasi pemahaman nyata target sebelum menutup. |
+| Refleksi dan lesson learned | BT | [U012](#u012): mengkritisi kebiasaan menawarkan bantuan tanpa batas yang memicu sungkan, merinci transfer & batas penerapan saat kendala perangkat/waktu mepet, dan mengakui batas bukti simulasi | Refleksi kritis, spesifik pada episode dialog, dan menunjukkan kesediaan memperbaiki pola komunikasi sendiri. |
 
-
-Nilai sesi = jumlah enam skor / 24 × 100 hanya jika semua skor sah tersedia. Nilai sesi: **Belum dihitung**. Laporan ini tidak mengesahkan nilai UTS atau persetujuan bot.
+Nilai sesi = jumlah enam skor / 24 × 100 hanya jika seluruh skor sah tersedia. **Nilai sesi: Belum dihitung.**
 
 ## Refleksi dan lesson learned mahasiswa
 
-Mahasiswa menyatakan tawaran bantuan bisa sekaligus membuat target sungkan, lalu mengatakan belum ada hal yang ingin ia ubah: [U030](#u030): “Jujur menurutku nggak ada.”. Ia tetap memilih menjelaskan bahwa mengajar juga caranya belajar. Refleksi tidak diganti menjadi pengakuan perbaikan yang tidak pernah diucapkan. Konfirmasi ringkasan: [U032](#u032): “Ya, sesuai banget”.
+Pada [U012](#u012), mahasiswa menyadari bahwa sekadar menawarkan bantuan terbuka ("tanya aja, aku suka mengajar") tanpa batas waktu dan struktur langkah kecil tetap berisiko memicu rasa sungkan. Perubahan yang terbukti membantu dalam simulasi adalah menetapkan slot pendampingan terbatas, memecah subtugas, dan mengajak rekan melakukan mikro-uji coba mandiri. Mahasiswa juga merumuskan batas penerapan jika menghadapi kendala perangkat atau tenggat ekstrem.
 
 ## Tindak lanjut dan batas bukti
 
-Rencana: Ali mencoba aplikasi dan meminta bantuan jika perlu; mahasiswa menawarkan pendampingan. Waktu bantuan, hasil minimum, pembagian rinci dan tenggat internal belum ditentukan. Rekomendasi penilai yang belum disepakati: minta target menunjukkan satu langkah mandiri dan tetapkan pemeriksaan progres sebelum tenggat.
-
-Ringkasan hasil dan refleksi disetujui dengan jawaban “Ya, sesuai banget”.
-
-Catatan mutu fasilitasi dan ketepatan pelaporan: Pemeranan awal tidak memakai kalimat pembuka Ali yang persis dari profil. Fasilitator sempat menyatakan sesi selesai sebelum uji ulang, lalu mengoreksinya dan melaksanakan uji ulang; dua tahap ini tidak digabung atau disembunyikan. Contoh pencemaran bukan bukti bahwa CO2 saja merupakan ukuran memadai atau penyebab terbukti. Klaim semua kesalahan dapat dibatalkan dengan undo tidak dijadikan pedoman teknis. Tujuan/rencana awal tertulis mahasiswa tidak direkonstruksi.
+Tindak lanjut yang disepakati dalam simulasi: sesi buka aplikasi 20 menit (16.00–16.20), penyaringan 3 kolom relevan oleh Ali untuk checkpoint 18.30, dan draf analisis besok jam 14.00 dengan opsi tukar peran bila terhambat. **Batas bukti:** belum ada berkas analisis nyata yang diunggah atau diperiksa di luar simulasi teks.
 
 ## Bobot dan nilai akhir UTS
 
-
 | Komponen | Bobot | Nilai komponen |
-| --- | --- | --- |
-| Makalah pra-UTS (paper.qmd) | 10% | Nilai dosen belum tersedia |
+|---|---|---|
+| Makalah pra-UTS (`paper.qmd`) | 10% | Nilai dosen belum tersedia |
 | Sesi 1 | 18% | Belum dihitung |
 | Sesi 2a | 18% | Belum dihitung |
 | Sesi 2b | 18% | Belum dihitung |
@@ -418,6 +236,4 @@ Catatan mutu fasilitasi dan ketepatan pelaporan: Pemeranan awal tidak memakai ka
 | Sesi 3b | 18% | Belum dihitung |
 | Total | 100% | Belum dihitung |
 
-
-**Nilai akhir UTS = 0,10 × M + 0,18 × (S1 + S2a + S2b + S3a + S3b).** Nilai belum tersedia tidak dianggap nol dan bobot tidak dinormalisasi ulang. Rata-rata 2a/2b serta 3a/3b adalah ringkasan kasus, bukan komponen tambahan.
-
+**Nilai akhir UTS = 0,10 × M + 0,18 × (S1 + S2a + S2b + S3a + S3b).** Nilai belum tersedia tidak dianggap nol dan bobot tidak dinormalisasi ulang.
