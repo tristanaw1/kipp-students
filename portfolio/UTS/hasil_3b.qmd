@@ -16,7 +16,7 @@ execute:
 | Elemen | Keterangan |
 |---|---|
 | Nama mahasiswa | Tristan Anthony Wijaya |
-| NIM | 18225045 |
+| NIM | 18225045 | 
 | Kelas dan tanggal | II2100-01; 15 Oktober 2026 (WIB) |
 | Nomor/judul kasus | Sesi 3b; Kasus 3 — Pelanggan TI/AI dan perumusan tindak lanjut |
 | Nama dan ID target | Elsa (K3-05) |
